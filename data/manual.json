@@ -1,0 +1,218 @@
+[
+  {
+    "group": "原文与同行评议",
+    "name": "OpenReview",
+    "url": "https://openreview.net/",
+    "focus": "找评审、作者答辩与最终决定，注意区分投稿和接收。"
+  },
+  {
+    "group": "原文与同行评议",
+    "name": "NeurIPS",
+    "url": "https://neurips.cc/",
+    "focus": "查论文、数据集与基准赛道。"
+  },
+  {
+    "group": "原文与同行评议",
+    "name": "ICML",
+    "url": "https://icml.cc/",
+    "focus": "追踪学习理论、优化与强化学习。"
+  },
+  {
+    "group": "原文与同行评议",
+    "name": "ICLR",
+    "url": "https://iclr.cc/",
+    "focus": "对照方法创新和审稿人质疑。"
+  },
+  {
+    "group": "原文与同行评议",
+    "name": "ACL Anthology",
+    "url": "https://aclanthology.org/",
+    "focus": "从会议正式版本回看语言与金融文本研究。"
+  },
+  {
+    "group": "原文与同行评议",
+    "name": "CVPR",
+    "url": "https://cvpr.thecvf.com/",
+    "focus": "核实视觉、三维和视频的任务设定。"
+  },
+  {
+    "group": "原文与同行评议",
+    "name": "Hugging Face Papers",
+    "url": "https://huggingface.co/papers",
+    "focus": "由社区线索回查预印本、模型及代码。"
+  },
+  {
+    "group": "模型与系统卡",
+    "name": "OpenAI 系统卡",
+    "url": "https://deploymentsafety.openai.com/",
+    "focus": "核对评测配置、训练描述与能力边界。"
+  },
+  {
+    "group": "模型与系统卡",
+    "name": "Anthropic 系统卡",
+    "url": "https://www.anthropic.com/system-cards",
+    "focus": "找版本、工具环境、重试与回退细则。"
+  },
+  {
+    "group": "模型与系统卡",
+    "name": "Anthropic Alignment",
+    "url": "https://alignment.anthropic.com/",
+    "focus": "查行为训练流程及其负结果。"
+  },
+  {
+    "group": "模型与系统卡",
+    "name": "字节跳动 Seed",
+    "url": "https://seed.bytedance.com/en/research",
+    "focus": "查视觉、视频、音频及具身研究。"
+  },
+  {
+    "group": "模型与系统卡",
+    "name": "火山方舟",
+    "url": "https://www.volcengine.com/docs/82379",
+    "focus": "核对可调用型号与版本变更。"
+  },
+  {
+    "group": "模型与系统卡",
+    "name": "Qwen",
+    "url": "https://qwenlm.github.io/",
+    "focus": "追踪开放模型、量化版本和训练信息。"
+  },
+  {
+    "group": "模型与系统卡",
+    "name": "DeepSeek",
+    "url": "https://www.deepseek.com/",
+    "focus": "核对模型卡、版本与发布公告。"
+  },
+  {
+    "group": "模型与系统卡",
+    "name": "魔搭 ModelScope",
+    "url": "https://www.modelscope.cn/models",
+    "focus": "对照国内权重、许可证、可用版本。"
+  },
+  {
+    "group": "模型与系统卡",
+    "name": "Hugging Face Models",
+    "url": "https://huggingface.co/models",
+    "focus": "核查模型配置、仓库历史与许可。"
+  },
+  {
+    "group": "工程与独立评测",
+    "name": "vLLM",
+    "url": "https://github.com/vllm-project/vllm/releases",
+    "focus": "检查新架构支持、缓存与推理兼容。"
+  },
+  {
+    "group": "工程与独立评测",
+    "name": "SGLang",
+    "url": "https://github.com/sgl-project/sglang/releases",
+    "focus": "核对部署优化、硬件和已知问题。"
+  },
+  {
+    "group": "工程与独立评测",
+    "name": "Vals AI",
+    "url": "https://www.vals.ai/",
+    "focus": "核对金融智能体评测任务与成本。"
+  },
+  {
+    "group": "工程与独立评测",
+    "name": "Artificial Analysis",
+    "url": "https://artificialanalysis.ai/",
+    "focus": "对比能力、价格、吞吐与评测配置。"
+  },
+  {
+    "group": "工程与独立评测",
+    "name": "Stanford HELM",
+    "url": "https://crfm.stanford.edu/helm/",
+    "focus": "核对场景、指标与原始运行条件。"
+  },
+  {
+    "group": "工程与独立评测",
+    "name": "SWE-bench",
+    "url": "https://www.swebench.com/",
+    "focus": "检查软件任务版本与运行框架。"
+  },
+  {
+    "group": "工程与独立评测",
+    "name": "Epoch AI",
+    "url": "https://epoch.ai/",
+    "focus": "跟踪训练计算量与估计假设。"
+  },
+  {
+    "group": "金融实证与工具",
+    "name": "Qlib",
+    "url": "https://github.com/microsoft/qlib",
+    "focus": "将预测信号接到数据处理和回测基线。"
+  },
+  {
+    "group": "金融实证与工具",
+    "name": "FinRL",
+    "url": "https://github.com/AI4Finance-Foundation/FinRL",
+    "focus": "复查强化学习交易环境、成本和状态。"
+  },
+  {
+    "group": "金融实证与工具",
+    "name": "AEA Journals",
+    "url": "https://www.aeaweb.org/journals",
+    "focus": "追到实证研究的原始数据和复现说明。"
+  },
+  {
+    "group": "金融实证与工具",
+    "name": "AQR Insights",
+    "url": "https://www.aqr.com/Insights",
+    "focus": "关注因子、资产配置和成本，标记机构立场。"
+  },
+  {
+    "group": "金融实证与工具",
+    "name": "Man Group Insights",
+    "url": "https://www.man.com/insights",
+    "focus": "查系统化投资与另类数据行业案例。"
+  },
+  {
+    "group": "金融实证与工具",
+    "name": "CFA Institute",
+    "url": "https://www.cfainstitute.org/insights",
+    "focus": "跟踪研究流程与模型治理讨论。"
+  },
+  {
+    "group": "宏观与治理",
+    "name": "BIS",
+    "url": "https://www.bis.org/",
+    "focus": "查央行工作论文与金融稳定研究。"
+  },
+  {
+    "group": "宏观与治理",
+    "name": "FSB",
+    "url": "https://www.fsb.org/",
+    "focus": "区分政策议程、建议与生效约束。"
+  },
+  {
+    "group": "宏观与治理",
+    "name": "IMF",
+    "url": "https://www.imf.org/en/publications",
+    "focus": "比较跨国采用、生产率和金融风险。"
+  },
+  {
+    "group": "宏观与治理",
+    "name": "ECB",
+    "url": "https://www.ecb.europa.eu/pub/research/html/index.en.html",
+    "focus": "追踪宏观预测和银行监管中的新方法。"
+  },
+  {
+    "group": "宏观与治理",
+    "name": "Federal Reserve",
+    "url": "https://www.federalreserve.gov/econres.htm",
+    "focus": "核实经济数据版本与实证口径。"
+  },
+  {
+    "group": "宏观与治理",
+    "name": "NIST AI RMF",
+    "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+    "focus": "查模型评估和治理框架。"
+  },
+  {
+    "group": "宏观与治理",
+    "name": "Stanford AI Index",
+    "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report",
+    "focus": "从年度产业与技术序列核查长周期趋势。"
+  }
+]

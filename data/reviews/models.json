@@ -1,0 +1,583 @@
+[
+  {
+    "id": "kimi-k32-flash",
+    "date": "2026-12-22",
+    "title": "Kimi K3.2 Flash 让小模型分担并行任务",
+    "original": "Meet Kimi K3.2 Flash, Our First Flash Model for Everyday Work",
+    "org": "月之暗面",
+    "kind": "模型发布",
+    "mods": [
+      "语言",
+      "图像",
+      "视频",
+      "多模态"
+    ],
+    "topics": [
+      "智能体",
+      "推理",
+      "算力与部署"
+    ],
+    "qf": [
+      "研报与财报",
+      "研究工具"
+    ],
+    "relevance": "可迁移",
+    "level": "公告",
+    "summary": "旗舰模型负责拆题，较小的 Flash 并行提取证据，整条流程是否省钱取决于复核和返工。",
+    "change": "月之暗面给 K3.2 Flash 配置百万级上下文和原生图像、视频输入，主打高频信息抽取。其示例让 K3.1 Pro 规划和审查，由多个 Flash 执行子任务。公告承认 Pro 在困难任务上仍更强。",
+    "evidence": "发布时预告的 API 输入价为每百万 token 0.30 美元，缓存命中价 0.006 美元，少 98%。发布当天先开放产品端，API 和开放权重列为后续计划。",
+    "limit": "98% 只对应已命中的输入单价。写入缓存、输出、分派和主模型复核都有成本，原文还提示最高推理档可能过度思考。",
+    "transfer": "为同一行业的季度报告拆分收入、分部和现金流抽取任务，交给主模型统一核对币种、单位和合并口径。",
+    "test": "随机抽取 30 份公开报告，固定截止日，对比全程 Pro 和分工流程。逐字段核对页码与数字，计入重试成本。若每份合格报告成本未降，或漏报率上升，就撤回分工优势。",
+    "links": [
+      {
+        "name": "发布说明 · Pricing、Everyday Use Cases、Known Limitations",
+        "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+      },
+      {
+        "name": "官方研究目录 · 发布日",
+        "url": "https://www.kimi.ai/blog/"
+      }
+    ],
+    "lesson": "09"
+  },
+  {
+    "id": "claude-56",
+    "date": "2026-12-21",
+    "title": "Claude 5.6 提升编程得分，两档成本走势不同",
+    "original": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+    "org": "Anthropic",
+    "kind": "模型发布",
+    "mods": [
+      "语言",
+      "图像",
+      "多模态"
+    ],
+    "topics": [
+      "推理",
+      "智能体",
+      "评测"
+    ],
+    "qf": [
+      "研究工具",
+      "研报与财报"
+    ],
+    "relevance": "可迁移",
+    "level": "公告",
+    "summary": "相同推理档位下，Opus 与 Sonnet 的编程成绩都改善，单次尝试成本却向相反方向变化。",
+    "change": "Anthropic 报告 Opus 5.6 会更深入地检查来源，Sonnet 5.6 在编程时会把更多工具放入上下文。阅读发布页时可将每个版本的默认表现、同档位比较和择优成绩分开，观察每次任务的用量变化。",
+    "evidence": "官方 FrontierCode 2.0 成本曲线显示，Medium 档下 Opus 从 5.5 的 31% 升至 5.6 的 56%，单次成本下降。Sonnet 从 15% 升到 47%，成本却从 0.37 美元升至 0.59 美元。",
+    "limit": "两代同名档位没有锁定实际计算量。系统卡第 223 页说明该基准按每题五次尝试取均值，分数混合了功能与评分细则，不应读成五次中至少成功一次。",
+    "transfer": "将组合回测代码的改错任务拆成看懂要求、计算正确、测试充分三项。这能检验模型是否只修好可见示例。",
+    "test": "同一批 20 个合成回测缺陷，每版本各跑五次，固定工具和费用上限。用隐藏测试核对复权、时点和换手。若仅可见测试改善，暂停自动采用补丁。",
+    "links": [
+      {
+        "name": "官方发布 · FrontierCode 2.0 Score vs. cost",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      },
+      {
+        "name": "系统卡 · 第 222–224 页，§8.4",
+        "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card"
+      }
+    ],
+    "lesson": "11"
+  },
+  {
+    "id": "gpt-live-12",
+    "date": "2026-12-18",
+    "title": "GPT-Live-1.2 让实时视频加入双向语音对话",
+    "original": "Introducing GPT-Live-1.2 with full-duplex video",
+    "org": "OpenAI",
+    "kind": "模型发布",
+    "mods": [
+      "音频",
+      "视频",
+      "多模态"
+    ],
+    "topics": [
+      "架构",
+      "推理",
+      "智能体"
+    ],
+    "qf": [
+      "研报与财报",
+      "研究工具"
+    ],
+    "relevance": "可迁移",
+    "level": "公告",
+    "summary": "模型能边听边说边接收画面，复杂问题可交由其他推理模型处理。",
+    "change": "上一代 GPT-Live-1 已能同时听和说。新版把持续到来的相机画面或共享屏幕纳入这一过程，还要判断何时发言、何时把复杂问题转交其他模型。延迟和正确性要在这条处理链上分别测量。",
+    "evidence": "按厂商的评估范围，五项视频基准中有四项得到最高分或并列最高，五项语音基准中有四项严格领先参评模型。两类统计标准不同。",
+    "limit": "榜单名次没有说明每段语音的数字识别错误率。复杂任务可能经过转交，产品表现不能全部归于实时模型本身。",
+    "transfer": "模拟财报电话会，检验口头更正和屏幕上新旧两版指引同时出现时，助手能否指出当前有效数字及更正时间。",
+    "test": "拿同一场虚构电话会做音频版和带幻灯片版，随机错开画面两秒。与逐字稿加截图的离线流程比，报告说话人归属、数值错误和反应延迟。若错位后误引旧值增多，实时摘要须保留人工复核。",
+    "links": [
+      {
+        "name": "官方发布 · Full-duplex video 与 Evaluations",
+        "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+      }
+    ],
+    "lesson": "10"
+  },
+  {
+    "id": "mistral-5",
+    "date": "2026-12-17",
+    "title": "Mistral 5 两款开放权重模型如何比较成本",
+    "original": "Mistral 5 Nano and Mistral 5 Flash in Public Preview",
+    "org": "Mistral AI",
+    "kind": "模型发布",
+    "mods": [
+      "语言",
+      "图像",
+      "多模态"
+    ],
+    "topics": [
+      "架构",
+      "预训练",
+      "算力与部署"
+    ],
+    "qf": [
+      "研报与财报",
+      "研究工具"
+    ],
+    "relevance": "可迁移",
+    "level": "技术文档",
+    "summary": "Nano 和 Flash 都采用稀疏专家架构，单次激活量、完整权重存储量和 API 计费比例各不相同。",
+    "change": "Mistral 与 NVIDIA 共同完成预训练，后训练由 Mistral 负责。两款模型以公开预览和开放权重形式推出，Nano 面向高频低延迟任务，Flash 面向代理与编程。可以据此把模型规模和每项任务的实际成本分开核算。",
+    "evidence": "发布说明列出 Nano 总量 95B、激活 6.7B，Flash 总量 422B、激活 24.1B。Flash 的激活量约为 Nano 的 3.6 倍，发布时非缓存输入和输出单价均为 Nano 的 2 倍。",
+    "limit": "激活参数量无法单独决定显存、吞吐或 API 单价。开放权重的具体使用条件仍须逐版查阅许可，预览价格也可能变化。",
+    "transfer": "批量抽取公告标题、披露日和主体，再让更大模型处理正文跨表勾稽，检验两档分工能否节约整体成本。",
+    "test": "对同一批含更正公告的文件，比较全 Nano、全 Flash、低置信样本转交三组。预先冻结转交阈值，计算每千份通过人工校验的成本，若漏掉关键更正则否决该方案。",
+    "links": [
+      {
+        "name": "Mistral 版本说明 · 两档模型参数与价格",
+        "url": "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview/"
+      },
+      {
+        "name": "官方公告 · 预训练及后训练分工",
+        "url": "https://mistral.ai/news/mistral-5/"
+      }
+    ],
+    "lesson": "06"
+  },
+  {
+    "id": "deepseek-flash-1214",
+    "date": "2026-12-14",
+    "title": "DeepSeek V4.1 Flash 用并行调用减少等待",
+    "original": "DeepSeek-V4.1-Flash-1214 Update",
+    "org": "DeepSeek",
+    "kind": "模型发布",
+    "mods": [
+      "语言",
+      "图像",
+      "多模态"
+    ],
+    "topics": [
+      "智能体",
+      "推理",
+      "评测"
+    ],
+    "qf": [
+      "研究工具",
+      "研报与财报"
+    ],
+    "relevance": "可迁移",
+    "level": "技术文档",
+    "summary": "输出长度相近时，把相互独立的工具请求并行发送，也可能缩短任务耗时。",
+    "change": "1214 版沿用 1017 版的 API 调用名和定价。团队报告新模型能并行请求工具结果，减少等待轮次，并增强长任务中的屏幕操作。若只把调用别名写入实验日志，同一段代码重跑时实际用到的模型可能已经换代。",
+    "evidence": "12 月 14 日更新列出 Terminal Bench 4.1 得分 61.1，编码任务使用 Claude Code 框架。10 月 17 日记录的 42.3 属于 Terminal-Bench 4.0，基准版本已经改变。",
+    "limit": "两个成绩不能直接相减来推算版本增量。公告未提供只切换串行和并行的完整对照，耗时改善还可能来自工具或运行环境。",
+    "transfer": "同时抓取多家企业同季报告可并行，先读修订公告再选正文则有依赖。把两类步骤分开，记录软件版本与数据快照。",
+    "test": "冻结同一档案库与请求耗时，单独切换串行和并行调度。比较 P95 完成时间与正确版本引用率。出现未等更正结果就引用旧报表的情况，即使提速也判流程失败。",
+    "links": [
+      {
+        "name": "DeepSeek 更新日志 · 2026-12-14 与 2026-10-17",
+        "url": "https://api-docs.deepseek.com/updates/"
+      }
+    ],
+    "lesson": "09"
+  },
+  {
+    "id": "gpt-63-astra",
+    "date": "2026-12-11",
+    "title": "GPT-6.3 Astra 延长推理时间能换来多少提升",
+    "original": "Introducing GPT-6.3 Astra",
+    "org": "OpenAI",
+    "kind": "模型发布",
+    "mods": [
+      "语言",
+      "图像",
+      "视频",
+      "音频",
+      "多模态"
+    ],
+    "topics": [
+      "推理",
+      "智能体",
+      "评测"
+    ],
+    "qf": [
+      "研究工具",
+      "定价与对冲"
+    ],
+    "relevance": "可迁移",
+    "level": "公告",
+    "summary": "同一型号延长每题可用时间后，内部数学研究评估提高了 11.2 个百分点。",
+    "change": "在普通 max 推理档之外，Persistent 模式允许系统在同一请求上持续核查、修正并再次尝试。在视频输入上，模型把多帧一起编码，并能用更高帧率回看选定片段。发布页用同一型号的两种推理预算展示差异，适合把增加推理资源与重新训练模型这两条改进路径分开。",
+    "evidence": "厂商内部一组高难数学研究问题上，max 档为 67.3%，每题至多给 24 小时的 Persistent 模式为 78.5%。相对增幅约 16.6%，两数相减是 11.2 个百分点。",
+    "limit": "时间上限并非每题实际耗时，内部题集也无法完整复测。系统卡确认使用强化学习训练推理模型，未据此公开各项增益的单独贡献。",
+    "transfer": "可用可验证的定价数值题研究额外计算的价值，例如检查有限差分解的边界条件、网格收敛与看涨看跌平价。",
+    "test": "固定模型与数值工具，对同批解析解已知的合成期权题比较一次短答、一次长答和等总预算多次短答加校验。若长答只多写解释而误差与违规率不降，拒绝额外预算。",
+    "links": [
+      {
+        "name": "发布页 · Persistent mode",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+      },
+      {
+        "name": "系统卡 · §1.1 Model Data and Training",
+        "url": "https://deploymentsafety.openai.com/gpt-6-3-astra"
+      }
+    ],
+    "lesson": "08"
+  },
+  {
+    "id": "nano-banana-3",
+    "date": "2026-12-08",
+    "title": "Nano Banana 3 把图像编辑细化到对象边界",
+    "original": "Introducing Nano Banana 3",
+    "org": "Google DeepMind",
+    "kind": "模型发布",
+    "mods": [
+      "图像"
+    ],
+    "topics": [
+      "产业应用",
+      "评测"
+    ],
+    "qf": [],
+    "relevance": "通用",
+    "level": "公告",
+    "summary": "可单独选中画面对象，连续改色、换字、移动素材，并输出透明背景。",
+    "change": "过去用整图反复生成来改一处细节，常带来无关区域漂移。新版支持通过点选、涂画或文字说明识别对象的像素边界，还可以指定色值、翻译画面文字或分离图层。评估要同时量目标区域和保护区域。",
+    "evidence": "Google 在发布页区分原生 1K、2K 输出及放大至 4K、8K 的选项，并注明不同产品能使用的功能会有差异。",
+    "limit": "更高的文件分辨率不能证明细小文字、符号或几何比例更准确。文中呈现的编辑样例也没有提供所有请求的失败率。",
+    "transfer": "适合观察视觉生成的可控性。用于研究报告时，表格数字和坐标轴仍宜由原始数据与绘图代码生成。",
+    "test": "准备 20 张带固定文字和色块的自制图，只改一个对象。与整图重生成对照，量目标色差、区域外像素变化和文字误改。任一关键数字被改动就不用于正式图表。",
+    "links": [
+      {
+        "name": "Google 发布 · What’s new 与 What’s improved",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+      }
+    ],
+    "lesson": "10"
+  },
+  {
+    "id": "qwen4-35b",
+    "date": "2026-12-04",
+    "title": "Qwen4-35B-A3B 怎样安排百万上下文",
+    "original": "Qwen/Qwen4-35B-A3B",
+    "org": "阿里通义千问",
+    "kind": "模型发布",
+    "mods": [
+      "语言",
+      "图像",
+      "视频",
+      "多模态"
+    ],
+    "topics": [
+      "架构",
+      "推理",
+      "算力与部署"
+    ],
+    "qf": [
+      "研报与财报",
+      "研究工具"
+    ],
+    "relevance": "可迁移",
+    "level": "技术文档",
+    "summary": "开放权重模型把线性注意力和稀疏注意力交替使用，参数核算还要另看嵌入及多词元预测模块。",
+    "change": "沿用 Qwen3.8-Flash-Next 展示的混合架构思路，每组三层 Gated DeltaNet 后接一层稀疏注意力，再重复十组。前者用状态汇总历史，后者选取部分历史位置。模型卡将主干与额外模块分列，便于复查实际资源需求。",
+    "evidence": "模型卡给出 40 层与原生 1,048,576 token 窗口。主干 35B、激活 3B，另列 20B 的 n-gram 嵌入与 2B 的 MTP。12 月 7 日更新仅更换 MTP 模块，主权重不变。",
+    "limit": "标称窗口说明可接受的长度，无法保证任意位置都能精确找回。主干激活 3B 也不能直接用作部署时全部权重的显存估计。",
+    "transfer": "比较一次读入整份长年报和先检索再读取，重点检查附注中的重述值、单位换算和跨页合计。",
+    "test": "固定原始文本与问题，将同一更正条款轮换到开头、中间和结尾。对比全文与检索方案的正确引用率、峰值内存和延迟。若中段准确率明显下滑，不能仅凭窗口长度取消检索。",
+    "links": [
+      {
+        "name": "模型卡 · Qwen4 Highlights、Model Overview、更新记录",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+      },
+      {
+        "name": "官方仓库 · 2026-12-04 权重发布",
+        "url": "https://github.com/QwenLM/Qwen4/blob/main/README.md"
+      }
+    ],
+    "lesson": "06"
+  },
+  {
+    "id": "gemini-4-live",
+    "date": "2026-12-02",
+    "title": "Gemini 4 Live 把首段语音和任务完成分开测",
+    "original": "Gemini 4 Live & Gemini 4 Live Translate: Real-time AI",
+    "org": "Google DeepMind",
+    "kind": "模型发布",
+    "mods": [
+      "音频",
+      "语言",
+      "视频",
+      "多模态"
+    ],
+    "topics": [
+      "推理",
+      "智能体",
+      "评测"
+    ],
+    "qf": [
+      "研报与财报",
+      "风险与宏观"
+    ],
+    "relevance": "可迁移",
+    "level": "公告",
+    "summary": "新一代语音助手可先发出回应，再并行处理多步任务。首段语音更快并不保证正确译文更早到达。",
+    "change": "Gemini 4 Live 可在简单对话与复杂工具任务之间切换推理强度。独立的 Live Translate 版本主打流式语音翻译，支持超过 70 种语言。两个版本分别需要测首音、最终成功率和译文延迟。",
+    "evidence": "相对 3.8 Live，Google 报告初始响应延迟从一秒以上降至 0.39 秒，4 Live 高推理档 Tau Voice v2 得分 79.6%，对照为 65.1%。翻译版自动评估覆盖 12 个语言对的 1,500 个语音片段。",
+    "limit": "这些结果对应不同任务，不能把 0.39 秒套到翻译版，也不能把 12 个语言对的平均效果外推到每种语言、口音或金融术语。",
+    "transfer": "研究央行发布会实时译文时，首个声音、首次给出数字和完成否定词修正的时间点可能不同。应保留原音时间戳和版本。",
+    "test": "用预录的中英文模拟问答，加入先说错再更正的利率和基点。与完整句子翻译对照，逐项量首音、最终正确译文时延和方向误译。若仅首音提早，撤回时效改进判断。",
+    "links": [
+      {
+        "name": "Google 发布 · Faster conversations、Smoother translation",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+      }
+    ],
+    "lesson": "10"
+  },
+  {
+    "id": "glm-54",
+    "date": "2026-11-23",
+    "title": "GLM-5.4 重复使用同一组层以增加计算深度",
+    "original": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
+    "org": "智谱 Z.ai",
+    "kind": "模型发布",
+    "mods": [
+      "语言",
+      "图像",
+      "视频",
+      "多模态"
+    ],
+    "topics": [
+      "架构",
+      "推理",
+      "算力与部署"
+    ],
+    "qf": [
+      "研究工具"
+    ],
+    "relevance": "可迁移",
+    "level": "公告",
+    "summary": "Loop Transformer 重复执行共享层，用额外的前向计算换取深度，参数量与每个词元的工作量需要分开记。",
+    "change": "智谱将一段共享网络多次用于同一词元的计算。其说明中，第二轮可以复用第一轮筛选过的稀疏键值，同时保留本轮滑动窗口内的新键值。相比直接堆叠独立层，权重可以复用，但仍需额外计算。",
+    "evidence": "官方架构说明将技术验证分成 1B、4B、30B 和 750B 四档，并报告有相同参数量、循环版本训练总计算约多 10% 的对照。团队也提示部分任务可能出现过长思考。",
+    "limit": "等参数量没有控制训练计算量，且单个词元经过更多层时，即便生成词元更少，端到端延迟也未必更低。",
+    "transfer": "在小模型上复现层复用，检验它能否帮助有重复步骤的表格核对任务。只测数值和资源开销，不推断市场预测能力。",
+    "test": "用相同生成器造跨行合计题，对比单次共享块、两次共享块和两段独立块。分别按等参数、等计算预算报告精度与耗时。若等计算下优势消失，保留节约参数的解释。",
+    "links": [
+      {
+        "name": "智谱发布 · The Loop Architecture",
+        "url": "https://z.ai/blog/glm-5.4"
+      },
+      {
+        "name": "官方权重与部署入口",
+        "url": "https://huggingface.co/zai-org/GLM-5.4"
+      },
+      {
+        "name": "接口文档 · 输入与输出类型",
+        "url": "https://docs.z.ai/guides/llm/glm-5.4"
+      }
+    ],
+    "lesson": "04"
+  },
+  {
+    "id": "gemini-4-neon",
+    "date": "2026-11-18",
+    "title": "Gemini 4 Neon 同一模型换运行框架差多少",
+    "original": "Introducing Gemini 4 Neon",
+    "org": "Google DeepMind",
+    "kind": "模型发布",
+    "mods": [
+      "语言",
+      "图像",
+      "音频",
+      "视频",
+      "多模态"
+    ],
+    "topics": [
+      "智能体",
+      "评测",
+      "推理"
+    ],
+    "qf": [
+      "研究工具",
+      "研报与财报"
+    ],
+    "relevance": "可迁移",
+    "level": "公告",
+    "summary": "同款模型在两套代理运行框架里的编程成绩相差 26.2 个百分点，模型版本只是实验记录的一部分。",
+    "change": "Neon 可将表格、PDF、图表和音视频放到同一个百万词元上下文。Google 同时展示了模型在轻量代码代理和自家开发环境中的成绩。对开发任务而言，工具、上下文管理与执行循环都可能改变最终结果。",
+    "evidence": "发布页列出 SWE-sweep 的 mini-SWE 框架为 12.8%，Google Antigravity 为 39.0%。另在密集专业图表阅读评测 Chartography 报 73.5%。两套任务的指标不可混算。",
+    "limit": "发布页未提供只改一项工具、固定全部推理成本的消融。26.2 个百分点是两套配置的差异，无法单独归于某一个组件。",
+    "transfer": "在复现量化论文时，保留数据快照、脚本运行环境、可见单测、错误反馈和每题预算，才能判断改进来自模型还是工具流程。",
+    "test": "同一模型修复同一批有日期错位的回测脚本。一组只读题，一组允许执行测试，控制总用时并单列工具成本。若隐藏日期样例的通过率不升，不把更多交互当成泛化。",
+    "links": [
+      {
+        "name": "官方发布 · Enterprise work 与 SWE-sweep 对照",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+      }
+    ],
+    "lesson": "09"
+  },
+  {
+    "id": "omni-12-flash",
+    "date": "2026-11-05",
+    "title": "Gemini Omni 1.2 Flash 视频变长后单条更省吗",
+    "original": "Gemini Omni 1.2 Flash: 15-second video and lower pricing",
+    "org": "Google DeepMind",
+    "kind": "模型发布",
+    "mods": [
+      "视频",
+      "图像",
+      "音频",
+      "多模态"
+    ],
+    "topics": [
+      "算力与部署",
+      "产业应用"
+    ],
+    "qf": [],
+    "relevance": "通用",
+    "level": "公告",
+    "summary": "720p 视频的每秒价格下调三成，但若每次都生成到新版时长上限，单条费用会略增。",
+    "change": "相较 Omni 1.1，新版单次原生视频时长从 10 秒延长到 15 秒，可按一秒递增选取 3 至 15 秒。开发者可以结合参考图、短动作片段和声音提示，先生成低分辨率版本，再多轮编辑或放大。",
+    "evidence": "Google 报告 720p 每秒 0.07 美元，比 1.1 低 30%。按该报价反推，忽略附加服务，旧版 10 秒约 1.00 美元，新版 10 秒约 0.70 美元，15 秒约 1.05 美元。",
+    "limit": "这是按公开单价的算术推算，未计多次生成、放大、审核和失败重试。一次可生成的时长上升并不说明跨镜头的一致性提高。",
+    "transfer": "主要体现多媒体服务的计费单位与可用成品成本差异。适合研究技术供给和成本结构，不能由一次降价推算企业利润变化。",
+    "test": "固定同一组原创物体运动任务，先以 10 秒等长比较，再单列 15 秒组。盲审物体恒定性、文字正确率，计入废片和重试。每条合格成品费用未降就不宣称制作成本下降。",
+    "links": [
+      {
+        "name": "Google 发布 · 720p 定价、Longer clips 与参考输入",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/"
+      }
+    ],
+    "lesson": "10"
+  },
+  {
+    "id": "images-26",
+    "date": "2026-11-04",
+    "title": "Images 2.6 把画面质量和规划强度拆开",
+    "original": "Introducing Images 2.6",
+    "org": "OpenAI",
+    "kind": "模型发布",
+    "mods": [
+      "图像"
+    ],
+    "topics": [
+      "推理",
+      "产业应用"
+    ],
+    "qf": [],
+    "relevance": "通用",
+    "level": "公告",
+    "summary": "图像生成增加规划复杂度设置，简单编辑与多约束画面可以分别分配计算。",
+    "change": "Images 2.6 在 API 中提供 Flare 与 Sunburst。开发者除了设置图像细节质量，还可以用 complexity 参数调节规划投入。官方建议简单编辑先试较低复杂度，涉及多对象和约束时再提高。",
+    "evidence": "发布页称图像生成比之前快 50%，其中 Flare 在低质量档最快约 6 秒。Sunburst 在中高质量档侧重编辑轮次之间的视觉一致性。",
+    "limit": "最快样例不代表平均耗时，速度提高 50% 也不能直接改写成耗时减半。公告未给出可完全复算的任务混合与延迟分布。",
+    "transfer": "这是一项通用的推理资源分配案例。图像生成质量与能否正确读出财报、保持坐标刻度属于不同评估问题。",
+    "test": "同一版本、分辨率与质量档，交叉运行低高复杂度和单对象、多约束两类提示。统计文字约束命中率与延迟分位数。若复杂度只增加耗时，简单任务保留低档。",
+    "links": [
+      {
+        "name": "OpenAI 发布 · Faster iteration、complexity 参数",
+        "url": "https://openai.com/index/introducing-images-2-6/"
+      }
+    ],
+    "lesson": "10"
+  },
+  {
+    "id": "kimi-k31-pro",
+    "date": "2026-10-24",
+    "title": "Kimi K3.1 Pro 的财务研究分数测到哪一步",
+    "original": "Kimi K3.1 Pro Tech Blog: Advancing Open Intelligence",
+    "org": "月之暗面",
+    "kind": "模型发布",
+    "mods": [
+      "语言",
+      "图像",
+      "多模态"
+    ],
+    "topics": [
+      "架构",
+      "后训练",
+      "智能体",
+      "评测"
+    ],
+    "qf": [
+      "研报与财报",
+      "研究工具"
+    ],
+    "relevance": "直接研究",
+    "level": "技术文档",
+    "summary": "模型公开了稀疏注意力与联合强化学习方案，并单列财务分析任务，给复核研究流程提供了具体起点。",
+    "change": "在 K3 基础上，团队采用跨领域联合强化学习，把部分全注意力层替换成门控稀疏注意力。模型卡列出 69 层 KDA 加 24 层门控 DSA，2.8T 总参数、104B 激活参数。财务评测另含跨文档检索与数值推理。",
+    "evidence": "厂商报告 OfficeQA Pro v2 得分 64.4、Frontier Finance 得分 58.6。内部 Financial Research 任务考查证据与截止日约束下的可审计研究，相比 K3 提升 11.6 分。",
+    "limit": "财务工作流得分与市场超额收益没有直接换算关系。内部任务难以独立核对，架构与后训练同时改变，也无法分离各自贡献。",
+    "transfer": "优先考查财报重述、会计期间和脚注引用是否正确。把被修订数字带入历史截面会破坏后续因子研究的信息时点。",
+    "test": "将同一公司的首次披露与修订版配成两套快照，用原文检索加公式作为基线。固定可见日期，记录正确数字、引用页码与越界引用次数。若将未来修订写回过去，停止接入回测。",
+    "links": [
+      {
+        "name": "官方研究博客 · Finance",
+        "url": "https://www.kimi.ai/blog/kimi-k3-1-pro"
+      },
+      {
+        "name": "开放权重模型卡 · §2、§3 与评测脚注",
+        "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
+      },
+      {
+        "name": "官方研究目录 · 发布日",
+        "url": "https://www.kimi.ai/blog/"
+      }
+    ],
+    "lesson": "11"
+  },
+  {
+    "id": "seedance-25",
+    "date": "2026-07-31",
+    "title": "Seedance 2.5 单次音视频生成从十五秒到三十秒",
+    "original": "One-take Creation, Flexible Referencing Introducing Seedance 2.5",
+    "org": "字节跳动 Seed",
+    "kind": "模型发布",
+    "mods": [
+      "视频",
+      "音频",
+      "图像",
+      "多模态"
+    ],
+    "topics": [
+      "架构",
+      "产业应用"
+    ],
+    "qf": [],
+    "relevance": "通用",
+    "level": "公告",
+    "summary": "Seedance 将单次音视频生成的时长上限翻倍，并允许多类参考素材同时约束输出。",
+    "change": "团队沿用 2.0 的音视频联合生成架构，把单次连续生成和多轮续写分开。新版增强跨镜头参考控制，用户可以同时指定主体、动作与音频线索。跟踪这类进步时，要观察长片段后半段对早期约束的保留。",
+    "evidence": "首发公告将 2.0 单次 15 秒与 2.5 单次 30 秒作对照，并列出一次最多可引用 30 张图、10 段视频及 10 段音频。更长作品涉及后续扩展。",
+    "limit": "参考输入数量只是接口上限，多轮续写后的总长度也不能当作单次生成长度。无法从展示样例推断各种题材下的稳定成功率。",
+    "transfer": "适合跟踪视频制作流程对长时序约束的处理。若将合成视频用于研究数据增强，要单列合成来源并在真实留出数据验证。",
+    "test": "用原创几何物体做三个连续镜头，对比一次生成 30 秒与两段各 15 秒拼接。逐秒检查物体身份、运动方向和声音同步。若后半段错误增多，时长翻倍只算容量进步。",
+    "links": [
+      {
+        "name": "ByteDance Seed 发布 · 单次时长与多模态引用上限",
+        "url": "https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5"
+      }
+    ],
+    "lesson": "10"
+  }
+]

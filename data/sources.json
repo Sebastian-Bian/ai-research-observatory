@@ -1,0 +1,386 @@
+[
+  {
+    "id": "openai",
+    "name": "OpenAI",
+    "group": "模型与实验室",
+    "url": "https://openai.com/news/rss.xml",
+    "home": "https://openai.com/news/",
+    "format": "feed"
+  },
+  {
+    "id": "claude-news",
+    "name": "Anthropic · 动态",
+    "group": "模型与实验室",
+    "url": "https://www.anthropic.com/news",
+    "home": "https://www.anthropic.com/news",
+    "format": "anthropic"
+  },
+  {
+    "id": "claude-research",
+    "name": "Anthropic · 研究",
+    "group": "模型与实验室",
+    "url": "https://www.anthropic.com/research",
+    "home": "https://www.anthropic.com/research",
+    "format": "anthropic"
+  },
+  {
+    "id": "claude-engineering",
+    "name": "Anthropic · 工程",
+    "group": "工程与开源",
+    "url": "https://www.anthropic.com/engineering",
+    "home": "https://www.anthropic.com/engineering",
+    "format": "anthropic"
+  },
+  {
+    "id": "deepseek",
+    "name": "DeepSeek",
+    "group": "模型与实验室",
+    "url": "https://api-docs.deepseek.com/updates/",
+    "home": "https://api-docs.deepseek.com/updates/",
+    "format": "deepseek"
+  },
+  {
+    "id": "kimi",
+    "name": "Kimi · 月之暗面",
+    "group": "模型与实验室",
+    "url": "https://www.kimi.com/blog/",
+    "home": "https://www.kimi.com/blog/",
+    "format": "kimi"
+  },
+  {
+    "id": "mistral",
+    "name": "Mistral AI",
+    "group": "模型与实验室",
+    "url": "https://mistral.ai/news/",
+    "home": "https://mistral.ai/news/",
+    "format": "mistral"
+  },
+  {
+    "id": "deepmind",
+    "name": "Google DeepMind",
+    "group": "模型与实验室",
+    "url": "https://deepmind.google/blog/rss.xml",
+    "home": "https://deepmind.google/blog/",
+    "format": "feed"
+  },
+  {
+    "id": "google",
+    "name": "Google Research",
+    "group": "模型与实验室",
+    "url": "https://research.google/blog/rss/",
+    "home": "https://research.google/blog/",
+    "format": "feed"
+  },
+  {
+    "id": "google-ai",
+    "name": "Google AI",
+    "group": "模型与实验室",
+    "url": "https://blog.google/technology/ai/rss/",
+    "home": "https://blog.google/innovation-and-ai/",
+    "format": "feed"
+  },
+  {
+    "id": "apple",
+    "name": "Apple ML Research",
+    "group": "模型与实验室",
+    "url": "https://machinelearning.apple.com/rss.xml",
+    "home": "https://machinelearning.apple.com/research/",
+    "format": "feed"
+  },
+  {
+    "id": "msr",
+    "name": "Microsoft Research",
+    "group": "模型与实验室",
+    "url": "https://www.microsoft.com/en-us/research/feed/",
+    "home": "https://www.microsoft.com/en-us/research/blog/",
+    "format": "feed"
+  },
+  {
+    "id": "amazon",
+    "name": "Amazon Science",
+    "group": "模型与实验室",
+    "url": "https://www.amazon.science/index.rss",
+    "home": "https://www.amazon.science/",
+    "format": "feed"
+  },
+  {
+    "id": "runway",
+    "name": "Runway Research",
+    "group": "模型与实验室",
+    "url": "https://runwayml.com/research",
+    "home": "https://runwayml.com/research",
+    "format": "runway"
+  },
+  {
+    "id": "stability",
+    "name": "Stability AI",
+    "group": "模型与实验室",
+    "url": "https://stability.ai/news",
+    "home": "https://stability.ai/news",
+    "format": "stability"
+  },
+  {
+    "id": "eleven",
+    "name": "ElevenLabs",
+    "group": "模型与实验室",
+    "url": "https://elevenlabs.io/blog/rss.xml",
+    "home": "https://elevenlabs.io/blog",
+    "format": "feed"
+  },
+  {
+    "id": "hf",
+    "name": "Hugging Face",
+    "group": "工程与开源",
+    "url": "https://huggingface.co/blog/feed.xml",
+    "home": "https://huggingface.co/blog",
+    "format": "feed"
+  },
+  {
+    "id": "nvidia",
+    "name": "NVIDIA Developer",
+    "group": "工程与开源",
+    "url": "https://developer.nvidia.com/blog/feed/",
+    "home": "https://developer.nvidia.com/blog/",
+    "format": "feed"
+  },
+  {
+    "id": "aws",
+    "name": "AWS Machine Learning",
+    "group": "工程与开源",
+    "url": "https://aws.amazon.com/blogs/machine-learning/feed/",
+    "home": "https://aws.amazon.com/blogs/machine-learning/",
+    "format": "feed"
+  },
+  {
+    "id": "pytorch",
+    "name": "PyTorch",
+    "group": "工程与开源",
+    "url": "https://pytorch.org/blog/feed.xml",
+    "home": "https://pytorch.org/blog/",
+    "format": "feed"
+  },
+  {
+    "id": "qlib",
+    "name": "Microsoft Qlib",
+    "group": "工程与开源",
+    "url": "https://github.com/microsoft/qlib/releases.atom",
+    "home": "https://github.com/microsoft/qlib/releases",
+    "format": "github"
+  },
+  {
+    "id": "chronos",
+    "name": "Amazon Chronos",
+    "group": "工程与开源",
+    "url": "https://github.com/amazon-science/chronos-forecasting/releases.atom",
+    "home": "https://github.com/amazon-science/chronos-forecasting/releases",
+    "format": "github"
+  },
+  {
+    "id": "timesfm",
+    "name": "Google TimesFM",
+    "group": "工程与开源",
+    "url": "https://github.com/google-research/timesfm/releases.atom",
+    "home": "https://github.com/google-research/timesfm/releases",
+    "format": "github"
+  },
+  {
+    "id": "sglang",
+    "name": "SGLang",
+    "group": "工程与开源",
+    "url": "https://github.com/sgl-project/sglang/releases.atom",
+    "home": "https://github.com/sgl-project/sglang/releases",
+    "format": "github"
+  },
+  {
+    "id": "transformers",
+    "name": "Transformers",
+    "group": "工程与开源",
+    "url": "https://github.com/huggingface/transformers/releases.atom",
+    "home": "https://github.com/huggingface/transformers/releases",
+    "format": "github"
+  },
+  {
+    "id": "ax-q-fin",
+    "name": "arXiv · 量化金融",
+    "group": "金融与经济",
+    "url": "https://export.arxiv.org/api/query?search_query=cat:q-fin.*&start=0&max_results=200&sortBy=submittedDate&sortOrder=descending",
+    "home": "https://arxiv.org/list/q-fin/recent",
+    "format": "arxiv"
+  },
+  {
+    "id": "ax-cs.AI",
+    "name": "arXiv · 人工智能",
+    "group": "论文与会议",
+    "url": "https://export.arxiv.org/api/query?search_query=cat:cs.AI&start=0&max_results=80&sortBy=submittedDate&sortOrder=descending",
+    "home": "https://arxiv.org/list/cs.AI/recent",
+    "format": "arxiv"
+  },
+  {
+    "id": "ax-cs.LG",
+    "name": "arXiv · 机器学习",
+    "group": "论文与会议",
+    "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LG&start=0&max_results=100&sortBy=submittedDate&sortOrder=descending",
+    "home": "https://arxiv.org/list/cs.LG/recent",
+    "format": "arxiv"
+  },
+  {
+    "id": "ax-cs.CL",
+    "name": "arXiv · 语言处理",
+    "group": "论文与会议",
+    "url": "https://export.arxiv.org/api/query?search_query=cat:cs.CL&start=0&max_results=90&sortBy=submittedDate&sortOrder=descending",
+    "home": "https://arxiv.org/list/cs.CL/recent",
+    "format": "arxiv"
+  },
+  {
+    "id": "ax-cs.CV",
+    "name": "arXiv · 计算机视觉",
+    "group": "论文与会议",
+    "url": "https://export.arxiv.org/api/query?search_query=cat:cs.CV&start=0&max_results=90&sortBy=submittedDate&sortOrder=descending",
+    "home": "https://arxiv.org/list/cs.CV/recent",
+    "format": "arxiv"
+  },
+  {
+    "id": "ax-cs.SD",
+    "name": "arXiv · 声音",
+    "group": "论文与会议",
+    "url": "https://export.arxiv.org/api/query?search_query=cat:cs.SD&start=0&max_results=60&sortBy=submittedDate&sortOrder=descending",
+    "home": "https://arxiv.org/list/cs.SD/recent",
+    "format": "arxiv"
+  },
+  {
+    "id": "ax-cs.RO",
+    "name": "arXiv · 机器人",
+    "group": "论文与会议",
+    "url": "https://export.arxiv.org/api/query?search_query=cat:cs.RO&start=0&max_results=60&sortBy=submittedDate&sortOrder=descending",
+    "home": "https://arxiv.org/list/cs.RO/recent",
+    "format": "arxiv"
+  },
+  {
+    "id": "ax-stat.ML",
+    "name": "arXiv · 统计学习",
+    "group": "论文与会议",
+    "url": "https://export.arxiv.org/api/query?search_query=cat:stat.ML&start=0&max_results=60&sortBy=submittedDate&sortOrder=descending",
+    "home": "https://arxiv.org/list/stat.ML/recent",
+    "format": "arxiv"
+  },
+  {
+    "id": "ax-series",
+    "name": "arXiv · 时间序列",
+    "group": "论文与会议",
+    "url": "https://export.arxiv.org/api/query?search_query=ti:%22time%20series%22&start=0&max_results=100&sortBy=submittedDate&sortOrder=descending",
+    "home": "https://arxiv.org/search/?query=time+series&searchtype=title",
+    "format": "arxiv"
+  },
+  {
+    "id": "daily",
+    "name": "Hugging Face · Daily Papers",
+    "group": "论文与会议",
+    "url": "https://huggingface.co/api/daily_papers",
+    "home": "https://huggingface.co/papers",
+    "format": "daily"
+  },
+  {
+    "id": "fed",
+    "name": "美联储工作论文",
+    "group": "金融与经济",
+    "url": "https://www.federalreserve.gov/feeds/working_papers.xml",
+    "home": "https://www.federalreserve.gov/econres/feds/",
+    "format": "feed"
+  },
+  {
+    "id": "bis",
+    "name": "BIS 工作论文",
+    "group": "金融与经济",
+    "url": "https://www.bis.org/doclist/wppubls.rss",
+    "home": "https://www.bis.org/research/index.htm",
+    "format": "feed"
+  },
+  {
+    "id": "ecb",
+    "name": "欧洲央行工作论文",
+    "group": "金融与经济",
+    "url": "https://www.ecb.europa.eu/rss/wppub.html",
+    "home": "https://www.ecb.europa.eu/pub/research/working-papers/html/index.en.html",
+    "format": "feed"
+  },
+  {
+    "id": "nmi",
+    "name": "Nature Machine Intelligence",
+    "group": "论文与会议",
+    "url": "https://api.crossref.org/journals/2522-5839/works?sort=created&order=desc&rows=40&select=DOI,title,author,published-online,published,container-title,abstract,type,update-to",
+    "home": "https://www.nature.com/natmachintell/",
+    "format": "crossref"
+  },
+  {
+    "id": "aaai",
+    "name": "AAAI Proceedings",
+    "group": "论文与会议",
+    "url": "https://api.crossref.org/journals/2374-3468/works?sort=created&order=desc&rows=40&select=DOI,title,author,published-online,published,container-title,abstract,type,update-to",
+    "home": "https://ojs.aaai.org/index.php/AAAI",
+    "format": "crossref"
+  },
+  {
+    "id": "qf",
+    "name": "Quantitative Finance",
+    "group": "金融与经济",
+    "url": "https://api.crossref.org/journals/1469-7688/works?sort=created&order=desc&rows=40&select=DOI,title,author,published-online,published,container-title,abstract,type,update-to",
+    "home": "https://www.tandfonline.com/journals/rquf20",
+    "format": "crossref"
+  },
+  {
+    "id": "sifin",
+    "name": "SIAM Journal on Financial Mathematics",
+    "group": "金融与经济",
+    "url": "https://api.crossref.org/journals/1945-497X/works?sort=created&order=desc&rows=40&select=DOI,title,author,published-online,published,container-title,abstract,type,update-to",
+    "home": "https://www.siam.org/publications/siam-journals/siam-journal-on-financial-mathematics/",
+    "format": "crossref"
+  },
+  {
+    "id": "jf",
+    "name": "The Journal of Finance",
+    "group": "金融与经济",
+    "url": "https://api.crossref.org/journals/0022-1082/works?sort=created&order=desc&rows=40&select=DOI,title,author,published-online,published,container-title,abstract,type,update-to",
+    "home": "https://afajof.org/",
+    "format": "crossref"
+  },
+  {
+    "id": "jfe",
+    "name": "Journal of Financial Economics",
+    "group": "金融与经济",
+    "url": "https://api.crossref.org/journals/0304-405X/works?sort=created&order=desc&rows=40&select=DOI,title,author,published-online,published,container-title,abstract,type,update-to",
+    "home": "https://www.sciencedirect.com/journal/journal-of-financial-economics",
+    "format": "crossref"
+  },
+  {
+    "id": "rfs",
+    "name": "Review of Financial Studies",
+    "group": "金融与经济",
+    "url": "https://api.crossref.org/journals/0893-9454/works?sort=created&order=desc&rows=40&select=DOI,title,author,published-online,published,container-title,abstract,type,update-to",
+    "home": "https://academic.oup.com/rfs",
+    "format": "crossref"
+  },
+  {
+    "id": "jfec",
+    "name": "Journal of Financial Econometrics",
+    "group": "金融与经济",
+    "url": "https://api.crossref.org/journals/1479-8409/works?sort=created&order=desc&rows=40&select=DOI,title,author,published-online,published,container-title,abstract,type,update-to",
+    "home": "https://academic.oup.com/jfec",
+    "format": "crossref"
+  },
+  {
+    "id": "ijf",
+    "name": "International Journal of Forecasting",
+    "group": "金融与经济",
+    "url": "https://api.crossref.org/journals/0169-2070/works?sort=created&order=desc&rows=40&select=DOI,title,author,published-online,published,container-title,abstract,type,update-to",
+    "home": "https://forecasters.org/publications/international-journal-of-forecasting/",
+    "format": "crossref"
+  },
+  {
+    "id": "nber",
+    "name": "NBER Working Papers",
+    "group": "金融与经济",
+    "url": "https://api.crossref.org/prefixes/10.3386/works?sort=created&order=desc&rows=100&select=DOI,title,author,published-online,published,container-title,abstract,type,update-to",
+    "home": "https://www.nber.org/papers",
+    "format": "crossref"
+  }
+]

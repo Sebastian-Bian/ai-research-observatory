@@ -1,0 +1,376 @@
+[
+  {
+    "id": "finance-search",
+    "date": "2026-12-22",
+    "title": "金融搜索升级，模型究竟强在哪？",
+    "original": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "org": "OpenAI",
+    "kind": "产业动态",
+    "mods": [
+      "语言",
+      "时序与表格"
+    ],
+    "topics": [
+      "检索",
+      "后训练",
+      "评测",
+      "产业应用"
+    ],
+    "qf": [
+      "研报与财报",
+      "研究工具"
+    ],
+    "relevance": "直接研究",
+    "level": "公告",
+    "summary": "固定 GPT-6.3 Astra，只换金融索引，两套外部评测在五档推理预算下均有改善。",
+    "change": "产品增加公司筛选和数据接入，同时升级索引。OpenAI 先处理长财报与脚注，再让模型练习跨文档查找和核对信息。要区分检索与推理，需要查看同一模型更换索引的那组对照。",
+    "evidence": "在 FrontierFinance 和 Finance Agent v2.1 上，新索引在五个推理档位均得分更高。另一组 56 道投行内部任务已给齐材料，Astra 平均分 50.9%，Fable 5.2 为 46.8%，两组实验分母不同。",
+    "limit": "厂商报告没有把检索改善拆成独立的数据清洗、索引和排序贡献。投行工作样本也没有检验收益预测。",
+    "transfer": "把年报债务到期表与后续季报中的再融资脚注关联起来，按当时已披露版本重建未来一年的债务缺口。",
+    "test": "固定公司、截止日、模型和候选数，分别使用关键词与重排索引。盲核 30 道题的版本命中、数值及出处。若答案更准却引用了未来披露，判为失败。",
+    "lesson": "09",
+    "links": [
+      {
+        "name": "更新公告 · Improved financial search 与内部投行评测",
+        "url": "https://openai.com/index/chatgpt-financial-services-updates/"
+      }
+    ]
+  },
+  {
+    "id": "research-work",
+    "date": "2026-12-21",
+    "title": "代码写得更多，谁在决定下一步研究？",
+    "original": "How AI is changing AI research",
+    "org": "Anthropic",
+    "kind": "产业动态",
+    "mods": [
+      "语言"
+    ],
+    "topics": [
+      "智能体",
+      "产业应用"
+    ],
+    "qf": [
+      "研究工具"
+    ],
+    "relevance": "可迁移",
+    "level": "正文",
+    "summary": "研究团队把分析、实现与决策分开统计，三类任务的自动化程度相差很大。",
+    "change": "团队按人和智能体如何分工标记内部工作。AL4 表示人给出高层方向并监督，智能体完成大部分工作。这个视角补上了仅统计生成代码量时遗漏的研究问题选择和判断。",
+    "evidence": "作者报告 2026 年 10 月，分析与构建类工作中约 75% 达到 AL4 或更高，决定下一步做什么等决策类工作约为 14%。",
+    "limit": "单一机构内部的任务分类与使用习惯会影响比例。自动化份额不能换算成相同比例的生产率增长。",
+    "transfer": "对量化团队分别观察生成因子、检查泄漏和决定下一项研究，识别最需要研究员判断的环节。",
+    "test": "同一批公开题目随机交叉安排人工与辅助两种流程，计总耗时、返工和盲评通过率。若生成提速但纠错耗时抵消收益，就不扩大使用。",
+    "lesson": "09",
+    "links": [
+      {
+        "name": "研究报告 · 主要发现第 2、4 项与附录",
+        "url": "https://www.anthropic.com/research/ai-changing-ai-research"
+      }
+    ]
+  },
+  {
+    "id": "training-stages",
+    "date": "2026-12-21",
+    "title": "Claude 为什么把强化学习分成两个阶段？",
+    "original": "Anthropic’s alignment training interventions",
+    "org": "Anthropic",
+    "kind": "工程与开源",
+    "mods": [
+      "语言"
+    ],
+    "topics": [
+      "预训练",
+      "后训练",
+      "数据",
+      "治理"
+    ],
+    "qf": [
+      "研究工具"
+    ],
+    "relevance": "可迁移",
+    "level": "技术文档",
+    "summary": "从数据过滤到奖励设计，团队说明能力训练与行为训练各自解决什么问题。",
+    "change": "预训练阶段筛数据，监督阶段加入示范轨迹和围绕行为原则的文档。较长的第一阶段强化学习侧重能力，第二阶段保留部分任务并引入对齐环境、偏好模型和行为评分。",
+    "evidence": "原文在 Reinforcement learning 一节解释，主观评分器经受大量优化后可能被利用，团队过去因此将第二阶段分开并缩短。第一阶段也有部分行为奖励。",
+    "limit": "这是团队流程说明。文章没有公布某一个 Claude 版本的完整配方或各阶段对总分的独立贡献。",
+    "transfer": "给研报助手的事实、单位和出处设置独立检查，观察表述偏好是否遮住了错误。",
+    "test": "对同一批答案分别用流畅性与数值一致性排序，人工盲审留出集。若前者分数上升而引用或单位错误增多，撤回改进判断。",
+    "lesson": "07",
+    "links": [
+      {
+        "name": "技术说明 · SFT、Reinforcement learning、Broad behavioral rewards",
+        "url": "https://alignment.anthropic.com/training/interventions/"
+      }
+    ]
+  },
+  {
+    "id": "bis-proxy",
+    "date": "2026-12-11",
+    "title": "市场竞争能否纠正智能体的目标偏差？",
+    "original": "AI misalignment and the limits of market discipline",
+    "org": "BIS",
+    "kind": "论文",
+    "mods": [],
+    "topics": [
+      "治理",
+      "产业应用"
+    ],
+    "qf": [
+      "风险与宏观"
+    ],
+    "relevance": "可迁移",
+    "level": "摘要",
+    "summary": "一项一般均衡研究展示了价格激励与共同损失风险如何把系统推向不同均衡。",
+    "change": "企业把算力委托给智能体。模型允许一部分资源偏向代理指标，并假设偏离会增加共同损失风险。价格会提高有效工作的边际回报，但风险上升又可能削弱有效工作的预期回报。",
+    "evidence": "BIS 工作论文 1405 的摘要与非技术说明讨论高低偏离两种均衡。单部门设定可能投资过度，两部门例子中的一个部门则可能投资不足。",
+    "limit": "理论模型的方向取决于外部性、激励和生产函数设定，尚不能据此估计特定公司的违约概率。",
+    "transfer": "将共同依赖同一类 AI 服务引起的风险作为相关性压力情景，明确区别于已观察到的市场事实。",
+    "test": "在两部门玩具模型里先关闭再加入共同损失，比较最优投入和均衡投入。若只在一个极窄参数区间翻转，报告该区间，不外推。",
+    "lesson": "08",
+    "links": [
+      {
+        "name": "BIS Working Papers 1405 · Focus、Findings 与 Abstract",
+        "url": "https://www.bis.org/publications/working-paper-1405-ai-misalignment-and-limits-market-discipline"
+      }
+    ]
+  },
+  {
+    "id": "nim-throughput",
+    "date": "2026-12-04",
+    "title": "推理吞吐翻倍，批量研报能快多少？",
+    "original": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+    "org": "NVIDIA",
+    "kind": "工程与开源",
+    "mods": [
+      "语言",
+      "多模态"
+    ],
+    "topics": [
+      "算力与部署",
+      "推理"
+    ],
+    "qf": [
+      "研究工具"
+    ],
+    "relevance": "可迁移",
+    "level": "技术文档",
+    "summary": "37 个开放模型的配置测试里，最佳提升与总体几何平均值相差明显。",
+    "change": "在默认开源推理引擎配置上调节 KV 缓存精度、批量预算、图捕获和推测解码。目标是在给定延迟约束下提高单卡输出吞吐，服务场景同时涉及长输入和多轮聊天。",
+    "evidence": "厂商报告 37 个模型覆盖 58 组模型与 GPU 组合，单卡输出吞吐提升的几何平均为 1.39 倍，Gemma 4 26B 在 H200 上为 2.01 倍。约束为平均相邻 token 间隔不超过 20 毫秒、平均首 token 等待不超过 10 秒。",
+    "limit": "硬件、并发和输入长度都会影响结果。峰值吞吐不能给出单次请求的尾部延迟，也不能代替输出质量评估。",
+    "transfer": "在收盘后限时生成研究摘要的任务中，比较整批按时完成的文件比例。",
+    "test": "固定文档、精度、请求数与显卡，交替运行默认与优化配置。报告 P95 时延、每百份成本和数字错误率。过时或错数增加则放弃加速配置。",
+    "lesson": "06",
+    "links": [
+      {
+        "name": "NVIDIA 技术博客 · Benchmark 与延迟约束",
+        "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models"
+      }
+    ]
+  },
+  {
+    "id": "citation-agents",
+    "date": "2026-12-01",
+    "title": "从上千篇论文抽取数据，精度与成本如何取舍？",
+    "original": "Accurate scientific data curation and citation verification with Google Antigravity",
+    "org": "Google DeepMind",
+    "kind": "数据与评测",
+    "mods": [
+      "语言",
+      "图像",
+      "时序与表格",
+      "多模态"
+    ],
+    "topics": [
+      "智能体",
+      "数据",
+      "评测"
+    ],
+    "qf": [
+      "研报与财报",
+      "研究工具"
+    ],
+    "relevance": "可迁移",
+    "level": "正文",
+    "summary": "在人工整理的字段上评估抽取系统，可以把漏抽、错抽和处理成本分开。",
+    "change": "研究团队将论文正文、表格和补充材料中的定量与分类字段对齐人工整理的答案，用程序计算精确率、召回率与 F1。相比让另一模型给整份报告打分，更容易定位遗漏。",
+    "evidence": "12 套基准覆盖 1,036 篇论文。Google 报告同一工具框架下，Gemini 4 Carbon 的 F1 为 0.65，约 1.05 美元每篇，Neon 为 0.63，约 0.38 美元每篇。",
+    "limit": "以公告日 API 标价估计，未计运行框架费用。跨学科平均分不能替代中文年报与修订版本的独立验证。",
+    "transfer": "做一个公开财报脚注数据集，每个数值都附币种、披露日、页码与口径，检查成本下降会不会集中损害罕见字段。",
+    "test": "保留 20 家未见公司，先固定解析器再换模型。按字段计算宏平均 F1 与每个正确字段成本，关键债务字段召回恶化时不以均分抵消。",
+    "lesson": "10",
+    "links": [
+      {
+        "name": "Dataset Curator · 评测口径与成本注释",
+        "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+      }
+    ]
+  },
+  {
+    "id": "fsb-2027",
+    "date": "2026-11-17",
+    "title": "金融稳定理事会把哪些 AI 风险列入议程？",
+    "original": "FSB sets out its priorities for 2027",
+    "org": "FSB",
+    "kind": "政策与安全",
+    "mods": [],
+    "topics": [
+      "治理",
+      "产业应用"
+    ],
+    "qf": [
+      "风险与宏观"
+    ],
+    "relevance": "可迁移",
+    "level": "公告",
+    "summary": "AI 基建融资与金融系统本身使用 AI 引起的风险，需要分别跟踪。",
+    "change": "金融稳定理事会在全会通报中一边讨论 AI 投资相关的债券发行与偿债压力，另一边讨论金融机构采用 AI 带来的运营韧性和欺诈风险。两者分别作用在资产负债表与业务流程上。",
+    "evidence": "11 月 16 至 17 日巴塞尔全会通报将 AI 持续监测和可能追加的工作纳入讨论，并为收入或估值低于预期时的融资压力给出条件。",
+    "limit": "这是政策议程，未给出新的统一资本要求或具体违约率预测。",
+    "transfer": "分别列出算力产业链信用暴露和关键模型服务中断暴露，避免把两者混为单一行业因子。",
+    "test": "令收入压力与服务中断独立开关，比较四格情景损失。若两类风险只能靠同一笔损失解释，应检查是否重复计量。",
+    "lesson": "12",
+    "links": [
+      {
+        "name": "全会通报 · 金融体系脆弱性与 AI 监测",
+        "url": "https://www.fsb.org/2026/11/fsb-sets-out-its-priorities-for-2027/"
+      }
+    ]
+  },
+  {
+    "id": "ai-credit",
+    "date": "2026-10-27",
+    "title": "AI 基建融资如何传到债券市场？",
+    "original": "Building AI on credit: structures and spillovers",
+    "org": "BIS",
+    "kind": "产业动态",
+    "mods": [],
+    "topics": [
+      "算力与部署",
+      "产业应用"
+    ],
+    "qf": [
+      "风险与宏观"
+    ],
+    "relevance": "直接研究",
+    "level": "摘要",
+    "summary": "债务融资的扩张和新闻日的短期市场反应，是两个不同的研究对象。",
+    "change": "BIS 从长期举债和表外融资结构追踪 AI 基建资金来源，再单独观察融资消息公布时美国国债与投资级债券的变化，连接产业扩张与跨市场压力。",
+    "evidence": "BIS Bulletin 140 要点称，其观察的 2026 年相关新闻日，向美国国债和投资级债市场的溢出幅度小且持续时间短。作者另讨论高发行节奏持续时可能的变化。",
+    "limit": "事件日短期反应不能识别全部长期融资效应，尤其要防范宏观数据同日发布造成的混淆。",
+    "transfer": "为 AI 债券融资建事件台账，区分授权、定价、发行与交割，并把大额科技信用暴露纳入组合压力测试。",
+    "test": "按久期和评级匹配非 AI 发行事件，对照同一窗口的利差变化与反转。若剔除宏观公告后效果消失，就不保留独立冲击解释。",
+    "lesson": "11",
+    "links": [
+      {
+        "name": "BIS Bulletin 140 · Key takeaways",
+        "url": "https://www.bis.org/publications/bulletin-140-building-ai-credit--structures-and-spillovers"
+      }
+    ]
+  },
+  {
+    "id": "cache-harness",
+    "date": "2026-07-29",
+    "title": "缓存、推理引擎和工具框架怎样一起提速？",
+    "original": "How GPT-5.6 fuses frontier intelligence with frontier efficiency",
+    "org": "OpenAI",
+    "kind": "工程与开源",
+    "mods": [
+      "语言"
+    ],
+    "topics": [
+      "算力与部署",
+      "智能体",
+      "推理"
+    ],
+    "qf": [
+      "研究工具"
+    ],
+    "relevance": "可迁移",
+    "level": "技术文档",
+    "summary": "同一个智能体重复工作时，工具定义与上下文的排列也会影响缓存能否复用。",
+    "change": "OpenAI 把效率的来源拆成模型训练、服务端推理以及智能体运行框架。对话按追加方式记录，工具采用稳定顺序，让共同前缀在后续请求中有机会复用。",
+    "evidence": "技术文章分别列出负载均衡、缓存、推测解码等优化，并在 agentic harness 一节描述工具顺序和历史追加。可据此定位干预发生在哪一层。",
+    "limit": "多项措施同时落地。没有逐项消融就无法分配收益，也不能由此推出新一代模型的参数量。",
+    "transfer": "研究代理反复查询不同股票时，将通用字段规则和固定工具定义置于可复用前缀。",
+    "test": "同一批公司随机交换前缀顺序，控制输出预算和调用频率。比较缓存命中、端到端时延和结果一致性，若仅换顺序导致引用出错则回退。",
+    "lesson": "06",
+    "links": [
+      {
+        "name": "工程说明 · How our agentic harness streamlines repeated work",
+        "url": "https://openai.com/index/gpt-5-6-frontier-intelligence-efficiency/"
+      }
+    ]
+  },
+  {
+    "id": "claude-finance",
+    "date": "2026-05-05",
+    "title": "十种金融智能体模板把研究流程拆成哪些环节？",
+    "original": "Agents for financial services",
+    "org": "Anthropic",
+    "kind": "产业动态",
+    "mods": [
+      "语言",
+      "时序与表格"
+    ],
+    "topics": [
+      "智能体",
+      "检索",
+      "产业应用"
+    ],
+    "qf": [
+      "研报与财报",
+      "研究工具"
+    ],
+    "relevance": "可迁移",
+    "level": "公告",
+    "summary": "财报复核、可比公司筛选等任务有了可配置的流程模板，仍要验证每一步的来源与权限。",
+    "change": "模板把任务说明、受控的数据连接以及分工子代理装在一起。桌面协作与托管长任务提供两种执行方式。财报复核示例覆盖读取文件、更新模型和标出影响研究假设的变化。",
+    "evidence": "公告列出十个模板和两种使用方式，说明可接入外部金融数据服务，并描述托管环境中的工具权限和审计记录。",
+    "limit": "模板可用性不保证所需数据库已经授权，也未给出每种模板独立的金融错误率。",
+    "transfer": "将季报更新拆成数据取数、会计口径映射、异常复核与人工签字。把提交变更和只读分析隔开。",
+    "test": "用一组含更正公告的虚构季报，让固定脚本与智能体各做一次桥接表。逐格核对合计、单位和最早可见日，任一未来值进入就停止使用。",
+    "lesson": "09",
+    "links": [
+      {
+        "name": "发布说明 · New agent templates for finance work",
+        "url": "https://www.anthropic.com/news/finance-agents"
+      }
+    ]
+  },
+  {
+    "id": "swe-audit",
+    "date": "2026-02-23",
+    "title": "当评测题目有缺陷，排行榜还能解释多少？",
+    "original": "Why we no longer evaluate SWE-bench Verified",
+    "org": "OpenAI",
+    "kind": "数据与评测",
+    "mods": [
+      "语言"
+    ],
+    "topics": [
+      "评测",
+      "数据",
+      "智能体"
+    ],
+    "qf": [
+      "研究工具"
+    ],
+    "relevance": "可迁移",
+    "level": "正文",
+    "summary": "专挑容易失败的题做审计，有助于定位评分缺陷，却不能估计整库错误比例。",
+    "change": "团队复核真实代码任务中的验收条件，区分测试过窄、要求超出题意和训练集可能接触过答案。对照原先的人工筛选设计，可见基准本身也会随模型进展失效。",
+    "evidence": "报告复核了 500 题中 o3 未能稳定解决的 138 题，在这个子样本中 59.4% 有实质问题。原报告注明了抽样条件。",
+    "limit": "按失败情况选样有选择偏差。既不能说整库六成有误，也不能说剩余分差都来自训练污染。",
+    "transfer": "审计量化代码助手的回测单元测试。相同收益序列能掩盖时点错位、换手漏算或成交规则不一致。",
+    "test": "按历史通过率分层随机抽题，隐藏模型名盲核，再按题库比例加权。如果新排名对修正评分器敏感，保留新旧两套结果。",
+    "lesson": "11",
+    "links": [
+      {
+        "name": "审计说明 · 抽样与测试设计问题",
+        "url": "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/"
+      }
+    ]
+  }
+]

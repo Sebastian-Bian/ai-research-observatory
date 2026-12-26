@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44" fill="none">
+<defs><linearGradient id="a" x1="0" y1="40" x2="43" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#254eef"/><stop offset="1" stop-color="#8764ff"/></linearGradient></defs>
+<rect width="44" height="44" rx="13" fill="url(#a)"/><g transform="translate(22,22) rotate(-30)" stroke="white" stroke-width="1.55"><ellipse rx="17" ry="6"/><ellipse rx="17" ry="6" transform="rotate(60)"/><ellipse rx="17" ry="6" transform="rotate(120)"/></g><circle cx="22" cy="22" r="2.6" fill="white"/></svg>
