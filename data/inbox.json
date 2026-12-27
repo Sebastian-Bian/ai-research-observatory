@@ -1,340 +1,340 @@
 {
- "updated": "2026-12-27T00:03:51+00:00",
+ "updated": "2026-12-27T06:33:56+00:00",
  "status": {
   "openai": {
    "ok": true,
-   "checked": "2026-12-27T00:00:20+00:00",
-   "success": "2026-12-27T00:00:20+00:00",
+   "checked": "2026-12-27T06:32:03+00:00",
+   "success": "2026-12-27T06:32:03+00:00",
    "count": 80,
    "error": ""
   },
   "claude-news": {
    "ok": true,
-   "checked": "2026-12-27T00:00:20+00:00",
-   "success": "2026-12-27T00:00:20+00:00",
+   "checked": "2026-12-27T06:32:02+00:00",
+   "success": "2026-12-27T06:32:02+00:00",
    "count": 25,
    "error": ""
   },
   "claude-research": {
    "ok": true,
-   "checked": "2026-12-27T00:00:21+00:00",
-   "success": "2026-12-27T00:00:21+00:00",
+   "checked": "2026-12-27T06:32:03+00:00",
+   "success": "2026-12-27T06:32:03+00:00",
    "count": 24,
    "error": ""
   },
   "claude-engineering": {
    "ok": true,
-   "checked": "2026-12-27T00:00:23+00:00",
-   "success": "2026-12-27T00:00:23+00:00",
+   "checked": "2026-12-27T06:32:04+00:00",
+   "success": "2026-12-27T06:32:04+00:00",
    "count": 24,
    "error": ""
   },
   "deepseek": {
    "ok": true,
-   "checked": "2026-12-27T00:00:20+00:00",
-   "success": "2026-12-27T00:00:20+00:00",
+   "checked": "2026-12-27T06:32:04+00:00",
+   "success": "2026-12-27T06:32:04+00:00",
    "count": 27,
    "error": ""
   },
   "kimi": {
    "ok": true,
-   "checked": "2026-12-27T00:00:21+00:00",
-   "success": "2026-12-27T00:00:21+00:00",
+   "checked": "2026-12-27T06:32:04+00:00",
+   "success": "2026-12-27T06:32:04+00:00",
    "count": 11,
    "error": ""
   },
   "mistral": {
    "ok": true,
-   "checked": "2026-12-27T00:00:21+00:00",
-   "success": "2026-12-27T00:00:21+00:00",
+   "checked": "2026-12-27T06:32:04+00:00",
+   "success": "2026-12-27T06:32:04+00:00",
    "count": 45,
    "error": ""
   },
   "deepmind": {
    "ok": true,
-   "checked": "2026-12-27T00:00:21+00:00",
-   "success": "2026-12-27T00:00:21+00:00",
+   "checked": "2026-12-27T06:32:04+00:00",
+   "success": "2026-12-27T06:32:04+00:00",
    "count": 45,
    "error": ""
   },
   "google": {
    "ok": true,
-   "checked": "2026-12-27T00:00:21+00:00",
-   "success": "2026-12-27T00:00:21+00:00",
+   "checked": "2026-12-27T06:32:05+00:00",
+   "success": "2026-12-27T06:32:05+00:00",
    "count": 45,
    "error": ""
   },
   "google-ai": {
    "ok": true,
-   "checked": "2026-12-27T00:00:21+00:00",
-   "success": "2026-12-27T00:00:21+00:00",
+   "checked": "2026-12-27T06:32:04+00:00",
+   "success": "2026-12-27T06:32:04+00:00",
    "count": 20,
    "error": ""
   },
   "apple": {
    "ok": true,
-   "checked": "2026-12-27T00:00:21+00:00",
-   "success": "2026-12-27T00:00:21+00:00",
+   "checked": "2026-12-27T06:32:05+00:00",
+   "success": "2026-12-27T06:32:05+00:00",
    "count": 10,
    "error": ""
   },
   "msr": {
    "ok": true,
-   "checked": "2026-12-27T00:00:22+00:00",
-   "success": "2026-12-27T00:00:22+00:00",
+   "checked": "2026-12-27T06:32:05+00:00",
+   "success": "2026-12-27T06:32:05+00:00",
    "count": 10,
    "error": ""
   },
   "amazon": {
    "ok": true,
-   "checked": "2026-12-27T00:00:22+00:00",
-   "success": "2026-12-27T00:00:22+00:00",
+   "checked": "2026-12-27T06:32:05+00:00",
+   "success": "2026-12-27T06:32:05+00:00",
    "count": 25,
    "error": ""
   },
   "runway": {
    "ok": true,
-   "checked": "2026-12-27T00:00:22+00:00",
-   "success": "2026-12-27T00:00:22+00:00",
+   "checked": "2026-12-27T06:32:05+00:00",
+   "success": "2026-12-27T06:32:05+00:00",
    "count": 3,
    "error": ""
   },
   "stability": {
    "ok": true,
-   "checked": "2026-12-27T00:00:23+00:00",
-   "success": "2026-12-27T00:00:23+00:00",
+   "checked": "2026-12-27T06:32:05+00:00",
+   "success": "2026-12-27T06:32:05+00:00",
    "count": 20,
    "error": ""
   },
   "eleven": {
    "ok": true,
-   "checked": "2026-12-27T00:00:22+00:00",
-   "success": "2026-12-27T00:00:22+00:00",
+   "checked": "2026-12-27T06:32:05+00:00",
+   "success": "2026-12-27T06:32:05+00:00",
    "count": 45,
    "error": ""
   },
   "hf": {
    "ok": true,
-   "checked": "2026-12-27T00:00:19+00:00",
-   "success": "2026-12-27T00:00:19+00:00",
+   "checked": "2026-12-27T06:32:02+00:00",
+   "success": "2026-12-27T06:32:02+00:00",
    "count": 45,
    "error": ""
   },
   "nvidia": {
    "ok": true,
-   "checked": "2026-12-27T00:00:22+00:00",
-   "success": "2026-12-27T00:00:22+00:00",
+   "checked": "2026-12-27T06:32:05+00:00",
+   "success": "2026-12-27T06:32:05+00:00",
    "count": 45,
    "error": ""
   },
   "aws": {
    "ok": true,
-   "checked": "2026-12-27T00:00:23+00:00",
-   "success": "2026-12-27T00:00:23+00:00",
+   "checked": "2026-12-27T06:32:06+00:00",
+   "success": "2026-12-27T06:32:06+00:00",
    "count": 20,
    "error": ""
   },
   "pytorch": {
    "ok": true,
-   "checked": "2026-12-27T00:00:23+00:00",
-   "success": "2026-12-27T00:00:23+00:00",
+   "checked": "2026-12-27T06:32:06+00:00",
+   "success": "2026-12-27T06:32:06+00:00",
    "count": 10,
    "error": ""
   },
   "qlib": {
    "ok": true,
-   "checked": "2026-12-27T00:00:20+00:00",
-   "success": "2026-12-27T00:00:20+00:00",
+   "checked": "2026-12-27T06:32:02+00:00",
+   "success": "2026-12-27T06:32:02+00:00",
    "count": 5,
    "error": ""
   },
   "chronos": {
    "ok": true,
-   "checked": "2026-12-27T00:00:21+00:00",
-   "success": "2026-12-27T00:00:21+00:00",
+   "checked": "2026-12-27T06:32:04+00:00",
+   "success": "2026-12-27T06:32:04+00:00",
    "count": 10,
    "error": ""
   },
   "timesfm": {
    "ok": true,
-   "checked": "2026-12-27T00:00:23+00:00",
-   "success": "2026-12-27T00:00:23+00:00",
+   "checked": "2026-12-27T06:32:05+00:00",
+   "success": "2026-12-27T06:32:05+00:00",
    "count": 6,
    "error": ""
   },
   "sglang": {
    "ok": true,
-   "checked": "2026-12-27T00:00:24+00:00",
-   "success": "2026-12-27T00:00:24+00:00",
+   "checked": "2026-12-27T06:32:09+00:00",
+   "success": "2026-12-27T06:32:09+00:00",
    "count": 10,
    "error": ""
   },
   "transformers": {
    "ok": true,
-   "checked": "2026-12-27T00:00:26+00:00",
-   "success": "2026-12-27T00:00:26+00:00",
+   "checked": "2026-12-27T06:32:11+00:00",
+   "success": "2026-12-27T06:32:11+00:00",
    "count": 10,
    "error": ""
   },
   "ax-q-fin": {
    "ok": true,
-   "checked": "2026-12-27T00:01:58+00:00",
-   "success": "2026-12-27T00:01:58+00:00",
+   "checked": "2026-12-27T06:32:03+00:00",
+   "success": "2026-12-27T06:32:03+00:00",
    "count": 42,
    "error": ""
   },
   "ax-cs.AI": {
    "ok": true,
-   "checked": "2026-12-27T00:02:14+00:00",
-   "success": "2026-12-27T00:02:14+00:00",
+   "checked": "2026-12-27T06:32:07+00:00",
+   "success": "2026-12-27T06:32:07+00:00",
    "count": 80,
    "error": ""
   },
   "ax-cs.LG": {
    "ok": true,
-   "checked": "2026-12-27T00:01:16+00:00",
-   "success": "2026-12-27T00:01:16+00:00",
+   "checked": "2026-12-27T06:32:11+00:00",
+   "success": "2026-12-27T06:32:11+00:00",
    "count": 100,
    "error": ""
   },
   "ax-cs.CL": {
    "ok": true,
-   "checked": "2026-12-27T00:02:27+00:00",
-   "success": "2026-12-27T00:02:27+00:00",
+   "checked": "2026-12-27T06:32:15+00:00",
+   "success": "2026-12-27T06:32:15+00:00",
    "count": 90,
    "error": ""
   },
   "ax-cs.CV": {
    "ok": true,
-   "checked": "2026-12-27T00:02:42+00:00",
-   "success": "2026-12-27T00:02:42+00:00",
+   "checked": "2026-12-27T06:32:19+00:00",
+   "success": "2026-12-27T06:32:19+00:00",
    "count": 90,
    "error": ""
   },
   "ax-cs.SD": {
-   "ok": false,
-   "checked": "2026-12-27T00:03:21+00:00",
-   "count": 0,
-   "error": "curl 28",
-   "success": "2026-12-26T20:26:12+00:00"
+   "ok": true,
+   "checked": "2026-12-27T06:32:22+00:00",
+   "success": "2026-12-27T06:32:22+00:00",
+   "count": 60,
+   "error": ""
   },
   "ax-cs.RO": {
-   "ok": false,
-   "checked": "2026-12-27T00:03:34+00:00",
-   "count": 0,
-   "error": "HTTP 429",
-   "success": "2026-12-26T20:26:15+00:00"
+   "ok": true,
+   "checked": "2026-12-27T06:32:26+00:00",
+   "success": "2026-12-27T06:32:26+00:00",
+   "count": 60,
+   "error": ""
   },
   "ax-stat.ML": {
-   "ok": false,
-   "checked": "2026-12-27T00:03:48+00:00",
-   "count": 0,
-   "error": "HTTP 429",
-   "success": "2026-12-26T20:26:19+00:00"
+   "ok": true,
+   "checked": "2026-12-27T06:32:30+00:00",
+   "success": "2026-12-27T06:32:30+00:00",
+   "count": 60,
+   "error": ""
   },
   "ax-series": {
-   "ok": false,
-   "checked": "2026-12-27T00:03:51+00:00",
-   "count": 0,
-   "error": "HTTP 429",
-   "success": "2026-12-26T20:26:23+00:00"
+   "ok": true,
+   "checked": "2026-12-27T06:32:34+00:00",
+   "success": "2026-12-27T06:32:34+00:00",
+   "count": 36,
+   "error": ""
   },
   "daily": {
    "ok": true,
-   "checked": "2026-12-27T00:00:20+00:00",
-   "success": "2026-12-27T00:00:20+00:00",
+   "checked": "2026-12-27T06:32:03+00:00",
+   "success": "2026-12-27T06:32:03+00:00",
    "count": 45,
    "error": ""
   },
   "fed": {
    "ok": true,
-   "checked": "2026-12-27T00:00:23+00:00",
-   "success": "2026-12-27T00:00:23+00:00",
+   "checked": "2026-12-27T06:32:05+00:00",
+   "success": "2026-12-27T06:32:05+00:00",
    "count": 2,
    "error": ""
   },
   "bis": {
    "ok": true,
-   "checked": "2026-12-27T00:00:23+00:00",
-   "success": "2026-12-27T00:00:23+00:00",
+   "checked": "2026-12-27T06:32:06+00:00",
+   "success": "2026-12-27T06:32:06+00:00",
    "count": 2,
    "error": ""
   },
   "ecb": {
    "ok": true,
-   "checked": "2026-12-27T00:00:23+00:00",
-   "success": "2026-12-27T00:00:23+00:00",
+   "checked": "2026-12-27T06:32:06+00:00",
+   "success": "2026-12-27T06:32:06+00:00",
    "count": 4,
    "error": ""
   },
   "nmi": {
    "ok": true,
-   "checked": "2026-12-27T00:00:33+00:00",
-   "success": "2026-12-27T00:00:33+00:00",
+   "checked": "2026-12-27T06:32:09+00:00",
+   "success": "2026-12-27T06:32:09+00:00",
    "count": 40,
    "error": ""
   },
   "aaai": {
    "ok": true,
-   "checked": "2026-12-27T00:00:41+00:00",
-   "success": "2026-12-27T00:00:41+00:00",
+   "checked": "2026-12-27T06:32:22+00:00",
+   "success": "2026-12-27T06:32:22+00:00",
    "count": 40,
    "error": ""
   },
   "qf": {
    "ok": true,
-   "checked": "2026-12-27T00:00:46+00:00",
-   "success": "2026-12-27T00:00:46+00:00",
+   "checked": "2026-12-27T06:32:31+00:00",
+   "success": "2026-12-27T06:32:31+00:00",
    "count": 2,
    "error": ""
   },
   "sifin": {
    "ok": true,
-   "checked": "2026-12-27T00:00:53+00:00",
-   "success": "2026-12-27T00:00:53+00:00",
+   "checked": "2026-12-27T06:32:54+00:00",
+   "success": "2026-12-27T06:32:54+00:00",
    "count": 6,
    "error": ""
   },
   "jf": {
    "ok": true,
-   "checked": "2026-12-27T00:01:02+00:00",
-   "success": "2026-12-27T00:01:02+00:00",
+   "checked": "2026-12-27T06:33:18+00:00",
+   "success": "2026-12-27T06:33:18+00:00",
    "count": 1,
    "error": ""
   },
   "jfe": {
    "ok": true,
-   "checked": "2026-12-27T00:01:11+00:00",
-   "success": "2026-12-27T00:01:11+00:00",
+   "checked": "2026-12-27T06:33:26+00:00",
+   "success": "2026-12-27T06:33:26+00:00",
    "count": 1,
    "error": ""
   },
   "rfs": {
    "ok": true,
-   "checked": "2026-12-27T00:01:20+00:00",
-   "success": "2026-12-27T00:01:20+00:00",
+   "checked": "2026-12-27T06:33:35+00:00",
+   "success": "2026-12-27T06:33:35+00:00",
    "count": 0,
    "error": ""
   },
   "jfec": {
    "ok": true,
-   "checked": "2026-12-27T00:01:29+00:00",
-   "success": "2026-12-27T00:01:29+00:00",
+   "checked": "2026-12-27T06:33:44+00:00",
+   "success": "2026-12-27T06:33:44+00:00",
    "count": 6,
    "error": ""
   },
   "ijf": {
    "ok": true,
-   "checked": "2026-12-27T00:01:36+00:00",
-   "success": "2026-12-27T00:01:36+00:00",
+   "checked": "2026-12-27T06:33:51+00:00",
+   "success": "2026-12-27T06:33:51+00:00",
    "count": 5,
    "error": ""
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-27T00:01:46+00:00",
-   "success": "2026-12-27T00:01:46+00:00",
-   "count": 7,
+   "checked": "2026-12-27T06:33:56+00:00",
+   "success": "2026-12-27T06:33:56+00:00",
+   "count": 8,
    "error": ""
   }
  },
@@ -479,7 +479,7 @@
    "title": "CPformer: A Multi-Scale Cross-Patch Transformer for Time Series Forecasting",
    "url": "https://arxiv.org/abs/2612.40413v1",
    "authors": "Sanjeev Shrestha, Hui Liu, Yifan Zhang",
-   "source": "ax-cs.LG",
+   "source": "ax-series",
    "date": "2026-12-24",
    "kind": "论文",
    "mods": [
@@ -669,7 +669,7 @@
    "title": "Cross-conformal Gaussian process regression with locally adaptive prediction intervals for reliable data-driven electric motor design",
    "url": "https://arxiv.org/abs/2612.41079v1",
    "authors": "Dimitrios Loukrezis",
-   "source": "ax-cs.LG",
+   "source": "ax-stat.ML",
    "date": "2026-12-24",
    "kind": "论文",
    "mods": [],
@@ -982,7 +982,7 @@
    "title": "Distance based feature selection for microRNA-cancer classification",
    "url": "https://arxiv.org/abs/2612.41404v1",
    "authors": "Aljosa Marjanovic, Annika Betken, Catharina Gerarda Maria Groothuis-Oudshoorn, Johan de Rooij, Katharina Proksch",
-   "source": "ax-cs.LG",
+   "source": "ax-stat.ML",
    "date": "2026-12-24",
    "kind": "论文",
    "mods": [],
@@ -1611,10 +1611,12 @@
    "title": "Adapting Strong Receding-Horizon Quadruped Stair Policies: Action Selection, Dynamics Identification, Tracking Compensation, and Capability Retention",
    "url": "https://arxiv.org/abs/2612.40820v1",
    "authors": "Yumu Wang",
-   "source": "ax-cs.LG",
+   "source": "ax-cs.RO",
    "date": "2026-12-24",
    "kind": "论文",
-   "mods": [],
+   "mods": [
+    "具身"
+   ],
    "topics": [
     "治理"
    ],
@@ -1859,7 +1861,7 @@
    "title": "Human vs. AI: Do Automated Audio Aesthetic Scores By Meta Audiobox Overlap with Human Perceived Music Complexity? A Study of Popular Drum Patterns",
    "url": "https://arxiv.org/abs/2612.41032v1",
    "authors": "Jakub F. Juranek",
-   "source": "ax-cs.LG",
+   "source": "ax-cs.SD",
    "date": "2026-12-24",
    "kind": "论文",
    "mods": [
@@ -2326,7 +2328,7 @@
    "title": "Non-crossing prediction intervals with kernel sum-of-squares",
    "url": "https://arxiv.org/abs/2612.40814v1",
    "authors": "Sébastien Da Veiga, Louis Allain",
-   "source": "ax-cs.LG",
+   "source": "ax-stat.ML",
    "date": "2026-12-24",
    "kind": "论文",
    "mods": [],
@@ -2700,7 +2702,7 @@
    "title": "MoRA-World: A World Robots Can Practice In",
    "url": "https://arxiv.org/abs/2612.40964v1",
    "authors": "Ye Fang, Shuai Yang, Xin Ma, Yixuan Li, Dongzhou Cheng, Gengxiong Zhuang, Weizhi Xue, Taoran Yi, Owen Cheng, Xingwu Zhang, Maoke Yang, Weizhi Chen, Yuxi Wei, Fan Feng, Xiruo Wang …",
-   "source": "ax-cs.CV",
+   "source": "ax-cs.RO",
    "date": "2026-12-24",
    "kind": "论文",
    "mods": [
@@ -2941,7 +2943,7 @@
    "title": "Efficient Randomized Sampling for Linear Bandits with Optimal Minimax Regret",
    "url": "https://arxiv.org/abs/2612.40460v1",
    "authors": "Aditya Gopalan",
-   "source": "ax-cs.LG",
+   "source": "ax-stat.ML",
    "date": "2026-12-24",
    "kind": "论文",
    "mods": [],
@@ -3063,7 +3065,7 @@
    "title": "Beyond Exchangeability: A Comprehensive Benchmark of Conformal Prediction Under Covariate Shifts",
    "url": "https://arxiv.org/abs/2612.40461v1",
    "authors": "Yimin Zhao, Rui Wang, Jiuyao Lu, Kevin Z. Lin, Michael C. Wu",
-   "source": "ax-cs.LG",
+   "source": "ax-stat.ML",
    "date": "2026-12-24",
    "kind": "论文",
    "mods": [],
@@ -3096,7 +3098,7 @@
    "title": "SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation",
    "url": "https://arxiv.org/abs/2612.40948v1",
    "authors": "Wenzhi He, Yang Li",
-   "source": "ax-cs.CV",
+   "source": "ax-cs.RO",
    "date": "2026-12-24",
    "kind": "论文",
    "mods": [
@@ -3150,7 +3152,7 @@
    "title": "JASPER: Joint Action-State Prediction with Embedding Regularization",
    "url": "https://arxiv.org/abs/2612.40588v1",
    "authors": "Akash Karnatak, Abhishek Parmar, Anurag Maurya",
-   "source": "ax-cs.LG",
+   "source": "ax-cs.RO",
    "date": "2026-12-24",
    "kind": "论文",
    "mods": [
@@ -3368,7 +3370,7 @@
    "title": "IntelX: Autonomous Indoor Exploration via Local Coverage Gain Prediction and Structure-Aware Planning",
    "url": "https://arxiv.org/abs/2612.40651v1",
    "authors": "Saurav Dosi, Itay Kadosh, Yu Xiang",
-   "source": "ax-cs.CV",
+   "source": "ax-cs.RO",
    "date": "2026-12-24",
    "kind": "论文",
    "mods": [
@@ -3407,7 +3409,7 @@
    "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
    "url": "https://arxiv.org/abs/2612.41454v1",
    "authors": "Ying Wu, Boxuan Dong, Heshuai Li, Xuanchen Liu, Yuanhao Guo, Junyi Hu, Weijia Wu, Zhenxiong Tan, Weihao Yu",
-   "source": "ax-cs.CV",
+   "source": "ax-cs.RO",
    "date": "2026-12-24",
    "kind": "论文",
    "mods": [
@@ -3445,7 +3447,7 @@
    "title": "Safely Optimal: Pure Exploration in Bandits with Unknown Linear Constraints",
    "url": "https://arxiv.org/abs/2612.41198v1",
    "authors": "Udvas Das, Achraf Azize, Debabrota Basu",
-   "source": "ax-cs.LG",
+   "source": "ax-stat.ML",
    "date": "2026-12-24",
    "kind": "论文",
    "mods": [],
@@ -3510,7 +3512,7 @@
    "title": "Score-Only Sampling with Squared-Logarithmic Query Complexity",
    "url": "https://arxiv.org/abs/2612.40584v1",
    "authors": "Qihui Ge, Zhihua Zhang",
-   "source": "ax-cs.LG",
+   "source": "ax-stat.ML",
    "date": "2026-12-24",
    "kind": "论文",
    "mods": [],
@@ -3594,7 +3596,7 @@
    "title": "Inferring counterfactual traffic worlds under heterogeneous driving styles: A diverse interactive world model",
    "url": "https://arxiv.org/abs/2612.40652v1",
    "authors": "Jipu Li, Shan Tian, Marco Diana, Ye Li, Helai Huang, Zhongbin Luo",
-   "source": "ax-cs.CV",
+   "source": "ax-cs.RO",
    "date": "2026-12-24",
    "kind": "论文",
    "mods": [
@@ -3735,7 +3737,7 @@
    "title": "WorldPACE: Physically Aligned Post-Training for Reliable World Modeling",
    "url": "https://arxiv.org/abs/2612.40834v1",
    "authors": "Yuquan Xue, Chuanrui Zhang, Zhiliang Zhu, Zhirui Fang, Jinwei Liu, Baorui Ma, Ziwei Wang",
-   "source": "ax-cs.AI",
+   "source": "ax-cs.RO",
    "date": "2026-12-24",
    "kind": "论文",
    "mods": [
@@ -3752,7 +3754,7 @@
    "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
    "url": "https://arxiv.org/abs/2612.40796v1",
    "authors": "Zikang Zhou, Chantong Wang, Hongxin Chen, Liang Zhong, Yangxin Wu, Yiming Wan, Bin Zhang, Ruixiang Sun, Yi Sun, Kai Liang, Ruoyu Chen, Hua Hu, Xingtai Gui, Chuangrong Chen …",
-   "source": "ax-cs.CV",
+   "source": "ax-cs.RO",
    "date": "2026-12-24",
    "kind": "论文",
    "mods": [
@@ -4080,12 +4082,10 @@
    "title": "Reinforcement Learning from Outcomes Underpays Checking Evidence and Withholding Rare Forbidden Actions in Tool-Using Agents",
    "url": "https://arxiv.org/abs/2612.40924v1",
    "authors": "Yannick Limmer",
-   "source": "ax-cs.CL",
+   "source": "ax-stat.ML",
    "date": "2026-12-24",
    "kind": "论文",
-   "mods": [
-    "语言"
-   ],
+   "mods": [],
    "topics": [
     "后训练",
     "智能体"
@@ -4231,7 +4231,7 @@
    "title": "When Should Robot-Use Agents Forget?",
    "url": "https://arxiv.org/abs/2612.41181v1",
    "authors": "Yi Zhang, Linseng Zhang, Xiqiao Xiong, Xiang Fan, Hongwei Du",
-   "source": "ax-cs.AI",
+   "source": "ax-cs.RO",
    "date": "2026-12-24",
    "kind": "论文",
    "mods": [
@@ -4371,7 +4371,7 @@
    "title": "Creating Music as a Go Player: a Process Reward Model of Music Generation",
    "url": "https://arxiv.org/abs/2612.41009v1",
    "authors": "Ziya Zhou, Hongrui Wang, Haotian Zhou, Jiahao Pan, Bei Liu, Zecheng Li, Jing Li, Jiaxin Yang, Wei Xue, Yike Guo",
-   "source": "ax-cs.CL",
+   "source": "ax-cs.SD",
    "date": "2026-12-24",
    "kind": "论文",
    "mods": [
@@ -4551,7 +4551,7 @@
    "title": "Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots",
    "url": "https://arxiv.org/abs/2612.41439v1",
    "authors": "Jonguk Cheon, Jeonghwa Heo, Seokjin Park, Yeonsoo Park, Gyeongrak Choe, H. Jin Kim, Youngseok Jang",
-   "source": "ax-cs.CV",
+   "source": "ax-cs.RO",
    "date": "2026-12-24",
    "kind": "论文",
    "mods": [
@@ -5065,7 +5065,7 @@
    "title": "One-shot contact-rich manipulation via keypoint-anchored retargeting",
    "url": "https://arxiv.org/abs/2612.41192v1",
    "authors": "Xinjian Deng, Jianhua Liu, Haozhe Wang, Huishi Huang, Hao Gong, Marcelo H. Ang",
-   "source": "ax-cs.CV",
+   "source": "ax-cs.RO",
    "date": "2026-12-24",
    "kind": "论文",
    "mods": [
@@ -5139,7 +5139,7 @@
    "title": "Text-assisted conformal causal inference for randomized trials with missing outcomes",
    "url": "https://arxiv.org/abs/2612.41200v1",
    "authors": "Liangbo Lyu, Tom Hongyi Liu, Fan Li, Bingkai Wang",
-   "source": "ax-cs.LG",
+   "source": "ax-stat.ML",
    "date": "2026-12-24",
    "kind": "论文",
    "mods": [],
@@ -5190,7 +5190,7 @@
    "title": "AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation",
    "url": "https://arxiv.org/abs/2612.41209v1",
    "authors": "Haoyin Fan, Yifan Zhang, Xu Yang, Zilong Huang, Xianyu Shu, Longtao Zeng, Hao Chen, Mengjun Chao, Boren Jiang, Ke Tang, Yucheng Zhang, Shuiqi Cheng, Jiarong Feng, Kai Wang …",
-   "source": "ax-cs.CV",
+   "source": "ax-cs.RO",
    "date": "2026-12-24",
    "kind": "论文",
    "mods": [
@@ -5549,7 +5549,7 @@
    "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
    "url": "https://arxiv.org/abs/2612.41052v1",
    "authors": "Lngel Kyo",
-   "source": "ax-cs.LG",
+   "source": "ax-cs.RO",
    "date": "2026-12-24",
    "kind": "论文",
    "mods": [
@@ -6106,7 +6106,7 @@
    "title": "WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models",
    "url": "https://arxiv.org/abs/2612.41035v1",
    "authors": "Hankyeol Kim, Jinwoo Park, Woojun Lee, Jaeik Park, Pilsung Kang",
-   "source": "ax-cs.AI",
+   "source": "ax-cs.RO",
    "date": "2026-12-24",
    "kind": "论文",
    "mods": [
@@ -6152,7 +6152,7 @@
    "title": "Densely Annealed Importance Sampling: Asymptotic Normality, Adaptive Schedules and Parallel-in-Time Implementation",
    "url": "https://arxiv.org/abs/2612.40430v1",
    "authors": "Arqam Rizwan Patel, Trevor Campbell, Alexandre Bouchard-Côté",
-   "source": "ax-cs.LG",
+   "source": "ax-stat.ML",
    "date": "2026-12-24",
    "kind": "论文",
    "mods": [],
@@ -6168,7 +6168,7 @@
    "title": "Improved Analysis of Stein Variational Gradient Descent",
    "url": "https://arxiv.org/abs/2612.41400v1",
    "authors": "Zijian Liu, Soumyadip Ghosh, Yingdong Lu, Tomasz Nowicki",
-   "source": "ax-cs.LG",
+   "source": "ax-stat.ML",
    "date": "2026-12-24",
    "kind": "论文",
    "mods": [],
@@ -6216,7 +6216,7 @@
    "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
    "url": "https://arxiv.org/abs/2612.41437v1",
    "authors": "Zhexuan Xu, Yuchen Yan, Zuojun Li, Ke Cheng, Changwei Peng, Hao Lin, Chunyang Zhu, Zhen Guo, Zhanpeng Huang, Ranwen Jia, Caizimu Shen, Jialin Zhang, Xu Fu, Lei Ke, Zhijun Chen …",
-   "source": "ax-cs.AI",
+   "source": "ax-cs.RO",
    "date": "2026-12-24",
    "kind": "论文",
    "mods": [
