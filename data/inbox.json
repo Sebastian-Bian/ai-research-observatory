@@ -1,344 +1,402 @@
 {
- "updated": "2026-12-28T07:26:50+00:00",
+ "updated": "2026-12-28T19:26:12+00:00",
  "status": {
   "openai": {
    "ok": true,
-   "checked": "2026-12-28T07:22:23+00:00",
-   "success": "2026-12-28T07:22:23+00:00",
+   "checked": "2026-12-28T19:25:15+00:00",
+   "success": "2026-12-28T19:25:15+00:00",
    "count": 80,
    "error": ""
   },
   "claude-news": {
    "ok": true,
-   "checked": "2026-12-28T07:22:22+00:00",
-   "success": "2026-12-28T07:22:22+00:00",
+   "checked": "2026-12-28T19:25:14+00:00",
+   "success": "2026-12-28T19:25:14+00:00",
    "count": 25,
    "error": ""
   },
   "claude-research": {
    "ok": true,
-   "checked": "2026-12-28T07:22:24+00:00",
-   "success": "2026-12-28T07:22:24+00:00",
+   "checked": "2026-12-28T19:25:15+00:00",
+   "success": "2026-12-28T19:25:15+00:00",
    "count": 24,
    "error": ""
   },
   "claude-engineering": {
    "ok": true,
-   "checked": "2026-12-28T07:22:25+00:00",
-   "success": "2026-12-28T07:22:25+00:00",
+   "checked": "2026-12-28T19:25:17+00:00",
+   "success": "2026-12-28T19:25:17+00:00",
    "count": 24,
    "error": ""
   },
   "deepseek": {
    "ok": true,
-   "checked": "2026-12-28T07:25:38+00:00",
-   "success": "2026-12-28T07:25:38+00:00",
+   "checked": "2026-12-28T19:25:16+00:00",
+   "success": "2026-12-28T19:25:16+00:00",
    "count": 27,
    "error": ""
   },
   "kimi": {
    "ok": true,
-   "checked": "2026-12-28T07:22:24+00:00",
-   "success": "2026-12-28T07:22:24+00:00",
+   "checked": "2026-12-28T19:25:16+00:00",
+   "success": "2026-12-28T19:25:16+00:00",
    "count": 11,
    "error": ""
   },
   "mistral": {
    "ok": true,
-   "checked": "2026-12-28T07:22:25+00:00",
-   "success": "2026-12-28T07:22:25+00:00",
+   "checked": "2026-12-28T19:25:16+00:00",
+   "success": "2026-12-28T19:25:16+00:00",
    "count": 45,
    "error": ""
   },
   "deepmind": {
    "ok": true,
-   "checked": "2026-12-28T07:22:25+00:00",
-   "success": "2026-12-28T07:22:25+00:00",
+   "checked": "2026-12-28T19:25:17+00:00",
+   "success": "2026-12-28T19:25:17+00:00",
    "count": 45,
    "error": ""
   },
   "google": {
    "ok": true,
-   "checked": "2026-12-28T07:22:25+00:00",
-   "success": "2026-12-28T07:22:25+00:00",
+   "checked": "2026-12-28T19:25:17+00:00",
+   "success": "2026-12-28T19:25:17+00:00",
    "count": 45,
    "error": ""
   },
   "google-ai": {
    "ok": true,
-   "checked": "2026-12-28T07:22:25+00:00",
-   "success": "2026-12-28T07:22:25+00:00",
+   "checked": "2026-12-28T19:25:17+00:00",
+   "success": "2026-12-28T19:25:17+00:00",
    "count": 20,
    "error": ""
   },
   "apple": {
    "ok": true,
-   "checked": "2026-12-28T07:22:25+00:00",
-   "success": "2026-12-28T07:22:25+00:00",
+   "checked": "2026-12-28T19:25:17+00:00",
+   "success": "2026-12-28T19:25:17+00:00",
    "count": 10,
    "error": ""
   },
   "msr": {
    "ok": true,
-   "checked": "2026-12-28T07:22:26+00:00",
-   "success": "2026-12-28T07:22:26+00:00",
+   "checked": "2026-12-28T19:25:17+00:00",
+   "success": "2026-12-28T19:25:17+00:00",
    "count": 10,
    "error": ""
   },
   "amazon": {
    "ok": true,
-   "checked": "2026-12-28T07:22:26+00:00",
-   "success": "2026-12-28T07:22:26+00:00",
+   "checked": "2026-12-28T19:25:17+00:00",
+   "success": "2026-12-28T19:25:17+00:00",
    "count": 25,
    "error": ""
   },
   "runway": {
    "ok": true,
-   "checked": "2026-12-28T07:22:26+00:00",
-   "success": "2026-12-28T07:22:26+00:00",
+   "checked": "2026-12-28T19:25:17+00:00",
+   "success": "2026-12-28T19:25:17+00:00",
    "count": 3,
    "error": ""
   },
   "stability": {
    "ok": true,
-   "checked": "2026-12-28T07:22:26+00:00",
-   "success": "2026-12-28T07:22:26+00:00",
+   "checked": "2026-12-28T19:25:17+00:00",
+   "success": "2026-12-28T19:25:17+00:00",
    "count": 20,
    "error": ""
   },
   "eleven": {
    "ok": true,
-   "checked": "2026-12-28T07:22:26+00:00",
-   "success": "2026-12-28T07:22:26+00:00",
+   "checked": "2026-12-28T19:25:17+00:00",
+   "success": "2026-12-28T19:25:17+00:00",
    "count": 45,
    "error": ""
   },
   "hf": {
    "ok": true,
-   "checked": "2026-12-28T07:22:22+00:00",
-   "success": "2026-12-28T07:22:22+00:00",
+   "checked": "2026-12-28T19:25:14+00:00",
+   "success": "2026-12-28T19:25:14+00:00",
    "count": 45,
    "error": ""
   },
   "nvidia": {
    "ok": true,
-   "checked": "2026-12-28T07:22:27+00:00",
-   "success": "2026-12-28T07:22:27+00:00",
+   "checked": "2026-12-28T19:25:18+00:00",
+   "success": "2026-12-28T19:25:18+00:00",
    "count": 45,
    "error": ""
   },
   "aws": {
    "ok": true,
-   "checked": "2026-12-28T07:22:27+00:00",
-   "success": "2026-12-28T07:22:27+00:00",
+   "checked": "2026-12-28T19:25:17+00:00",
+   "success": "2026-12-28T19:25:17+00:00",
    "count": 20,
    "error": ""
   },
   "pytorch": {
    "ok": true,
-   "checked": "2026-12-28T07:22:27+00:00",
-   "success": "2026-12-28T07:22:27+00:00",
+   "checked": "2026-12-28T19:25:18+00:00",
+   "success": "2026-12-28T19:25:18+00:00",
    "count": 10,
    "error": ""
   },
   "qlib": {
    "ok": true,
-   "checked": "2026-12-28T07:22:22+00:00",
-   "success": "2026-12-28T07:22:22+00:00",
+   "checked": "2026-12-28T19:25:15+00:00",
+   "success": "2026-12-28T19:25:15+00:00",
    "count": 5,
    "error": ""
   },
   "chronos": {
    "ok": true,
-   "checked": "2026-12-28T07:22:24+00:00",
-   "success": "2026-12-28T07:22:24+00:00",
+   "checked": "2026-12-28T19:25:16+00:00",
+   "success": "2026-12-28T19:25:16+00:00",
    "count": 10,
    "error": ""
   },
   "timesfm": {
    "ok": true,
-   "checked": "2026-12-28T07:22:25+00:00",
-   "success": "2026-12-28T07:22:25+00:00",
+   "checked": "2026-12-28T19:25:17+00:00",
+   "success": "2026-12-28T19:25:17+00:00",
    "count": 6,
    "error": ""
   },
   "sglang": {
    "ok": true,
-   "checked": "2026-12-28T07:22:29+00:00",
-   "success": "2026-12-28T07:22:29+00:00",
+   "checked": "2026-12-28T19:25:18+00:00",
+   "success": "2026-12-28T19:25:18+00:00",
    "count": 10,
    "error": ""
   },
   "transformers": {
    "ok": true,
-   "checked": "2026-12-28T07:22:30+00:00",
-   "success": "2026-12-28T07:22:30+00:00",
+   "checked": "2026-12-28T19:25:19+00:00",
+   "success": "2026-12-28T19:25:19+00:00",
    "count": 10,
    "error": ""
   },
   "ax-q-fin": {
    "ok": true,
-   "checked": "2026-12-28T07:22:23+00:00",
-   "success": "2026-12-28T07:22:23+00:00",
+   "checked": "2026-12-28T19:25:15+00:00",
+   "success": "2026-12-28T19:25:15+00:00",
    "count": 42,
    "error": ""
   },
   "ax-cs.AI": {
    "ok": true,
-   "checked": "2026-12-28T07:22:27+00:00",
-   "success": "2026-12-28T07:22:27+00:00",
+   "checked": "2026-12-28T19:25:19+00:00",
+   "success": "2026-12-28T19:25:19+00:00",
    "count": 80,
    "error": ""
   },
   "ax-cs.LG": {
    "ok": true,
-   "checked": "2026-12-28T07:22:30+00:00",
-   "success": "2026-12-28T07:22:30+00:00",
+   "checked": "2026-12-28T19:25:22+00:00",
+   "success": "2026-12-28T19:25:22+00:00",
    "count": 100,
    "error": ""
   },
   "ax-cs.CL": {
    "ok": true,
-   "checked": "2026-12-28T07:22:34+00:00",
-   "success": "2026-12-28T07:22:34+00:00",
+   "checked": "2026-12-28T19:25:26+00:00",
+   "success": "2026-12-28T19:25:26+00:00",
    "count": 90,
    "error": ""
   },
   "ax-cs.CV": {
    "ok": true,
-   "checked": "2026-12-28T07:22:38+00:00",
-   "success": "2026-12-28T07:22:38+00:00",
+   "checked": "2026-12-28T19:25:30+00:00",
+   "success": "2026-12-28T19:25:30+00:00",
    "count": 90,
    "error": ""
   },
   "ax-cs.SD": {
    "ok": true,
-   "checked": "2026-12-28T07:22:42+00:00",
-   "success": "2026-12-28T07:22:42+00:00",
+   "checked": "2026-12-28T19:25:33+00:00",
+   "success": "2026-12-28T19:25:33+00:00",
    "count": 60,
    "error": ""
   },
   "ax-cs.RO": {
    "ok": true,
-   "checked": "2026-12-28T07:22:46+00:00",
-   "success": "2026-12-28T07:22:46+00:00",
+   "checked": "2026-12-28T19:25:37+00:00",
+   "success": "2026-12-28T19:25:37+00:00",
    "count": 60,
    "error": ""
   },
   "ax-stat.ML": {
    "ok": true,
-   "checked": "2026-12-28T07:22:49+00:00",
-   "success": "2026-12-28T07:22:49+00:00",
+   "checked": "2026-12-28T19:25:41+00:00",
+   "success": "2026-12-28T19:25:41+00:00",
    "count": 60,
    "error": ""
   },
   "ax-series": {
    "ok": true,
-   "checked": "2026-12-28T07:22:53+00:00",
-   "success": "2026-12-28T07:22:53+00:00",
+   "checked": "2026-12-28T19:25:45+00:00",
+   "success": "2026-12-28T19:25:45+00:00",
    "count": 36,
    "error": ""
   },
   "daily": {
    "ok": true,
-   "checked": "2026-12-28T07:22:23+00:00",
-   "success": "2026-12-28T07:22:23+00:00",
+   "checked": "2026-12-28T19:25:15+00:00",
+   "success": "2026-12-28T19:25:15+00:00",
    "count": 45,
    "error": ""
   },
   "fed": {
    "ok": true,
-   "checked": "2026-12-28T07:22:27+00:00",
-   "success": "2026-12-28T07:22:27+00:00",
+   "checked": "2026-12-28T19:25:18+00:00",
+   "success": "2026-12-28T19:25:18+00:00",
    "count": 2,
    "error": ""
   },
   "bis": {
    "ok": true,
-   "checked": "2026-12-28T07:22:28+00:00",
-   "success": "2026-12-28T07:22:28+00:00",
+   "checked": "2026-12-28T19:25:18+00:00",
+   "success": "2026-12-28T19:25:18+00:00",
    "count": 2,
    "error": ""
   },
   "ecb": {
    "ok": true,
-   "checked": "2026-12-28T07:22:28+00:00",
-   "success": "2026-12-28T07:22:28+00:00",
+   "checked": "2026-12-28T19:25:18+00:00",
+   "success": "2026-12-28T19:25:18+00:00",
    "count": 4,
    "error": ""
   },
   "nmi": {
    "ok": true,
-   "checked": "2026-12-28T07:25:54+00:00",
-   "success": "2026-12-28T07:25:54+00:00",
+   "checked": "2026-12-28T19:25:19+00:00",
+   "success": "2026-12-28T19:25:19+00:00",
    "count": 40,
    "error": ""
   },
   "aaai": {
-   "ok": false,
-   "checked": "2026-12-28T07:26:30+00:00",
-   "count": 0,
-   "error": "curl 28",
-   "success": "2026-12-27T20:59:44+00:00"
+   "ok": true,
+   "checked": "2026-12-28T19:25:23+00:00",
+   "success": "2026-12-28T19:25:23+00:00",
+   "count": 40,
+   "error": ""
   },
   "qf": {
    "ok": true,
-   "checked": "2026-12-28T07:23:44+00:00",
-   "success": "2026-12-28T07:23:44+00:00",
+   "checked": "2026-12-28T19:25:31+00:00",
+   "success": "2026-12-28T19:25:31+00:00",
    "count": 2,
    "error": ""
   },
   "sifin": {
    "ok": true,
-   "checked": "2026-12-28T07:26:50+00:00",
-   "success": "2026-12-28T07:26:50+00:00",
+   "checked": "2026-12-28T19:25:35+00:00",
+   "success": "2026-12-28T19:25:35+00:00",
    "count": 6,
    "error": ""
   },
   "jf": {
    "ok": true,
-   "checked": "2026-12-28T07:24:28+00:00",
-   "success": "2026-12-28T07:24:28+00:00",
+   "checked": "2026-12-28T19:25:43+00:00",
+   "success": "2026-12-28T19:25:43+00:00",
    "count": 1,
    "error": ""
   },
   "jfe": {
    "ok": true,
-   "checked": "2026-12-28T07:24:37+00:00",
-   "success": "2026-12-28T07:24:37+00:00",
+   "checked": "2026-12-28T19:25:47+00:00",
+   "success": "2026-12-28T19:25:47+00:00",
    "count": 1,
    "error": ""
   },
   "rfs": {
    "ok": true,
-   "checked": "2026-12-28T07:24:49+00:00",
-   "success": "2026-12-28T07:24:49+00:00",
+   "checked": "2026-12-28T19:25:53+00:00",
+   "success": "2026-12-28T19:25:53+00:00",
    "count": 0,
    "error": ""
   },
   "jfec": {
    "ok": true,
-   "checked": "2026-12-28T07:25:05+00:00",
-   "success": "2026-12-28T07:25:05+00:00",
+   "checked": "2026-12-28T19:26:00+00:00",
+   "success": "2026-12-28T19:26:00+00:00",
    "count": 6,
    "error": ""
   },
   "ijf": {
    "ok": true,
-   "checked": "2026-12-28T07:25:24+00:00",
-   "success": "2026-12-28T07:25:24+00:00",
+   "checked": "2026-12-28T19:26:06+00:00",
+   "success": "2026-12-28T19:26:06+00:00",
    "count": 5,
    "error": ""
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-28T07:25:32+00:00",
-   "success": "2026-12-28T07:25:32+00:00",
-   "count": 6,
+   "checked": "2026-12-28T19:26:12+00:00",
+   "success": "2026-12-28T19:26:12+00:00",
+   "count": 7,
    "error": ""
   }
  },
  "items": [
+  {
+   "id": "fe812e200199a8362d19",
+   "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+   "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+   "authors": "Vishal Karlupia",
+   "source": "aws",
+   "date": "2026-12-28",
+   "kind": "工程与开源",
+   "mods": [],
+   "topics": [
+    "评测"
+   ],
+   "qf": [],
+   "seen": "2026-12-28T19:26:12+00:00"
+  },
+  {
+   "id": "9d21573280f4457b3c9a",
+   "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+   "authors": "Dan DeLauro",
+   "source": "aws",
+   "date": "2026-12-28",
+   "kind": "工程与开源",
+   "mods": [],
+   "topics": [
+    "智能体"
+   ],
+   "qf": [],
+   "seen": "2026-12-28T19:26:12+00:00"
+  },
+  {
+   "id": "5a65675dce8cfc5e80bd",
+   "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+   "authors": "Fahad Ahmed",
+   "source": "aws",
+   "date": "2026-12-28",
+   "kind": "工程与开源",
+   "mods": [],
+   "topics": [
+    "智能体"
+   ],
+   "qf": [],
+   "seen": "2026-12-28T19:26:12+00:00"
+  },
+  {
+   "id": "2962f1a0774c099d51eb",
+   "title": "6 ways to stick to your 2027 resolutions with Search",
+   "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+   "authors": "Blog Team",
+   "source": "google-ai",
+   "date": "2026-12-28",
+   "kind": "产业动态",
+   "mods": [],
+   "topics": [],
+   "qf": [],
+   "seen": "2026-12-28T19:26:12+00:00"
+  },
   {
    "id": "626a9cf1fa76876d35b8",
    "title": "Dedicated cryptanalysis safeguards for Gemini",
@@ -7717,6 +7775,23 @@
    ],
    "qf": [],
    "seen": "2026-12-26T15:50:34+00:00"
+  },
+  {
+   "id": "d29a782cd23a405afa53",
+   "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+   "url": "https://arxiv.org/abs/2612.37545",
+   "authors": "Andrea Miele, Riccardo Tripodi, Robin Faro, Kimon Protopapas, Aurelien Lucchi, Ilija Bogunovic",
+   "source": "daily",
+   "date": "2026-12-22",
+   "kind": "论文",
+   "mods": [
+    "语言"
+   ],
+   "topics": [
+    "推理"
+   ],
+   "qf": [],
+   "seen": "2026-12-28T19:26:12+00:00"
   },
   {
    "id": "08909ecbae5e38c29a91",
