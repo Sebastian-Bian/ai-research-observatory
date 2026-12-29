@@ -1,344 +1,441 @@
 {
- "updated": "2026-12-29T13:04:56+00:00",
+ "updated": "2026-12-29T22:25:01+00:00",
  "status": {
   "openai": {
    "ok": true,
-   "checked": "2026-12-29T13:02:05+00:00",
-   "success": "2026-12-29T13:02:05+00:00",
+   "checked": "2026-12-29T22:24:24+00:00",
+   "success": "2026-12-29T22:24:24+00:00",
    "count": 80,
    "error": ""
   },
   "claude-news": {
    "ok": true,
-   "checked": "2026-12-29T13:02:04+00:00",
-   "success": "2026-12-29T13:02:04+00:00",
+   "checked": "2026-12-29T22:24:24+00:00",
+   "success": "2026-12-29T22:24:24+00:00",
    "count": 25,
    "error": ""
   },
   "claude-research": {
    "ok": true,
-   "checked": "2026-12-29T13:02:06+00:00",
-   "success": "2026-12-29T13:02:06+00:00",
+   "checked": "2026-12-29T22:24:25+00:00",
+   "success": "2026-12-29T22:24:25+00:00",
    "count": 24,
    "error": ""
   },
   "claude-engineering": {
    "ok": true,
-   "checked": "2026-12-29T13:02:07+00:00",
-   "success": "2026-12-29T13:02:07+00:00",
+   "checked": "2026-12-29T22:24:26+00:00",
+   "success": "2026-12-29T22:24:26+00:00",
    "count": 24,
    "error": ""
   },
   "deepseek": {
    "ok": true,
-   "checked": "2026-12-29T13:02:07+00:00",
-   "success": "2026-12-29T13:02:07+00:00",
+   "checked": "2026-12-29T22:24:25+00:00",
+   "success": "2026-12-29T22:24:25+00:00",
    "count": 27,
    "error": ""
   },
   "kimi": {
    "ok": true,
-   "checked": "2026-12-29T13:02:06+00:00",
-   "success": "2026-12-29T13:02:06+00:00",
+   "checked": "2026-12-29T22:24:26+00:00",
+   "success": "2026-12-29T22:24:26+00:00",
    "count": 11,
    "error": ""
   },
   "mistral": {
    "ok": true,
-   "checked": "2026-12-29T13:02:06+00:00",
-   "success": "2026-12-29T13:02:06+00:00",
+   "checked": "2026-12-29T22:24:26+00:00",
+   "success": "2026-12-29T22:24:26+00:00",
    "count": 45,
    "error": ""
   },
   "deepmind": {
    "ok": true,
-   "checked": "2026-12-29T13:02:07+00:00",
-   "success": "2026-12-29T13:02:07+00:00",
+   "checked": "2026-12-29T22:24:26+00:00",
+   "success": "2026-12-29T22:24:26+00:00",
    "count": 45,
    "error": ""
   },
   "google": {
    "ok": true,
-   "checked": "2026-12-29T13:02:07+00:00",
-   "success": "2026-12-29T13:02:07+00:00",
+   "checked": "2026-12-29T22:24:26+00:00",
+   "success": "2026-12-29T22:24:26+00:00",
    "count": 45,
    "error": ""
   },
   "google-ai": {
    "ok": true,
-   "checked": "2026-12-29T13:02:07+00:00",
-   "success": "2026-12-29T13:02:07+00:00",
+   "checked": "2026-12-29T22:24:26+00:00",
+   "success": "2026-12-29T22:24:26+00:00",
    "count": 20,
    "error": ""
   },
   "apple": {
    "ok": true,
-   "checked": "2026-12-29T13:02:07+00:00",
-   "success": "2026-12-29T13:02:07+00:00",
+   "checked": "2026-12-29T22:24:26+00:00",
+   "success": "2026-12-29T22:24:26+00:00",
    "count": 10,
    "error": ""
   },
   "msr": {
    "ok": true,
-   "checked": "2026-12-29T13:02:07+00:00",
-   "success": "2026-12-29T13:02:07+00:00",
+   "checked": "2026-12-29T22:24:27+00:00",
+   "success": "2026-12-29T22:24:27+00:00",
    "count": 10,
    "error": ""
   },
   "amazon": {
    "ok": true,
-   "checked": "2026-12-29T13:02:07+00:00",
-   "success": "2026-12-29T13:02:07+00:00",
+   "checked": "2026-12-29T22:24:27+00:00",
+   "success": "2026-12-29T22:24:27+00:00",
    "count": 25,
    "error": ""
   },
   "runway": {
    "ok": true,
-   "checked": "2026-12-29T13:02:07+00:00",
-   "success": "2026-12-29T13:02:07+00:00",
+   "checked": "2026-12-29T22:24:27+00:00",
+   "success": "2026-12-29T22:24:27+00:00",
    "count": 3,
    "error": ""
   },
   "stability": {
    "ok": true,
-   "checked": "2026-12-29T13:02:08+00:00",
-   "success": "2026-12-29T13:02:08+00:00",
+   "checked": "2026-12-29T22:24:27+00:00",
+   "success": "2026-12-29T22:24:27+00:00",
    "count": 20,
    "error": ""
   },
   "eleven": {
    "ok": true,
-   "checked": "2026-12-29T13:02:07+00:00",
-   "success": "2026-12-29T13:02:07+00:00",
+   "checked": "2026-12-29T22:24:27+00:00",
+   "success": "2026-12-29T22:24:27+00:00",
    "count": 45,
    "error": ""
   },
   "hf": {
    "ok": true,
-   "checked": "2026-12-29T13:02:04+00:00",
-   "success": "2026-12-29T13:02:04+00:00",
+   "checked": "2026-12-29T22:24:24+00:00",
+   "success": "2026-12-29T22:24:24+00:00",
    "count": 45,
    "error": ""
   },
   "nvidia": {
    "ok": true,
-   "checked": "2026-12-29T13:02:08+00:00",
-   "success": "2026-12-29T13:02:08+00:00",
+   "checked": "2026-12-29T22:24:27+00:00",
+   "success": "2026-12-29T22:24:27+00:00",
    "count": 45,
    "error": ""
   },
   "aws": {
    "ok": true,
-   "checked": "2026-12-29T13:02:08+00:00",
-   "success": "2026-12-29T13:02:08+00:00",
+   "checked": "2026-12-29T22:24:27+00:00",
+   "success": "2026-12-29T22:24:27+00:00",
    "count": 20,
    "error": ""
   },
   "pytorch": {
    "ok": true,
-   "checked": "2026-12-29T13:02:08+00:00",
-   "success": "2026-12-29T13:02:08+00:00",
+   "checked": "2026-12-29T22:24:27+00:00",
+   "success": "2026-12-29T22:24:27+00:00",
    "count": 10,
    "error": ""
   },
   "qlib": {
    "ok": true,
-   "checked": "2026-12-29T13:02:05+00:00",
-   "success": "2026-12-29T13:02:05+00:00",
+   "checked": "2026-12-29T22:24:24+00:00",
+   "success": "2026-12-29T22:24:24+00:00",
    "count": 5,
    "error": ""
   },
   "chronos": {
    "ok": true,
-   "checked": "2026-12-29T13:02:06+00:00",
-   "success": "2026-12-29T13:02:06+00:00",
+   "checked": "2026-12-29T22:24:26+00:00",
+   "success": "2026-12-29T22:24:26+00:00",
    "count": 10,
    "error": ""
   },
   "timesfm": {
    "ok": true,
-   "checked": "2026-12-29T13:02:07+00:00",
-   "success": "2026-12-29T13:02:07+00:00",
+   "checked": "2026-12-29T22:24:27+00:00",
+   "success": "2026-12-29T22:24:27+00:00",
    "count": 6,
    "error": ""
   },
   "sglang": {
    "ok": true,
-   "checked": "2026-12-29T13:02:11+00:00",
-   "success": "2026-12-29T13:02:11+00:00",
+   "checked": "2026-12-29T22:24:31+00:00",
+   "success": "2026-12-29T22:24:31+00:00",
    "count": 10,
    "error": ""
   },
   "transformers": {
    "ok": true,
-   "checked": "2026-12-29T13:02:12+00:00",
-   "success": "2026-12-29T13:02:12+00:00",
+   "checked": "2026-12-29T22:24:33+00:00",
+   "success": "2026-12-29T22:24:33+00:00",
    "count": 10,
    "error": ""
   },
   "ax-q-fin": {
    "ok": true,
-   "checked": "2026-12-29T13:02:05+00:00",
-   "success": "2026-12-29T13:02:05+00:00",
+   "checked": "2026-12-29T22:24:25+00:00",
+   "success": "2026-12-29T22:24:25+00:00",
    "count": 44,
    "error": ""
   },
   "ax-cs.AI": {
    "ok": true,
-   "checked": "2026-12-29T13:02:09+00:00",
-   "success": "2026-12-29T13:02:09+00:00",
+   "checked": "2026-12-29T22:24:29+00:00",
+   "success": "2026-12-29T22:24:29+00:00",
    "count": 80,
    "error": ""
   },
   "ax-cs.LG": {
    "ok": true,
-   "checked": "2026-12-29T13:02:12+00:00",
-   "success": "2026-12-29T13:02:12+00:00",
+   "checked": "2026-12-29T22:24:33+00:00",
+   "success": "2026-12-29T22:24:33+00:00",
    "count": 100,
    "error": ""
   },
   "ax-cs.CL": {
    "ok": true,
-   "checked": "2026-12-29T13:02:16+00:00",
-   "success": "2026-12-29T13:02:16+00:00",
+   "checked": "2026-12-29T22:24:36+00:00",
+   "success": "2026-12-29T22:24:36+00:00",
    "count": 90,
    "error": ""
   },
   "ax-cs.CV": {
    "ok": true,
-   "checked": "2026-12-29T13:02:20+00:00",
-   "success": "2026-12-29T13:02:20+00:00",
+   "checked": "2026-12-29T22:24:40+00:00",
+   "success": "2026-12-29T22:24:40+00:00",
    "count": 90,
    "error": ""
   },
   "ax-cs.SD": {
    "ok": true,
-   "checked": "2026-12-29T13:02:23+00:00",
-   "success": "2026-12-29T13:02:23+00:00",
+   "checked": "2026-12-29T22:24:44+00:00",
+   "success": "2026-12-29T22:24:44+00:00",
    "count": 60,
    "error": ""
   },
   "ax-cs.RO": {
    "ok": true,
-   "checked": "2026-12-29T13:02:27+00:00",
-   "success": "2026-12-29T13:02:27+00:00",
+   "checked": "2026-12-29T22:24:47+00:00",
+   "success": "2026-12-29T22:24:47+00:00",
    "count": 60,
    "error": ""
   },
   "ax-stat.ML": {
    "ok": true,
-   "checked": "2026-12-29T13:02:31+00:00",
-   "success": "2026-12-29T13:02:31+00:00",
+   "checked": "2026-12-29T22:24:51+00:00",
+   "success": "2026-12-29T22:24:51+00:00",
    "count": 60,
    "error": ""
   },
   "ax-series": {
    "ok": true,
-   "checked": "2026-12-29T13:02:35+00:00",
-   "success": "2026-12-29T13:02:35+00:00",
+   "checked": "2026-12-29T22:24:55+00:00",
+   "success": "2026-12-29T22:24:55+00:00",
    "count": 38,
    "error": ""
   },
   "daily": {
    "ok": true,
-   "checked": "2026-12-29T13:02:06+00:00",
-   "success": "2026-12-29T13:02:06+00:00",
+   "checked": "2026-12-29T22:24:25+00:00",
+   "success": "2026-12-29T22:24:25+00:00",
    "count": 45,
    "error": ""
   },
   "fed": {
    "ok": true,
-   "checked": "2026-12-29T13:02:08+00:00",
-   "success": "2026-12-29T13:02:08+00:00",
+   "checked": "2026-12-29T22:24:27+00:00",
+   "success": "2026-12-29T22:24:27+00:00",
    "count": 2,
    "error": ""
   },
   "bis": {
    "ok": true,
-   "checked": "2026-12-29T13:02:08+00:00",
-   "success": "2026-12-29T13:02:08+00:00",
+   "checked": "2026-12-29T22:24:28+00:00",
+   "success": "2026-12-29T22:24:28+00:00",
    "count": 2,
    "error": ""
   },
   "ecb": {
    "ok": true,
-   "checked": "2026-12-29T13:02:08+00:00",
-   "success": "2026-12-29T13:02:08+00:00",
+   "checked": "2026-12-29T22:24:28+00:00",
+   "success": "2026-12-29T22:24:28+00:00",
    "count": 3,
    "error": ""
   },
   "nmi": {
    "ok": true,
-   "checked": "2026-12-29T13:02:32+00:00",
-   "success": "2026-12-29T13:02:32+00:00",
+   "checked": "2026-12-29T22:24:26+00:00",
+   "success": "2026-12-29T22:24:26+00:00",
    "count": 40,
    "error": ""
   },
   "aaai": {
    "ok": true,
-   "checked": "2026-12-29T13:02:59+00:00",
-   "success": "2026-12-29T13:02:59+00:00",
+   "checked": "2026-12-29T22:24:30+00:00",
+   "success": "2026-12-29T22:24:30+00:00",
    "count": 40,
    "error": ""
   },
   "qf": {
    "ok": true,
-   "checked": "2026-12-29T13:03:11+00:00",
-   "success": "2026-12-29T13:03:11+00:00",
+   "checked": "2026-12-29T22:24:34+00:00",
+   "success": "2026-12-29T22:24:34+00:00",
    "count": 2,
    "error": ""
   },
   "sifin": {
    "ok": true,
-   "checked": "2026-12-29T13:04:56+00:00",
-   "success": "2026-12-29T13:04:56+00:00",
+   "checked": "2026-12-29T22:24:38+00:00",
+   "success": "2026-12-29T22:24:38+00:00",
    "count": 6,
    "error": ""
   },
   "jf": {
    "ok": true,
-   "checked": "2026-12-29T13:03:38+00:00",
-   "success": "2026-12-29T13:03:38+00:00",
+   "checked": "2026-12-29T22:24:43+00:00",
+   "success": "2026-12-29T22:24:43+00:00",
    "count": 1,
    "error": ""
   },
   "jfe": {
    "ok": true,
-   "checked": "2026-12-29T13:03:54+00:00",
-   "success": "2026-12-29T13:03:54+00:00",
+   "checked": "2026-12-29T22:24:45+00:00",
+   "success": "2026-12-29T22:24:45+00:00",
    "count": 1,
    "error": ""
   },
   "rfs": {
    "ok": true,
-   "checked": "2026-12-29T13:04:04+00:00",
-   "success": "2026-12-29T13:04:04+00:00",
+   "checked": "2026-12-29T22:24:50+00:00",
+   "success": "2026-12-29T22:24:50+00:00",
    "count": 0,
    "error": ""
   },
   "jfec": {
    "ok": true,
-   "checked": "2026-12-29T13:04:19+00:00",
-   "success": "2026-12-29T13:04:19+00:00",
+   "checked": "2026-12-29T22:24:54+00:00",
+   "success": "2026-12-29T22:24:54+00:00",
    "count": 6,
    "error": ""
   },
   "ijf": {
    "ok": true,
-   "checked": "2026-12-29T13:04:40+00:00",
-   "success": "2026-12-29T13:04:40+00:00",
+   "checked": "2026-12-29T22:24:58+00:00",
+   "success": "2026-12-29T22:24:58+00:00",
    "count": 5,
    "error": ""
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-29T13:04:46+00:00",
-   "success": "2026-12-29T13:04:46+00:00",
-   "count": 10,
+   "checked": "2026-12-29T22:25:01+00:00",
+   "success": "2026-12-29T22:25:01+00:00",
+   "count": 9,
    "error": ""
   }
  },
  "items": [
+  {
+   "id": "e69ef195ac7c92080dfb",
+   "title": "The latest AI news we announced in December 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "authors": "News from Google Team",
+   "source": "google-ai",
+   "date": "2026-12-29",
+   "kind": "产业动态",
+   "mods": [
+    "图像"
+   ],
+   "topics": [],
+   "qf": [],
+   "seen": "2026-12-29T22:25:01+00:00"
+  },
+  {
+   "id": "e305072f15d9569e8058",
+   "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+   "url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+   "authors": "Roger Thant",
+   "source": "aws",
+   "date": "2026-12-29",
+   "kind": "工程与开源",
+   "mods": [],
+   "topics": [
+    "推理",
+    "智能体"
+   ],
+   "qf": [],
+   "seen": "2026-12-29T22:25:01+00:00"
+  },
+  {
+   "id": "cfa353ab78cfbcc42a22",
+   "title": "60 of our biggest announcements in 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "authors": "News from Google Team",
+   "source": "google-ai",
+   "date": "2026-12-29",
+   "kind": "产业动态",
+   "mods": [
+    "图像"
+   ],
+   "topics": [
+    "算力与部署"
+   ],
+   "qf": [],
+   "seen": "2026-12-29T22:25:01+00:00"
+  },
+  {
+   "id": "53b74e514f92212dc748",
+   "title": "Reuse Layer: What compounds when AI engineers leave the room",
+   "url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+   "authors": "Sabine Khan",
+   "source": "aws",
+   "date": "2026-12-29",
+   "kind": "工程与开源",
+   "mods": [],
+   "topics": [
+    "架构",
+    "智能体",
+    "算力与部署"
+   ],
+   "qf": [],
+   "seen": "2026-12-29T22:25:01+00:00"
+  },
+  {
+   "id": "1827059b47269dd105ce",
+   "title": "From Atomic Contention to 100x Speedups: Redesigning PyTorch’s index_select Backward on AMD GPUs",
+   "url": "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/",
+   "authors": "Meta Contributors: Yvonne Liu, Haoyu Zhang, Supadchaya Puangpontip, Benson Ma; AMD Contributors: Jeff Daily",
+   "source": "pytorch",
+   "date": "2026-12-29",
+   "kind": "工程与开源",
+   "mods": [],
+   "topics": [
+    "算力与部署"
+   ],
+   "qf": [],
+   "seen": "2026-12-29T22:25:01+00:00"
+  },
+  {
+   "id": "78bfd9d720e55cb69d0f",
+   "title": "Contextual Person Search with Extended Identity",
+   "url": "https://arxiv.org/abs/2612.44197",
+   "authors": "Peng Zheng, Jie Qin, Yichao Yan, Xiaogang Cheng, Nicu Sebe",
+   "source": "daily",
+   "date": "2026-12-28",
+   "kind": "论文",
+   "mods": [],
+   "topics": [
+    "架构",
+    "后训练",
+    "推理"
+   ],
+   "qf": [],
+   "seen": "2026-12-29T22:25:01+00:00"
+  },
   {
    "id": "ff40354bb65577ae4a5c",
    "title": "LoL-GPT: A Knowledge-Driven MLLM Framework for Teamfight Detection and Tactical Analysis in League of Legends",
@@ -6884,6 +6981,41 @@
    "seen": "2026-12-27T15:40:10+00:00"
   },
   {
+   "id": "e21cd52b8c146f1effef",
+   "title": "LiveOPD: Advantage Freshness Governs Stability in Asynchronous On-Policy Distillation",
+   "url": "https://arxiv.org/abs/2612.42984",
+   "authors": "Hejian Sang, Yuanda Xu, Zhengze Zhou, Zhichen Zeng",
+   "source": "daily",
+   "date": "2026-12-26",
+   "kind": "论文",
+   "mods": [],
+   "topics": [
+    "后训练",
+    "治理"
+   ],
+   "qf": [],
+   "seen": "2026-12-29T22:25:01+00:00"
+  },
+  {
+   "id": "7ba3c54cedcf58a8e7f2",
+   "title": "HOIDirector: Unified Co-Generation of Motion and Videos for Hand-Object Interaction",
+   "url": "https://arxiv.org/abs/2612.42892",
+   "authors": "David Romero, Alexander Pondaven, Viacheslav Iablochnikov, Fabio Pizzati, Ivan Laptev",
+   "source": "daily",
+   "date": "2026-12-26",
+   "kind": "论文",
+   "mods": [
+    "视频"
+   ],
+   "topics": [
+    "架构",
+    "预训练",
+    "后训练"
+   ],
+   "qf": [],
+   "seen": "2026-12-29T22:25:01+00:00"
+  },
+  {
    "id": "f6988f0a86918ad190d7",
    "title": "CORNER: Sample-Efficient Assignment of Language Models in Agentic Workflows",
    "url": "https://arxiv.org/abs/2612.43049v1",
@@ -11509,6 +11641,78 @@
    "seen": "2026-12-26T15:50:34+00:00"
   },
   {
+   "id": "b51ded02cf48ea4f3a09",
+   "title": "UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs",
+   "url": "https://arxiv.org/abs/2612.40750",
+   "authors": "Zihao He, Songhua Liu",
+   "source": "daily",
+   "date": "2026-12-24",
+   "kind": "论文",
+   "mods": [
+    "图像",
+    "视频"
+   ],
+   "topics": [
+    "后训练"
+   ],
+   "qf": [],
+   "seen": "2026-12-29T22:25:01+00:00"
+  },
+  {
+   "id": "93f082591e174e4a14ce",
+   "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
+   "url": "https://arxiv.org/abs/2612.40707",
+   "authors": "Yixuan Tang, Yi Yang",
+   "source": "daily",
+   "date": "2026-12-24",
+   "kind": "论文",
+   "mods": [
+    "语言"
+   ],
+   "topics": [
+    "智能体",
+    "评测"
+   ],
+   "qf": [],
+   "seen": "2026-12-29T22:25:01+00:00"
+  },
+  {
+   "id": "27464d9aec1dc2359739",
+   "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+   "url": "https://arxiv.org/abs/2612.41334",
+   "authors": "Xinyuan Xie, Zheng Yu, Ruijie Zhang, Yibo Feng, Peizheng Yuan, Yexing Zhang, Xinfei Deng, Shuncai Wang, Liang Zhang, Tian Ding, Xiang Li, Bingyi Jing, Benyou Wang",
+   "source": "daily",
+   "date": "2026-12-24",
+   "kind": "论文",
+   "mods": [
+    "语言"
+   ],
+   "topics": [
+    "算力与部署"
+   ],
+   "qf": [],
+   "seen": "2026-12-29T22:25:01+00:00"
+  },
+  {
+   "id": "167e846379f2ca8695b9",
+   "title": "Motion World Models for Robot Control",
+   "url": "https://arxiv.org/abs/2612.41448",
+   "authors": "Xiang Li, Yichi Zhang, Kanchana Ranasinghe, Ryan Burgert, Michael S. Ryoo",
+   "source": "daily",
+   "date": "2026-12-24",
+   "kind": "论文",
+   "mods": [
+    "具身"
+   ],
+   "topics": [
+    "架构",
+    "预训练",
+    "后训练"
+   ],
+   "qf": [],
+   "seen": "2026-12-29T22:25:01+00:00"
+  },
+  {
    "id": "613ec9ffa77773b313e0",
    "title": "SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos",
    "url": "https://arxiv.org/abs/2612.40950",
@@ -14364,6 +14568,23 @@
    "seen": "2026-12-26T15:50:34+00:00"
   },
   {
+   "id": "1aa3aeffbae9a474f404",
+   "title": "Trust, but Countersign: Building the Laboratory Around Pathology Agents",
+   "url": "https://arxiv.org/abs/2612.37636",
+   "authors": "Wenhao Zhang, Zhongliang Zhou, Yi Ping, Shiyuan Zhang, Pinqiao Wang, Lehan Yang, Tianlong Wang, Yiqing Yang, Daiqing Qi, John Kang, Sheng Li",
+   "source": "daily",
+   "date": "2026-12-22",
+   "kind": "论文",
+   "mods": [
+    "语言"
+   ],
+   "topics": [
+    "智能体"
+   ],
+   "qf": [],
+   "seen": "2026-12-29T22:25:01+00:00"
+  },
+  {
    "id": "927f8cf1492df4b82bfb",
    "title": "Improving Generalist Policies via Contrastive Flow at Test-Time",
    "url": "https://arxiv.org/abs/2612.27445",
@@ -14502,23 +14723,6 @@
    "seen": "2026-12-26T15:50:34+00:00"
   },
   {
-   "id": "f691d999be35409f5940",
-   "title": "SafeJev: Toward Scalable Monitoring through Question-Conditioned Activation Monitoring",
-   "url": "https://arxiv.org/abs/2612.37326",
-   "authors": "Hongjian Zhou, Sean Wu, Jinge Wu, Jaewon Lee, Junchi Yu, Fenglin Liu, Lei Clifton, David A. Clifton",
-   "source": "daily",
-   "date": "2026-12-22",
-   "kind": "论文",
-   "mods": [
-    "语言"
-   ],
-   "topics": [
-    "治理"
-   ],
-   "qf": [],
-   "seen": "2026-12-26T15:50:34+00:00"
-  },
-  {
    "id": "f4f2a9c50293fefb0b15",
    "title": "Nonconvergent Nesterov Trajectories for Smooth Convex Objectives",
    "url": "https://arxiv.org/abs/2612.36924v1",
@@ -14577,39 +14781,6 @@
    "kind": "产业动态",
    "mods": [],
    "topics": [],
-   "qf": [],
-   "seen": "2026-12-26T15:50:34+00:00"
-  },
-  {
-   "id": "e59611d683c689bf008b",
-   "title": "B2B-Parts-Rec: A Novel Dataset to Study Business-to-Business Recommendation Problems",
-   "url": "https://arxiv.org/abs/2612.36801",
-   "authors": "Francesca Stefano, Francesco Zanichelli, Dietmar Jannach",
-   "source": "daily",
-   "date": "2026-12-22",
-   "kind": "论文",
-   "mods": [],
-   "topics": [
-    "数据",
-    "产业应用"
-   ],
-   "qf": [],
-   "seen": "2026-12-26T15:50:34+00:00"
-  },
-  {
-   "id": "e12b20ec47e5960e8ebe",
-   "title": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?",
-   "url": "https://arxiv.org/abs/2612.35130",
-   "authors": "Yi Ren, Zhihang Yuan, Chenhao Xue, Shenglu Hua, Bingzhe Wu, Runsheng Wang, Yuan Xie, Yibo Lin, Guangyu Sun",
-   "source": "daily",
-   "date": "2026-12-22",
-   "kind": "论文",
-   "mods": [
-    "语言"
-   ],
-   "topics": [
-    "智能体"
-   ],
    "qf": [],
    "seen": "2026-12-26T15:50:34+00:00"
   },
@@ -15159,22 +15330,6 @@
    "seen": "2026-12-26T15:50:34+00:00"
   },
   {
-   "id": "50b5b359eef11d8ead24",
-   "title": "Neural Cellular Automata for Combinatorial Optimization",
-   "url": "https://arxiv.org/abs/2612.37874",
-   "authors": "Idriss Malek, Abdessalam Ed-dib",
-   "source": "daily",
-   "date": "2026-12-22",
-   "kind": "论文",
-   "mods": [],
-   "topics": [
-    "预训练",
-    "评测"
-   ],
-   "qf": [],
-   "seen": "2026-12-26T15:50:34+00:00"
-  },
-  {
    "id": "485b3725f878d0a2ea3e",
    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
    "url": "https://openai.com/index/chatgpt-financial-services-updates",
@@ -15263,21 +15418,6 @@
    "source": "sglang",
    "date": "2026-12-22",
    "kind": "工程与开源",
-   "mods": [],
-   "topics": [
-    "算力与部署"
-   ],
-   "qf": [],
-   "seen": "2026-12-26T15:50:34+00:00"
-  },
-  {
-   "id": "3ab1051efe3552ef6222",
-   "title": "R^2: Geometric Regressors Are Effective Point Cloud Registration Learners",
-   "url": "https://arxiv.org/abs/2612.37025",
-   "authors": "Hao Deng, Xiangtai Yang, Runzhao Yao, Hao Hu, Zhiqiang Tian, Lin Wang, Shaoyi Du",
-   "source": "daily",
-   "date": "2026-12-22",
-   "kind": "论文",
    "mods": [],
    "topics": [
     "算力与部署"
@@ -15438,23 +15578,6 @@
    "seen": "2026-12-26T15:50:34+00:00"
   },
   {
-   "id": "17935e07590b29b9a613",
-   "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
-   "url": "https://arxiv.org/abs/2612.37946",
-   "authors": "Marlena Flüh, Tolga Erdönmez, Johannes Lohmöller, Soo-Yon Kim, Sandra Geisler, Daniel Truhn, Klaus Wehrle, Jan Pennekamp",
-   "source": "daily",
-   "date": "2026-12-22",
-   "kind": "论文",
-   "mods": [
-    "语言"
-   ],
-   "topics": [
-    "智能体"
-   ],
-   "qf": [],
-   "seen": "2026-12-26T15:50:34+00:00"
-  },
-  {
    "id": "0f7bbf802387fe042458",
    "title": "Kimi K3.2 Flash",
    "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
@@ -15501,44 +15624,6 @@
    ],
    "qf": [],
    "seen": "2026-12-26T15:50:34+00:00"
-  },
-  {
-   "id": "e98c67b06dfa89071525",
-   "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
-   "url": "https://arxiv.org/abs/2612.27098",
-   "authors": "Qize Yu, Ziteng Cui, Yue Chen, Hongming Chen, Haojun Zhang, Duyu Chen, Jiarui Lu, Wenxuan Song, Yan Qin, Minghua He, Zetian Song, Yuran Wang, Jade Yang, Bowen Ping, Zeyu Zhu …",
-   "source": "daily",
-   "date": "2026-12-21",
-   "kind": "论文",
-   "mods": [
-    "多模态",
-    "音频"
-   ],
-   "topics": [
-    "架构",
-    "后训练",
-    "推理"
-   ],
-   "qf": [],
-   "seen": "2026-12-28T07:26:50+00:00"
-  },
-  {
-   "id": "34ae0c8d4d920101220f",
-   "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
-   "url": "https://arxiv.org/abs/2612.34357",
-   "authors": "Chengxiang Huang, Haopeng Zhang, Rui Dai, Kaikui Liu, Xiangxiang Chu, Piotr Koniusz",
-   "source": "daily",
-   "date": "2026-12-21",
-   "kind": "论文",
-   "mods": [
-    "语言",
-    "图像"
-   ],
-   "topics": [
-    "评测"
-   ],
-   "qf": [],
-   "seen": "2026-12-28T07:26:50+00:00"
   },
   {
    "id": "fe3f06fc977ba86617c9",
@@ -20119,6 +20204,21 @@
    "seen": "2026-12-26T15:50:34+00:00"
   },
   {
+   "id": "2c543c7b7f7bc7e1c8e1",
+   "title": "What is an SDK? A practical guide to faster development",
+   "url": "https://elevenlabs.io/blog/what-is-an-sdk",
+   "authors": "Jack Limebear",
+   "source": "eleven",
+   "date": "2026-12-08",
+   "kind": "工程与开源",
+   "mods": [
+    "音频"
+   ],
+   "topics": [],
+   "qf": [],
+   "seen": "2026-12-29T22:25:01+00:00"
+  },
+  {
    "id": "ed1489c8631c87b39cf4",
    "title": "Scaling a coordinated response to critical vulnerabilities",
    "url": "https://openai.com/index/vulnerability-response-with-ai",
@@ -20360,21 +20460,6 @@
     "评测",
     "算力与部署"
    ],
-   "qf": [],
-   "seen": "2026-12-26T15:50:34+00:00"
-  },
-  {
-   "id": "38c1797952efe57f2211",
-   "title": "Facile.it now checks 100% of back-office cases with ElevenAgents, up from about 10%",
-   "url": "https://elevenlabs.io/blog/facile-it-agents",
-   "authors": "Allison Milton, Greta Merighi",
-   "source": "eleven",
-   "date": "2026-12-08",
-   "kind": "产业动态",
-   "mods": [
-    "音频"
-   ],
-   "topics": [],
    "qf": [],
    "seen": "2026-12-26T15:50:34+00:00"
   },
