@@ -1,344 +1,375 @@
 {
- "updated": "2026-12-30T17:00:31+00:00",
+ "updated": "2026-12-30T22:28:24+00:00",
  "status": {
   "openai": {
    "ok": true,
-   "checked": "2026-12-30T16:59:24+00:00",
-   "success": "2026-12-30T16:59:24+00:00",
+   "checked": "2026-12-30T22:27:41+00:00",
+   "success": "2026-12-30T22:27:41+00:00",
    "count": 80,
    "error": ""
   },
   "claude-news": {
    "ok": true,
-   "checked": "2026-12-30T16:59:23+00:00",
-   "success": "2026-12-30T16:59:23+00:00",
+   "checked": "2026-12-30T22:27:40+00:00",
+   "success": "2026-12-30T22:27:40+00:00",
    "count": 25,
    "error": ""
   },
   "claude-research": {
    "ok": true,
-   "checked": "2026-12-30T16:59:25+00:00",
-   "success": "2026-12-30T16:59:25+00:00",
+   "checked": "2026-12-30T22:27:41+00:00",
+   "success": "2026-12-30T22:27:41+00:00",
    "count": 24,
    "error": ""
   },
   "claude-engineering": {
    "ok": true,
-   "checked": "2026-12-30T16:59:26+00:00",
-   "success": "2026-12-30T16:59:26+00:00",
+   "checked": "2026-12-30T22:27:42+00:00",
+   "success": "2026-12-30T22:27:42+00:00",
    "count": 24,
    "error": ""
   },
   "deepseek": {
    "ok": true,
-   "checked": "2026-12-30T16:59:24+00:00",
-   "success": "2026-12-30T16:59:24+00:00",
+   "checked": "2026-12-30T22:27:41+00:00",
+   "success": "2026-12-30T22:27:41+00:00",
    "count": 27,
    "error": ""
   },
   "kimi": {
    "ok": true,
-   "checked": "2026-12-30T16:59:25+00:00",
-   "success": "2026-12-30T16:59:25+00:00",
+   "checked": "2026-12-30T22:27:42+00:00",
+   "success": "2026-12-30T22:27:42+00:00",
    "count": 21,
    "error": ""
   },
   "mistral": {
    "ok": true,
-   "checked": "2026-12-30T16:59:25+00:00",
-   "success": "2026-12-30T16:59:25+00:00",
+   "checked": "2026-12-30T22:27:41+00:00",
+   "success": "2026-12-30T22:27:41+00:00",
    "count": 45,
    "error": ""
   },
   "deepmind": {
    "ok": true,
-   "checked": "2026-12-30T16:59:25+00:00",
-   "success": "2026-12-30T16:59:25+00:00",
+   "checked": "2026-12-30T22:27:42+00:00",
+   "success": "2026-12-30T22:27:42+00:00",
    "count": 45,
    "error": ""
   },
   "google": {
    "ok": true,
-   "checked": "2026-12-30T16:59:25+00:00",
-   "success": "2026-12-30T16:59:25+00:00",
+   "checked": "2026-12-30T22:27:42+00:00",
+   "success": "2026-12-30T22:27:42+00:00",
    "count": 45,
    "error": ""
   },
   "google-ai": {
    "ok": true,
-   "checked": "2026-12-30T16:59:25+00:00",
-   "success": "2026-12-30T16:59:25+00:00",
+   "checked": "2026-12-30T22:27:42+00:00",
+   "success": "2026-12-30T22:27:42+00:00",
    "count": 20,
    "error": ""
   },
   "apple": {
    "ok": true,
-   "checked": "2026-12-30T16:59:25+00:00",
-   "success": "2026-12-30T16:59:25+00:00",
+   "checked": "2026-12-30T22:27:42+00:00",
+   "success": "2026-12-30T22:27:42+00:00",
    "count": 10,
    "error": ""
   },
   "msr": {
    "ok": true,
-   "checked": "2026-12-30T16:59:26+00:00",
-   "success": "2026-12-30T16:59:26+00:00",
+   "checked": "2026-12-30T22:27:42+00:00",
+   "success": "2026-12-30T22:27:42+00:00",
    "count": 10,
    "error": ""
   },
   "amazon": {
    "ok": true,
-   "checked": "2026-12-30T16:59:26+00:00",
-   "success": "2026-12-30T16:59:26+00:00",
+   "checked": "2026-12-30T22:27:42+00:00",
+   "success": "2026-12-30T22:27:42+00:00",
    "count": 25,
    "error": ""
   },
   "runway": {
    "ok": true,
-   "checked": "2026-12-30T16:59:26+00:00",
-   "success": "2026-12-30T16:59:26+00:00",
+   "checked": "2026-12-30T22:27:42+00:00",
+   "success": "2026-12-30T22:27:42+00:00",
    "count": 3,
    "error": ""
   },
   "stability": {
    "ok": true,
-   "checked": "2026-12-30T16:59:26+00:00",
-   "success": "2026-12-30T16:59:26+00:00",
+   "checked": "2026-12-30T22:27:43+00:00",
+   "success": "2026-12-30T22:27:43+00:00",
    "count": 20,
    "error": ""
   },
   "eleven": {
    "ok": true,
-   "checked": "2026-12-30T16:59:26+00:00",
-   "success": "2026-12-30T16:59:26+00:00",
+   "checked": "2026-12-30T22:27:43+00:00",
+   "success": "2026-12-30T22:27:43+00:00",
    "count": 45,
    "error": ""
   },
   "hf": {
    "ok": true,
-   "checked": "2026-12-30T16:59:23+00:00",
-   "success": "2026-12-30T16:59:23+00:00",
+   "checked": "2026-12-30T22:27:40+00:00",
+   "success": "2026-12-30T22:27:40+00:00",
    "count": 45,
    "error": ""
   },
   "nvidia": {
    "ok": true,
-   "checked": "2026-12-30T16:59:27+00:00",
-   "success": "2026-12-30T16:59:27+00:00",
+   "checked": "2026-12-30T22:27:43+00:00",
+   "success": "2026-12-30T22:27:43+00:00",
    "count": 45,
    "error": ""
   },
   "aws": {
    "ok": true,
-   "checked": "2026-12-30T16:59:26+00:00",
-   "success": "2026-12-30T16:59:26+00:00",
+   "checked": "2026-12-30T22:27:43+00:00",
+   "success": "2026-12-30T22:27:43+00:00",
    "count": 20,
    "error": ""
   },
   "pytorch": {
    "ok": true,
-   "checked": "2026-12-30T16:59:26+00:00",
-   "success": "2026-12-30T16:59:26+00:00",
+   "checked": "2026-12-30T22:27:43+00:00",
+   "success": "2026-12-30T22:27:43+00:00",
    "count": 10,
    "error": ""
   },
   "qlib": {
    "ok": true,
-   "checked": "2026-12-30T16:59:24+00:00",
-   "success": "2026-12-30T16:59:24+00:00",
+   "checked": "2026-12-30T22:27:40+00:00",
+   "success": "2026-12-30T22:27:40+00:00",
    "count": 5,
    "error": ""
   },
   "chronos": {
    "ok": true,
-   "checked": "2026-12-30T16:59:25+00:00",
-   "success": "2026-12-30T16:59:25+00:00",
+   "checked": "2026-12-30T22:27:42+00:00",
+   "success": "2026-12-30T22:27:42+00:00",
    "count": 10,
    "error": ""
   },
   "timesfm": {
    "ok": true,
-   "checked": "2026-12-30T16:59:26+00:00",
-   "success": "2026-12-30T16:59:26+00:00",
+   "checked": "2026-12-30T22:27:43+00:00",
+   "success": "2026-12-30T22:27:43+00:00",
    "count": 6,
    "error": ""
   },
   "sglang": {
    "ok": true,
-   "checked": "2026-12-30T16:59:31+00:00",
-   "success": "2026-12-30T16:59:31+00:00",
+   "checked": "2026-12-30T22:27:47+00:00",
+   "success": "2026-12-30T22:27:47+00:00",
    "count": 10,
    "error": ""
   },
   "transformers": {
    "ok": true,
-   "checked": "2026-12-30T16:59:32+00:00",
-   "success": "2026-12-30T16:59:32+00:00",
+   "checked": "2026-12-30T22:27:48+00:00",
+   "success": "2026-12-30T22:27:48+00:00",
    "count": 10,
    "error": ""
   },
   "ax-q-fin": {
    "ok": true,
-   "checked": "2026-12-30T16:59:25+00:00",
-   "success": "2026-12-30T16:59:25+00:00",
+   "checked": "2026-12-30T22:27:41+00:00",
+   "success": "2026-12-30T22:27:41+00:00",
    "count": 46,
    "error": ""
   },
   "ax-cs.AI": {
    "ok": true,
-   "checked": "2026-12-30T16:59:28+00:00",
-   "success": "2026-12-30T16:59:28+00:00",
+   "checked": "2026-12-30T22:27:44+00:00",
+   "success": "2026-12-30T22:27:44+00:00",
    "count": 80,
    "error": ""
   },
   "ax-cs.LG": {
    "ok": true,
-   "checked": "2026-12-30T16:59:32+00:00",
-   "success": "2026-12-30T16:59:32+00:00",
+   "checked": "2026-12-30T22:27:48+00:00",
+   "success": "2026-12-30T22:27:48+00:00",
    "count": 100,
    "error": ""
   },
   "ax-cs.CL": {
    "ok": true,
-   "checked": "2026-12-30T16:59:36+00:00",
-   "success": "2026-12-30T16:59:36+00:00",
+   "checked": "2026-12-30T22:27:52+00:00",
+   "success": "2026-12-30T22:27:52+00:00",
    "count": 90,
    "error": ""
   },
   "ax-cs.CV": {
    "ok": true,
-   "checked": "2026-12-30T16:59:39+00:00",
-   "success": "2026-12-30T16:59:39+00:00",
+   "checked": "2026-12-30T22:27:56+00:00",
+   "success": "2026-12-30T22:27:56+00:00",
    "count": 90,
    "error": ""
   },
   "ax-cs.SD": {
    "ok": true,
-   "checked": "2026-12-30T16:59:43+00:00",
-   "success": "2026-12-30T16:59:43+00:00",
+   "checked": "2026-12-30T22:27:59+00:00",
+   "success": "2026-12-30T22:27:59+00:00",
    "count": 60,
    "error": ""
   },
   "ax-cs.RO": {
    "ok": true,
-   "checked": "2026-12-30T16:59:47+00:00",
-   "success": "2026-12-30T16:59:47+00:00",
+   "checked": "2026-12-30T22:28:03+00:00",
+   "success": "2026-12-30T22:28:03+00:00",
    "count": 60,
    "error": ""
   },
   "ax-stat.ML": {
    "ok": true,
-   "checked": "2026-12-30T16:59:50+00:00",
-   "success": "2026-12-30T16:59:50+00:00",
+   "checked": "2026-12-30T22:28:07+00:00",
+   "success": "2026-12-30T22:28:07+00:00",
    "count": 60,
    "error": ""
   },
   "ax-series": {
    "ok": true,
-   "checked": "2026-12-30T16:59:54+00:00",
-   "success": "2026-12-30T16:59:54+00:00",
+   "checked": "2026-12-30T22:28:11+00:00",
+   "success": "2026-12-30T22:28:11+00:00",
    "count": 38,
    "error": ""
   },
   "daily": {
    "ok": true,
-   "checked": "2026-12-30T16:59:25+00:00",
-   "success": "2026-12-30T16:59:25+00:00",
+   "checked": "2026-12-30T22:27:41+00:00",
+   "success": "2026-12-30T22:27:41+00:00",
    "count": 45,
    "error": ""
   },
   "fed": {
    "ok": true,
-   "checked": "2026-12-30T16:59:26+00:00",
-   "success": "2026-12-30T16:59:26+00:00",
+   "checked": "2026-12-30T22:27:43+00:00",
+   "success": "2026-12-30T22:27:43+00:00",
    "count": 2,
    "error": ""
   },
   "bis": {
    "ok": true,
-   "checked": "2026-12-30T16:59:28+00:00",
-   "success": "2026-12-30T16:59:28+00:00",
+   "checked": "2026-12-30T22:27:43+00:00",
+   "success": "2026-12-30T22:27:43+00:00",
    "count": 2,
    "error": ""
   },
   "ecb": {
    "ok": true,
-   "checked": "2026-12-30T16:59:27+00:00",
-   "success": "2026-12-30T16:59:27+00:00",
+   "checked": "2026-12-30T22:27:43+00:00",
+   "success": "2026-12-30T22:27:43+00:00",
    "count": 2,
    "error": ""
   },
   "nmi": {
    "ok": true,
-   "checked": "2026-12-30T16:59:29+00:00",
-   "success": "2026-12-30T16:59:29+00:00",
+   "checked": "2026-12-30T22:27:43+00:00",
+   "success": "2026-12-30T22:27:43+00:00",
    "count": 40,
    "error": ""
   },
   "aaai": {
    "ok": true,
-   "checked": "2026-12-30T16:59:38+00:00",
-   "success": "2026-12-30T16:59:38+00:00",
+   "checked": "2026-12-30T22:27:47+00:00",
+   "success": "2026-12-30T22:27:47+00:00",
    "count": 40,
    "error": ""
   },
   "qf": {
    "ok": true,
-   "checked": "2026-12-30T16:59:44+00:00",
-   "success": "2026-12-30T16:59:44+00:00",
+   "checked": "2026-12-30T22:27:50+00:00",
+   "success": "2026-12-30T22:27:50+00:00",
    "count": 2,
    "error": ""
   },
   "sifin": {
    "ok": true,
-   "checked": "2026-12-30T16:59:51+00:00",
-   "success": "2026-12-30T16:59:51+00:00",
+   "checked": "2026-12-30T22:27:57+00:00",
+   "success": "2026-12-30T22:27:57+00:00",
    "count": 6,
    "error": ""
   },
   "jf": {
    "ok": true,
-   "checked": "2026-12-30T16:59:58+00:00",
-   "success": "2026-12-30T16:59:58+00:00",
+   "checked": "2026-12-30T22:28:02+00:00",
+   "success": "2026-12-30T22:28:02+00:00",
    "count": 1,
    "error": ""
   },
   "jfe": {
    "ok": true,
-   "checked": "2026-12-30T17:00:03+00:00",
-   "success": "2026-12-30T17:00:03+00:00",
+   "checked": "2026-12-30T22:28:07+00:00",
+   "success": "2026-12-30T22:28:07+00:00",
    "count": 1,
    "error": ""
   },
   "rfs": {
    "ok": true,
-   "checked": "2026-12-30T17:00:11+00:00",
-   "success": "2026-12-30T17:00:11+00:00",
+   "checked": "2026-12-30T22:28:10+00:00",
+   "success": "2026-12-30T22:28:10+00:00",
    "count": 0,
    "error": ""
   },
   "jfec": {
    "ok": true,
-   "checked": "2026-12-30T17:00:17+00:00",
-   "success": "2026-12-30T17:00:17+00:00",
+   "checked": "2026-12-30T22:28:16+00:00",
+   "success": "2026-12-30T22:28:16+00:00",
    "count": 6,
    "error": ""
   },
   "ijf": {
    "ok": true,
-   "checked": "2026-12-30T17:00:26+00:00",
-   "success": "2026-12-30T17:00:26+00:00",
+   "checked": "2026-12-30T22:28:20+00:00",
+   "success": "2026-12-30T22:28:20+00:00",
    "count": 5,
    "error": ""
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-30T17:00:31+00:00",
-   "success": "2026-12-30T17:00:31+00:00",
+   "checked": "2026-12-30T22:28:24+00:00",
+   "success": "2026-12-30T22:28:24+00:00",
    "count": 9,
    "error": ""
   }
  },
  "items": [
+  {
+   "id": "8d6b8c10f4c7276ab36e",
+   "title": "Faster Muse Spark Open decoding on AMD MI350X with TLX kernels",
+   "url": "https://pytorch.org/blog/faster-muse-spark-open-decoding-on-amd-mi350x-with-tlx-kernels/",
+   "authors": "Zitong Zeng, Hongtao Yu, Puyan Lotfi, Corbin Robeck, Nick Riasanovsky, Lei Wang, Shane Nay, Alireza Shamsoshoara, Alexey Loginov (Meta) and Bangtian Liu, Zhewen Yu, Xinyi Song …",
+   "source": "pytorch",
+   "date": "2026-12-30",
+   "kind": "工程与开源",
+   "mods": [],
+   "topics": [
+    "推理",
+    "算力与部署"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T22:28:24+00:00"
+  },
+  {
+   "id": "6e70aac713bf980f6c4b",
+   "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+   "authors": "Prachi Doshi",
+   "source": "aws",
+   "date": "2026-12-30",
+   "kind": "工程与开源",
+   "mods": [],
+   "topics": [
+    "智能体"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T22:28:24+00:00"
+  },
   {
    "id": "ecb7c70eb7b62725f9b6",
    "title": "From first sign-in to working app: AWS Quick User Group – Bengaluru",
@@ -6581,6 +6612,62 @@
    "seen": "2026-12-29T22:25:01+00:00"
   },
   {
+   "id": "c8a04fbfa85f372334f8",
+   "title": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps",
+   "url": "https://arxiv.org/abs/2612.45578",
+   "authors": "Muxin Zhou, Lechen Zhang, Dezhen Song",
+   "source": "daily",
+   "date": "2026-12-28",
+   "kind": "论文",
+   "mods": [
+    "多模态",
+    "语言",
+    "图像"
+   ],
+   "topics": [
+    "智能体",
+    "评测"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T22:28:24+00:00"
+  },
+  {
+   "id": "4de022a57b4bfe78818f",
+   "title": "Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging",
+   "url": "https://arxiv.org/abs/2612.45362",
+   "authors": "Arnesh Batra, Karthik Gaur, Paras Balani, Ashutosh Ojha, Mywish Anand, Pranath Reddy, Hanna Parul, Sergei Gleyzer",
+   "source": "daily",
+   "date": "2026-12-28",
+   "kind": "论文",
+   "mods": [
+    "图像"
+   ],
+   "topics": [
+    "架构",
+    "预训练",
+    "评测"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T22:28:24+00:00"
+  },
+  {
+   "id": "48841ff276a75861ff08",
+   "title": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
+   "url": "https://arxiv.org/abs/2612.45073",
+   "authors": "Travis Lelle",
+   "source": "daily",
+   "date": "2026-12-28",
+   "kind": "论文",
+   "mods": [
+    "语言"
+   ],
+   "topics": [
+    "产业应用"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T22:28:24+00:00"
+  },
+  {
    "id": "dc38737d15793f964c89",
    "title": "Did My Change Break the Agent? How Often Single-Run Testing Gets It Wrong",
    "url": "https://arxiv.org/abs/2612.45641v1",
@@ -12187,6 +12274,24 @@
    "seen": "2026-12-29T03:14:15+00:00"
   },
   {
+   "id": "39d24cbc6940b284eca4",
+   "title": "Position Without Positional Embeddings: A Directional Mechanism in NoPE Transformers",
+   "url": "https://arxiv.org/abs/2612.41896",
+   "authors": "Matan Avitan, Ido Nachum, Yanai Elazar, Yoav Goldberg",
+   "source": "daily",
+   "date": "2026-12-25",
+   "kind": "论文",
+   "mods": [
+    "语言"
+   ],
+   "topics": [
+    "架构",
+    "检索"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T22:28:24+00:00"
+  },
+  {
    "id": "59d34218b71e191a7a00",
    "title": "SLALOM: Streaming Localization And Long-term Object Mapping from Video",
    "url": "https://arxiv.org/abs/2612.42257",
@@ -13746,23 +13851,6 @@
    "seen": "2026-12-26T15:50:34+00:00"
   },
   {
-   "id": "d65b6965c0b149e68cc4",
-   "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
-   "url": "https://arxiv.org/abs/2612.40097",
-   "authors": "Yiheng Sun, Huifei Wang, Yancheng Zhu, Zhenyu Li, Zebin Zhao, Yifan Yuan",
-   "source": "daily",
-   "date": "2026-12-24",
-   "kind": "论文",
-   "mods": [
-    "语言"
-   ],
-   "topics": [
-    "智能体"
-   ],
-   "qf": [],
-   "seen": "2026-12-26T15:50:34+00:00"
-  },
-  {
    "id": "d49a1aafb2c2e7c1e0ff",
    "title": "Self Decision Distillation: From Token Prediction to Jev-Like Typed Decision Making",
    "url": "https://arxiv.org/abs/2612.41022v1",
@@ -14144,21 +14232,6 @@
    "seen": "2026-12-26T15:50:34+00:00"
   },
   {
-   "id": "7cc1fbd203bd91456a9f",
-   "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
-   "url": "https://arxiv.org/abs/2612.31967",
-   "authors": "Cheng Yang, Youjin Wang, Kun Liu, Haiyuan Wan, Xiang Liu, Yufei Lu, Taiheng Pan, Jieheng Zhang, Xingguo Xu, Xiao Sun, Xiaoying Tang, Jiaxuan Lu",
-   "source": "daily",
-   "date": "2026-12-24",
-   "kind": "论文",
-   "mods": [],
-   "topics": [
-    "智能体"
-   ],
-   "qf": [],
-   "seen": "2026-12-26T15:50:34+00:00"
-  },
-  {
    "id": "7c330cddd49fa9140903",
    "title": "Scalable Deterministic and Agentic Investigation of FAERS Pharmacovigilance Safety Signals in Hematologic Cancers",
    "url": "https://arxiv.org/abs/2612.41316v1",
@@ -14223,41 +14296,6 @@
     "数据",
     "后训练",
     "评测"
-   ],
-   "qf": [],
-   "seen": "2026-12-26T15:50:34+00:00"
-  },
-  {
-   "id": "4c2e7f71a6fa497f42d6",
-   "title": "Knowledge Distillation as Conditional Generation",
-   "url": "https://arxiv.org/abs/2507.14503",
-   "authors": "Jiequan Cui, Beier Zhu, Qingshan Xu, Pengguang Chen, Bei Yu, Hanwang Zhang, Richang Hong",
-   "source": "daily",
-   "date": "2026-12-24",
-   "kind": "论文",
-   "mods": [
-    "图像"
-   ],
-   "topics": [
-    "后训练"
-   ],
-   "qf": [],
-   "seen": "2026-12-26T15:50:34+00:00"
-  },
-  {
-   "id": "3d712e5697170e0c68be",
-   "title": "What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast",
-   "url": "https://arxiv.org/abs/2612.40749",
-   "authors": "Yongkang Yang, Zhezheng Hao, Jiarui Yu, Hong Wang, Lixin Liu, Qiang Lin, Xiaoyun Liang, Hande Dong",
-   "source": "daily",
-   "date": "2026-12-24",
-   "kind": "论文",
-   "mods": [
-    "语言"
-   ],
-   "topics": [
-    "后训练",
-    "治理"
    ],
    "qf": [],
    "seen": "2026-12-26T15:50:34+00:00"
