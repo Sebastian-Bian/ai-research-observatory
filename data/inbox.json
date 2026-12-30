@@ -1,344 +1,3039 @@
 {
- "updated": "2026-12-29T22:25:01+00:00",
+ "updated": "2026-12-30T07:17:12+00:00",
  "status": {
   "openai": {
    "ok": true,
-   "checked": "2026-12-29T22:24:24+00:00",
-   "success": "2026-12-29T22:24:24+00:00",
+   "checked": "2026-12-30T07:14:14+00:00",
+   "success": "2026-12-30T07:14:14+00:00",
    "count": 80,
    "error": ""
   },
   "claude-news": {
    "ok": true,
-   "checked": "2026-12-29T22:24:24+00:00",
-   "success": "2026-12-29T22:24:24+00:00",
+   "checked": "2026-12-30T07:14:13+00:00",
+   "success": "2026-12-30T07:14:13+00:00",
    "count": 25,
    "error": ""
   },
   "claude-research": {
    "ok": true,
-   "checked": "2026-12-29T22:24:25+00:00",
-   "success": "2026-12-29T22:24:25+00:00",
+   "checked": "2026-12-30T07:14:15+00:00",
+   "success": "2026-12-30T07:14:15+00:00",
    "count": 24,
    "error": ""
   },
   "claude-engineering": {
    "ok": true,
-   "checked": "2026-12-29T22:24:26+00:00",
-   "success": "2026-12-29T22:24:26+00:00",
+   "checked": "2026-12-30T07:14:16+00:00",
+   "success": "2026-12-30T07:14:16+00:00",
    "count": 24,
    "error": ""
   },
   "deepseek": {
    "ok": true,
-   "checked": "2026-12-29T22:24:25+00:00",
-   "success": "2026-12-29T22:24:25+00:00",
+   "checked": "2026-12-30T07:14:15+00:00",
+   "success": "2026-12-30T07:14:15+00:00",
    "count": 27,
    "error": ""
   },
   "kimi": {
    "ok": true,
-   "checked": "2026-12-29T22:24:26+00:00",
-   "success": "2026-12-29T22:24:26+00:00",
+   "checked": "2026-12-30T07:14:15+00:00",
+   "success": "2026-12-30T07:14:15+00:00",
    "count": 11,
    "error": ""
   },
   "mistral": {
    "ok": true,
-   "checked": "2026-12-29T22:24:26+00:00",
-   "success": "2026-12-29T22:24:26+00:00",
+   "checked": "2026-12-30T07:14:15+00:00",
+   "success": "2026-12-30T07:14:15+00:00",
    "count": 45,
    "error": ""
   },
   "deepmind": {
    "ok": true,
-   "checked": "2026-12-29T22:24:26+00:00",
-   "success": "2026-12-29T22:24:26+00:00",
+   "checked": "2026-12-30T07:14:15+00:00",
+   "success": "2026-12-30T07:14:15+00:00",
    "count": 45,
    "error": ""
   },
   "google": {
    "ok": true,
-   "checked": "2026-12-29T22:24:26+00:00",
-   "success": "2026-12-29T22:24:26+00:00",
+   "checked": "2026-12-30T07:14:17+00:00",
+   "success": "2026-12-30T07:14:17+00:00",
    "count": 45,
    "error": ""
   },
   "google-ai": {
    "ok": true,
-   "checked": "2026-12-29T22:24:26+00:00",
-   "success": "2026-12-29T22:24:26+00:00",
+   "checked": "2026-12-30T07:14:16+00:00",
+   "success": "2026-12-30T07:14:16+00:00",
    "count": 20,
    "error": ""
   },
   "apple": {
    "ok": true,
-   "checked": "2026-12-29T22:24:26+00:00",
-   "success": "2026-12-29T22:24:26+00:00",
+   "checked": "2026-12-30T07:14:16+00:00",
+   "success": "2026-12-30T07:14:16+00:00",
    "count": 10,
    "error": ""
   },
   "msr": {
    "ok": true,
-   "checked": "2026-12-29T22:24:27+00:00",
-   "success": "2026-12-29T22:24:27+00:00",
+   "checked": "2026-12-30T07:14:16+00:00",
+   "success": "2026-12-30T07:14:16+00:00",
    "count": 10,
    "error": ""
   },
   "amazon": {
    "ok": true,
-   "checked": "2026-12-29T22:24:27+00:00",
-   "success": "2026-12-29T22:24:27+00:00",
+   "checked": "2026-12-30T07:14:16+00:00",
+   "success": "2026-12-30T07:14:16+00:00",
    "count": 25,
    "error": ""
   },
   "runway": {
    "ok": true,
-   "checked": "2026-12-29T22:24:27+00:00",
-   "success": "2026-12-29T22:24:27+00:00",
+   "checked": "2026-12-30T07:14:17+00:00",
+   "success": "2026-12-30T07:14:17+00:00",
    "count": 3,
    "error": ""
   },
   "stability": {
    "ok": true,
-   "checked": "2026-12-29T22:24:27+00:00",
-   "success": "2026-12-29T22:24:27+00:00",
+   "checked": "2026-12-30T07:14:17+00:00",
+   "success": "2026-12-30T07:14:17+00:00",
    "count": 20,
    "error": ""
   },
   "eleven": {
    "ok": true,
-   "checked": "2026-12-29T22:24:27+00:00",
-   "success": "2026-12-29T22:24:27+00:00",
+   "checked": "2026-12-30T07:14:17+00:00",
+   "success": "2026-12-30T07:14:17+00:00",
    "count": 45,
    "error": ""
   },
   "hf": {
    "ok": true,
-   "checked": "2026-12-29T22:24:24+00:00",
-   "success": "2026-12-29T22:24:24+00:00",
+   "checked": "2026-12-30T07:14:13+00:00",
+   "success": "2026-12-30T07:14:13+00:00",
    "count": 45,
    "error": ""
   },
   "nvidia": {
    "ok": true,
-   "checked": "2026-12-29T22:24:27+00:00",
-   "success": "2026-12-29T22:24:27+00:00",
+   "checked": "2026-12-30T07:14:17+00:00",
+   "success": "2026-12-30T07:14:17+00:00",
    "count": 45,
    "error": ""
   },
   "aws": {
    "ok": true,
-   "checked": "2026-12-29T22:24:27+00:00",
-   "success": "2026-12-29T22:24:27+00:00",
+   "checked": "2026-12-30T07:14:17+00:00",
+   "success": "2026-12-30T07:14:17+00:00",
    "count": 20,
    "error": ""
   },
   "pytorch": {
    "ok": true,
-   "checked": "2026-12-29T22:24:27+00:00",
-   "success": "2026-12-29T22:24:27+00:00",
+   "checked": "2026-12-30T07:14:17+00:00",
+   "success": "2026-12-30T07:14:17+00:00",
    "count": 10,
    "error": ""
   },
   "qlib": {
    "ok": true,
-   "checked": "2026-12-29T22:24:24+00:00",
-   "success": "2026-12-29T22:24:24+00:00",
+   "checked": "2026-12-30T07:14:14+00:00",
+   "success": "2026-12-30T07:14:14+00:00",
    "count": 5,
    "error": ""
   },
   "chronos": {
    "ok": true,
-   "checked": "2026-12-29T22:24:26+00:00",
-   "success": "2026-12-29T22:24:26+00:00",
+   "checked": "2026-12-30T07:14:15+00:00",
+   "success": "2026-12-30T07:14:15+00:00",
    "count": 10,
    "error": ""
   },
   "timesfm": {
    "ok": true,
-   "checked": "2026-12-29T22:24:27+00:00",
-   "success": "2026-12-29T22:24:27+00:00",
+   "checked": "2026-12-30T07:14:17+00:00",
+   "success": "2026-12-30T07:14:17+00:00",
    "count": 6,
    "error": ""
   },
   "sglang": {
    "ok": true,
-   "checked": "2026-12-29T22:24:31+00:00",
-   "success": "2026-12-29T22:24:31+00:00",
+   "checked": "2026-12-30T07:14:21+00:00",
+   "success": "2026-12-30T07:14:21+00:00",
    "count": 10,
    "error": ""
   },
   "transformers": {
    "ok": true,
-   "checked": "2026-12-29T22:24:33+00:00",
-   "success": "2026-12-29T22:24:33+00:00",
+   "checked": "2026-12-30T07:14:24+00:00",
+   "success": "2026-12-30T07:14:24+00:00",
    "count": 10,
    "error": ""
   },
   "ax-q-fin": {
-   "ok": true,
-   "checked": "2026-12-29T22:24:25+00:00",
-   "success": "2026-12-29T22:24:25+00:00",
-   "count": 44,
-   "error": ""
+   "ok": false,
+   "checked": "2026-12-30T07:16:37+00:00",
+   "count": 0,
+   "error": "HTTP 429",
+   "success": "2026-12-29T22:24:25+00:00"
   },
   "ax-cs.AI": {
-   "ok": true,
-   "checked": "2026-12-29T22:24:29+00:00",
-   "success": "2026-12-29T22:24:29+00:00",
-   "count": 80,
-   "error": ""
+   "ok": false,
+   "checked": "2026-12-30T07:16:56+00:00",
+   "count": 0,
+   "error": "HTTP 429",
+   "success": "2026-12-29T22:24:29+00:00"
   },
   "ax-cs.LG": {
    "ok": true,
-   "checked": "2026-12-29T22:24:33+00:00",
-   "success": "2026-12-29T22:24:33+00:00",
+   "checked": "2026-12-30T07:14:20+00:00",
+   "success": "2026-12-30T07:14:20+00:00",
    "count": 100,
    "error": ""
   },
   "ax-cs.CL": {
-   "ok": true,
-   "checked": "2026-12-29T22:24:36+00:00",
-   "success": "2026-12-29T22:24:36+00:00",
-   "count": 90,
-   "error": ""
+   "ok": false,
+   "checked": "2026-12-30T07:16:59+00:00",
+   "count": 0,
+   "error": "HTTP 429",
+   "success": "2026-12-29T22:24:36+00:00"
   },
   "ax-cs.CV": {
-   "ok": true,
-   "checked": "2026-12-29T22:24:40+00:00",
-   "success": "2026-12-29T22:24:40+00:00",
-   "count": 90,
-   "error": ""
+   "ok": false,
+   "checked": "2026-12-30T07:17:02+00:00",
+   "count": 0,
+   "error": "HTTP 429",
+   "success": "2026-12-29T22:24:40+00:00"
   },
   "ax-cs.SD": {
-   "ok": true,
-   "checked": "2026-12-29T22:24:44+00:00",
-   "success": "2026-12-29T22:24:44+00:00",
-   "count": 60,
-   "error": ""
+   "ok": false,
+   "checked": "2026-12-30T07:17:06+00:00",
+   "count": 0,
+   "error": "HTTP 429",
+   "success": "2026-12-29T22:24:44+00:00"
   },
   "ax-cs.RO": {
    "ok": true,
-   "checked": "2026-12-29T22:24:47+00:00",
-   "success": "2026-12-29T22:24:47+00:00",
+   "checked": "2026-12-30T07:14:34+00:00",
+   "success": "2026-12-30T07:14:34+00:00",
    "count": 60,
    "error": ""
   },
   "ax-stat.ML": {
-   "ok": true,
-   "checked": "2026-12-29T22:24:51+00:00",
-   "success": "2026-12-29T22:24:51+00:00",
-   "count": 60,
-   "error": ""
+   "ok": false,
+   "checked": "2026-12-30T07:17:09+00:00",
+   "count": 0,
+   "error": "HTTP 429",
+   "success": "2026-12-29T22:24:51+00:00"
   },
   "ax-series": {
-   "ok": true,
-   "checked": "2026-12-29T22:24:55+00:00",
-   "success": "2026-12-29T22:24:55+00:00",
-   "count": 38,
-   "error": ""
+   "ok": false,
+   "checked": "2026-12-30T07:17:12+00:00",
+   "count": 0,
+   "error": "HTTP 429",
+   "success": "2026-12-29T22:24:55+00:00"
   },
   "daily": {
    "ok": true,
-   "checked": "2026-12-29T22:24:25+00:00",
-   "success": "2026-12-29T22:24:25+00:00",
+   "checked": "2026-12-30T07:14:15+00:00",
+   "success": "2026-12-30T07:14:15+00:00",
    "count": 45,
    "error": ""
   },
   "fed": {
    "ok": true,
-   "checked": "2026-12-29T22:24:27+00:00",
-   "success": "2026-12-29T22:24:27+00:00",
+   "checked": "2026-12-30T07:14:17+00:00",
+   "success": "2026-12-30T07:14:17+00:00",
    "count": 2,
    "error": ""
   },
   "bis": {
    "ok": true,
-   "checked": "2026-12-29T22:24:28+00:00",
-   "success": "2026-12-29T22:24:28+00:00",
+   "checked": "2026-12-30T07:14:18+00:00",
+   "success": "2026-12-30T07:14:18+00:00",
    "count": 2,
    "error": ""
   },
   "ecb": {
    "ok": true,
-   "checked": "2026-12-29T22:24:28+00:00",
-   "success": "2026-12-29T22:24:28+00:00",
+   "checked": "2026-12-30T07:14:18+00:00",
+   "success": "2026-12-30T07:14:18+00:00",
    "count": 3,
    "error": ""
   },
   "nmi": {
    "ok": true,
-   "checked": "2026-12-29T22:24:26+00:00",
-   "success": "2026-12-29T22:24:26+00:00",
+   "checked": "2026-12-30T07:14:29+00:00",
+   "success": "2026-12-30T07:14:29+00:00",
    "count": 40,
    "error": ""
   },
   "aaai": {
    "ok": true,
-   "checked": "2026-12-29T22:24:30+00:00",
-   "success": "2026-12-29T22:24:30+00:00",
+   "checked": "2026-12-30T07:14:41+00:00",
+   "success": "2026-12-30T07:14:41+00:00",
    "count": 40,
    "error": ""
   },
   "qf": {
    "ok": true,
-   "checked": "2026-12-29T22:24:34+00:00",
-   "success": "2026-12-29T22:24:34+00:00",
+   "checked": "2026-12-30T07:14:47+00:00",
+   "success": "2026-12-30T07:14:47+00:00",
    "count": 2,
    "error": ""
   },
   "sifin": {
    "ok": true,
-   "checked": "2026-12-29T22:24:38+00:00",
-   "success": "2026-12-29T22:24:38+00:00",
+   "checked": "2026-12-30T07:15:06+00:00",
+   "success": "2026-12-30T07:15:06+00:00",
    "count": 6,
    "error": ""
   },
   "jf": {
    "ok": true,
-   "checked": "2026-12-29T22:24:43+00:00",
-   "success": "2026-12-29T22:24:43+00:00",
+   "checked": "2026-12-30T07:15:30+00:00",
+   "success": "2026-12-30T07:15:30+00:00",
    "count": 1,
    "error": ""
   },
   "jfe": {
    "ok": true,
-   "checked": "2026-12-29T22:24:45+00:00",
-   "success": "2026-12-29T22:24:45+00:00",
+   "checked": "2026-12-30T07:15:46+00:00",
+   "success": "2026-12-30T07:15:46+00:00",
    "count": 1,
    "error": ""
   },
   "rfs": {
    "ok": true,
-   "checked": "2026-12-29T22:24:50+00:00",
-   "success": "2026-12-29T22:24:50+00:00",
+   "checked": "2026-12-30T07:15:57+00:00",
+   "success": "2026-12-30T07:15:57+00:00",
    "count": 0,
    "error": ""
   },
   "jfec": {
    "ok": true,
-   "checked": "2026-12-29T22:24:54+00:00",
-   "success": "2026-12-29T22:24:54+00:00",
+   "checked": "2026-12-30T07:16:17+00:00",
+   "success": "2026-12-30T07:16:17+00:00",
    "count": 6,
    "error": ""
   },
   "ijf": {
    "ok": true,
-   "checked": "2026-12-29T22:24:58+00:00",
-   "success": "2026-12-29T22:24:58+00:00",
+   "checked": "2026-12-30T07:16:26+00:00",
+   "success": "2026-12-30T07:16:26+00:00",
    "count": 5,
    "error": ""
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-29T22:25:01+00:00",
-   "success": "2026-12-29T22:25:01+00:00",
-   "count": 9,
+   "checked": "2026-12-30T07:16:33+00:00",
+   "success": "2026-12-30T07:16:33+00:00",
+   "count": 11,
    "error": ""
   }
  },
  "items": [
+  {
+   "id": "fd1c50115ebbf170b14f",
+   "title": "3D Indoor Space Sizing for Drone Flight Planning Using Stereoscopic Imagery",
+   "url": "https://arxiv.org/abs/2612.45884v1",
+   "authors": "Tendai Chimuka, Yihan Xu, Ziqian Dong, Roberto Rojas-Cessa",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "图像"
+   ],
+   "topics": [
+    "检索",
+    "算力与部署"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "f3cb8faba7780e8f73ec",
+   "title": "Obstacle-Aware Quadruped Dribbling with Timed-Path Planning Among Moving Obstacles",
+   "url": "https://arxiv.org/abs/2612.47032v1",
+   "authors": "Trishit Mondal, Ameya D. Jagtap",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "图像",
+    "具身"
+   ],
+   "topics": [
+    "架构",
+    "后训练",
+    "算力与部署"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "f0a2daa1d149e469ace1",
+   "title": "One Action Protocol for All Robots",
+   "url": "https://arxiv.org/abs/2612.45982v1",
+   "authors": "Fengxiaoxiao Li, Chao Liang, Xu Huang, Yufeng Sun, Ke Chen, Jianhuan Lai, Tianyi Ding, Jiawen Chen, Zhipeng Zhang",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "具身"
+   ],
+   "topics": [
+    "智能体",
+    "评测",
+    "算力与部署"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "ef2b18c4c19ce4cc94d6",
+   "title": "One BF16 Step Away: Why Model Merges Jump and Post-Training Updates Compress Well",
+   "url": "https://arxiv.org/abs/2612.46812v1",
+   "authors": "Jinghan Yu, Mengzhou Wu, Xinyu Xiao, Shuxiao Xie, Mingfang Ji, Dezhi Ran, Wei Yang, Tao XIe",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "语言"
+   ],
+   "topics": [
+    "后训练"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "eebf639acfec0de6766d",
+   "title": "Beyond the Sampling Frontier: From Evolutionary Discoveries to Generalizable Capability",
+   "url": "https://arxiv.org/abs/2612.46850v1",
+   "authors": "Mian Wu, Harman Singh, Boxue Yang, Kurt Keutzer, Aviral Kumar, Sewon Min",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [],
+   "topics": [
+    "后训练",
+    "推理"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "eb4fba4bc095a4cdfdba",
+   "title": "Code-Guided Policy Learning",
+   "url": "https://arxiv.org/abs/2612.46251v1",
+   "authors": "Yaoyutong Shen, Di Wu, Dongchen Zheng, Jiahui Chen, Feiran You, Jiayu Chen, Hongyang Du",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "具身"
+   ],
+   "topics": [
+    "治理"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "e755cf00026fb9dd0ee1",
+   "title": "DuoRUA: Full-Duplex Human-Robot Interaction While Acting",
+   "url": "https://arxiv.org/abs/2612.46803v1",
+   "authors": "Yicheng Shi, Zhe Wu, Shiyuan Dong, Jianrong Cai, Yirun Sun, Xintao Chao, Peibo Sun, Yunkai Gao, Fang Chen, Yan Wang",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "具身"
+   ],
+   "topics": [
+    "智能体"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "e2837511daa5555576d7",
+   "title": "Deterministic Addresses Constrain Reads, Not Ordinary Writes: Deletion Boundaries in Conditional-Memory Language Models",
+   "url": "https://arxiv.org/abs/2612.46491v1",
+   "authors": "Nikolaos Komianos, Pranadarth Prakash",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "语言"
+   ],
+   "topics": [
+    "架构",
+    "预训练",
+    "检索"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "e27fef404988edaa00b2",
+   "title": "Forecast: Today's Query Is Tomorrow's Key",
+   "url": "https://arxiv.org/abs/2612.46228v1",
+   "authors": "Choo Sin Wai, Dake Zhong, Jingye Zhang, Zirong Ding, Kangjie Chen, Dongbin Zhang, Zhifang Liu, Yu Zhang, Boyang Wang, Haoqian Wang",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "语言"
+   ],
+   "topics": [
+    "架构",
+    "数据",
+    "检索"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "e017e729be61202ab910",
+   "title": "ED-WAM: Execution-Aware Adaptive Denoising for World Action Models",
+   "url": "https://arxiv.org/abs/2612.46225v1",
+   "authors": "Hongbo Gao, Sifan Zhou, Ao Li, Yicheng Tang, Yumeng Ji, Zefan Feng, Yang Jianing, Chenyang Ma, Hanbin Zhao, Zhi Tao, Fengyu Yang",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "图像",
+    "视频",
+    "具身"
+   ],
+   "topics": [
+    "推理",
+    "评测",
+    "算力与部署"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "df4c4deedc1b6419fd56",
+   "title": "TCR-ARM: Tactile Context Representation and Action Refinement for Contact-Rich Robotic Manipulation",
+   "url": "https://arxiv.org/abs/2612.46047v1",
+   "authors": "Shilin Zhu, Xincheng Yang, Haonan Jiang, Hang Sheng, Jingyi Wu, Boyan Li, Qingdong Xu, Chengpeng Quan, Zhengxue Cheng, Daolin Ma",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "具身"
+   ],
+   "topics": [
+    "预训练",
+    "后训练",
+    "评测"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "dd2a417cb98209e4b5cb",
+   "title": "Lower Bounds for Memorization, Privacy and Replicability from Not-So-Strong Data Processing Inequalities",
+   "url": "https://arxiv.org/abs/2612.46744v1",
+   "authors": "Vitaly Feldman, Xin Lyu, Kunal Talwar",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [],
+   "topics": [
+    "治理"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "dadd419de242ee39844e",
+   "title": "PowerStateBench: Benchmarking State Inference under Limited Observations in Power Systems",
+   "url": "https://arxiv.org/abs/2612.46749v1",
+   "authors": "Junquan Gu",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [],
+   "topics": [
+    "推理",
+    "评测"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "dac4e015291857cb919a",
+   "title": "ST-BiT: Spatio-Temporal Bipartite Transformer Network for Interaction-Preserving EEG-Based Dementia Subtyping",
+   "url": "https://arxiv.org/abs/2612.46307v1",
+   "authors": "Siddhant Ujjain, Vaibhav Kagathara, Pooja Singh, Tapan Gandhi, Sandeep Kumar",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [],
+   "topics": [
+    "架构"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "ce653a7226f5ae38cf5e",
+   "title": "OSM-VSLAM: A General OpenStreetMap-Aided Framework for On-Road Stereo Visual SLAM",
+   "url": "https://arxiv.org/abs/2612.46086v1",
+   "authors": "Lingtong Zhong, Guoqing Chen",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "图像"
+   ],
+   "topics": [],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "cdc3233a6d65e75f6dda",
+   "title": "Multimodal physiological workload measurement and cross-condition applicability during exoskeleton-assisted robot retrieval",
+   "url": "https://arxiv.org/abs/2612.46672v1",
+   "authors": "Chengwen Zhang, Dongyu Xie, Hongpeng Yu, Yan Xu, Cong Zhang, Song Tong, Haihang Wang, He Xu",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "多模态",
+    "具身"
+   ],
+   "topics": [
+    "检索"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "ccfe7e378f136445ee79",
+   "title": "Scaling General Architectures and Optimizers with Automatic Parameterization",
+   "url": "https://arxiv.org/abs/2612.46437v1",
+   "authors": "Shikai Qiu, Martin Marek, Zixi Chen, Andres Potapczynski, Andrew Gordon Wilson",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [],
+   "topics": [
+    "架构"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "cb9825f1c7fe64fc9e1a",
+   "title": "Neural Network Programming Across Architectures and Modalities",
+   "url": "https://arxiv.org/abs/2612.46933v1",
+   "authors": "Mohan Liu",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "图像",
+    "音频",
+    "时序与表格"
+   ],
+   "topics": [
+    "架构"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "c95bb71ceddf6f2de415",
+   "title": "Trial Complexity of Multi-Platform Autobidding with Predictions and Aggregate Feedback",
+   "url": "https://arxiv.org/abs/2612.46923v1",
+   "authors": "Yiyang Huang, Zhengyang Liu, Yonglei Yan, Zihe Wang",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [],
+   "topics": [
+    "算力与部署"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "c78bab2b48d48e54fb40",
+   "title": "Poisson Limits of Bernoulli Bandits",
+   "url": "https://arxiv.org/abs/2612.47167v1",
+   "authors": "Wenjia Ba, Lin Fan, Peter W. Glynn, J. Michael Harrison",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [],
+   "topics": [
+    "治理"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "c651f13e9b47ada74386",
+   "title": "Deixis: Following Counterfactual Robot Instructions through Two Points",
+   "url": "https://arxiv.org/abs/2612.46275v1",
+   "authors": "Zijie Jin, Shuai Zhao, Chaomin Huang, Haoran Tao, Tianchi Xu, Changyue Shi, Yufeng Zhang, Jianguo Qiu",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "具身"
+   ],
+   "topics": [
+    "后训练",
+    "治理"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "c4f6b47417d43a33a725",
+   "title": "DriveSys$^2$: How General-Purpose Agents Share Control with Driving Models",
+   "url": "https://arxiv.org/abs/2612.46665v1",
+   "authors": "Zhiliu Liu, Qifeng Li, Yuxuan Yang, Xiaosong Jia, Junchi Yan",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "多模态",
+    "语言",
+    "具身"
+   ],
+   "topics": [
+    "智能体"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "c30635d956300668a1c2",
+   "title": "TACTdiff: Type-Aware Conditional Temporal Diffusion for Synthetic Clinical Data",
+   "url": "https://arxiv.org/abs/2612.46607v1",
+   "authors": "Nazia Nafis, Raffaele Marchesi, Alvaro Martinez-Perez, Maria-Cruz Villa-Uriol, Venet Osmani",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [],
+   "topics": [
+    "数据",
+    "推理",
+    "评测"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "c2869bfd56e9b33fe0a3",
+   "title": "Data Poisoning That Accelerates Hardware Fatigue in Data-Centric Robot Learning",
+   "url": "https://arxiv.org/abs/2612.46278v1",
+   "authors": "Jian Kim, Sinjae Kang, JaeHyeok Doo, Kimin Lee",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "具身"
+   ],
+   "topics": [
+    "算力与部署"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "c281b3bdbb274ec59147",
+   "title": "PwP: Panoramas without Panoramas: Camera-Controlled 360^circ Video from Any View via Perspective-Only Adaptation",
+   "url": "https://arxiv.org/abs/2612.46997",
+   "authors": "Louison Lu, Qi Pan, Ting-Hsuan Chen, Xinyu Huang, Wenbin He, Hengyuan Zhang, Cho-Ying Wu, Yue Wang, Liu Ren",
+   "source": "daily",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "视频"
+   ],
+   "topics": [
+    "推理",
+    "评测"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "c0d4f622f3b1f2b46f8f",
+   "title": "Rate, class, and a pinned token: an exact stability threshold in the attention flow",
+   "url": "https://arxiv.org/abs/2612.46267v1",
+   "authors": "Ron Yellin Bergovoy, Yaniv David, Doron Gower",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [],
+   "topics": [
+    "架构"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "c08ccd7a26e9123a42fc",
+   "title": "A kernel-based approach to clustering nonlinear functional time series",
+   "url": "https://arxiv.org/abs/2612.46839v1",
+   "authors": "Angel Lopez-Oriona",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "时序与表格"
+   ],
+   "topics": [
+    "算力与部署"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "c0049a30a63532ee7c4a",
+   "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
+   "url": "https://arxiv.org/abs/2612.45943",
+   "authors": "Kaining Liu, Wuqiang Zheng, Xiang Yu, Wenjie Wang, Sunhao Dai, Xinyu Lin, Siqi Wu, Yang Zhang, Fuli Feng, Xiangnan He",
+   "source": "daily",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "语言"
+   ],
+   "topics": [
+    "架构",
+    "后训练",
+    "推理"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "bdf7efe8d5158c45d0d2",
+   "title": "Patch2Fly: Aligning Visual Tokens with Action Space for Aerial Vision-Language Navigation",
+   "url": "https://arxiv.org/abs/2612.46016v1",
+   "authors": "Yuqi Hu, Tao Wang, Kejun Ren, Li Wang, Lianming Xu, Lei Jin",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "多模态",
+    "图像"
+   ],
+   "topics": [
+    "推理"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "bc90aaf98c6a44430f14",
+   "title": "Which Noise Levels Matter in Diffusion on Discrete Data? Learning and Sampling via Log-Sobolev Inequalities",
+   "url": "https://arxiv.org/abs/2612.47148v1",
+   "authors": "Yi Han, Hai-Xiao Wang",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [],
+   "topics": [
+    "产业应用"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "bc3db10da0bb80e81626",
+   "title": "From Weight Sharing to Circuit Reuse: Enabling Silent Serial Computation in Looped Transformers",
+   "url": "https://arxiv.org/abs/2612.46180v1",
+   "authors": "Boxuan Jiang, Lingyu Li, Yan Teng, Xia Hu",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "语言"
+   ],
+   "topics": [
+    "架构"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "b5e70f3306754f3c824c",
+   "title": "When Actions Matter: Causal Affordances for Long-Horizon Credit Assignment in World Models",
+   "url": "https://arxiv.org/abs/2612.46760v1",
+   "authors": "Pradeep Kr. Banerjee, Frank Röder, Nihat Ay",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [],
+   "topics": [
+    "智能体"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "b36b9e6f9b92a2e3459d",
+   "title": "Evaluation of post hoc explanations: fusing fidelity, explainability and robustness",
+   "url": "https://arxiv.org/abs/2612.46405v1",
+   "authors": "Mehdi Borjkhani, Hadi Borjkhani, Paolo Giudici",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [],
+   "topics": [
+    "评测",
+    "可解释性"
+   ],
+   "qf": [
+    "风险与宏观"
+   ],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "b26c2adf453ec757c601",
+   "title": "Weight approximation error is a poor guide to image quality in diffusion U-Nets",
+   "url": "https://arxiv.org/abs/2612.46198v1",
+   "authors": "Yuta Endo, Michikazu Kobayashi",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "图像"
+   ],
+   "topics": [
+    "算力与部署"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "b1f5eae6ca10d599e832",
+   "title": "Toner: Improving Muon and AdamW with Input Geometry",
+   "url": "https://arxiv.org/abs/2612.47176v1",
+   "authors": "Mohamad Amin Mohamadi, Kaiyue Wen, Tianhao Wang, Zhiyuan Li",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [],
+   "topics": [
+    "架构",
+    "预训练"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "b05e004cba349c2549a9",
+   "title": "Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods",
+   "url": "https://arxiv.org/abs/2612.47169v1",
+   "authors": "Egor Surkov, Andrey Savochkin, Grigorii Gulii, Konstantin Sozykin, Dmitry Osin, Albert Bogdanov, Aleksei Shestov, Artem Sakhno, Maksim Makarenko, Andrey Savchenko, Evgeny Burnaev, Egor Shvetsov",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [],
+   "topics": [
+    "检索",
+    "评测"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "b04cf0ef994166f8d70f",
+   "title": "T-RATS: MPC for Subsurface Robotic Laser Thermal Therapy",
+   "url": "https://arxiv.org/abs/2612.46046v1",
+   "authors": "Vincent Y. Wang, Ravi Prakash, Arpit Mishra, Pei Zhong, Ryan P. McNabb, Loris Fichera, Patrick J. Codd, L. J. Bridgeman",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "具身"
+   ],
+   "topics": [
+    "算力与部署"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "ae3ef8b5c1260d8705ad",
+   "title": "Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture",
+   "url": "https://arxiv.org/abs/2612.47086v1",
+   "authors": "Zida Liang, Wencai Ye, Wenjin Wu, Peng Jiang",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "语言",
+    "图像"
+   ],
+   "topics": [
+    "数据"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "adfaf2ed0a72adc13c57",
+   "title": "RadarLRP - Part II: Placement of Passive Reflectors with Multi-Objective Particle Swarm Optimization",
+   "url": "https://arxiv.org/abs/2612.46452v1",
+   "authors": "Sven Hinderer, Bin Yang",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "具身"
+   ],
+   "topics": [],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "adccfe7414521914be47",
+   "title": "HomeHazard3D: Benchmarking Robot Safety and Reliabilityin Reconstructed 3D Household Scenes",
+   "url": "https://arxiv.org/abs/2612.46049v1",
+   "authors": "Zhuowen Yin, Hongwei Wen, Zirui Wu, Jixiang Zhou, Chongyang Liu, Wenzhang Yang, Renjue Li, Yinxing Xue",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "图像",
+    "具身"
+   ],
+   "topics": [
+    "评测",
+    "治理"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "ad572de19852fcfcf062",
+   "title": "ForenEvolve: Hypothesis-Driven Program Evolution for AI-Generated Image Detection",
+   "url": "https://arxiv.org/abs/2612.47029",
+   "authors": "Yifei Li, Jihang Wu, Yanran Zhang, Yu Zheng, Lei Chen, Jie Zhou, Jiwen Lu",
+   "source": "daily",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "图像"
+   ],
+   "topics": [
+    "架构",
+    "预训练",
+    "智能体"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "ac2e3204c52c1d757b5c",
+   "title": "From In-Distribution to Out-of-Distribution: Rethinking Inference and RoPE in World-Action Models",
+   "url": "https://arxiv.org/abs/2612.45950v1",
+   "authors": "Jiahao Li, Tinghe Ding, He Wang",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "图像",
+    "视频",
+    "时序与表格"
+   ],
+   "topics": [
+    "推理"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "ab89240382c326b16c28",
+   "title": "Generalisation of monocular altitude estimation from nadir UAV images across flight sessions: an evaluation with laser rangefinder labels",
+   "url": "https://arxiv.org/abs/2612.47123v1",
+   "authors": "Ahmet Ertuğrul Arık",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "图像"
+   ],
+   "topics": [
+    "评测"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "a97d27e9c3a33c95559d",
+   "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+   "url": "https://arxiv.org/abs/2612.47164v1",
+   "authors": "Suhwan Choi, Jaeyoon Jung, Seonghu Jeon, Woojin Cheong, MinSeo Kim, Tongmin Kim, Jin Hyeon Kim, Junsu Kim, Kyochul Jang, Junhyeok Choi, Hyunkoo Lee, Seungryong Kim, Youngjae Yu …",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "具身"
+   ],
+   "topics": [
+    "推理"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "a8b56a698e8dc95d54a1",
+   "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
+   "url": "https://arxiv.org/abs/2612.47170v1",
+   "authors": "Dongda Li, Senem Velipasalar",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "具身"
+   ],
+   "topics": [
+    "评测"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "a7c318819281838d829e",
+   "title": "RelaySpec: Adapting Frozen Speculative Drafters With Linear Maps",
+   "url": "https://arxiv.org/abs/2612.46444v1",
+   "authors": "Aryama V Murthy, Yashas Kotre, Mukund Hebbar, Maneesh Kumar Singh, Priyesh Shukla",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "语言"
+   ],
+   "topics": [
+    "架构",
+    "预训练",
+    "后训练"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "a7b1975340870faef756",
+   "title": "RegICL: In-Context Robot Learning with Region-Level Retrieval",
+   "url": "https://arxiv.org/abs/2612.46574v1",
+   "authors": "Ningwei Bai, Zonghao Yan, Jiarui Li, Liuhaichen Yang, Bojun Long, Hanbo Ma, Yi Dong, Zezhi Tang",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "具身"
+   ],
+   "topics": [
+    "检索"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "a5e6210df0a2bef084f4",
+   "title": "GO-Flow: Positive-Only Graph Learning from Conditional Flow Fields",
+   "url": "https://arxiv.org/abs/2612.46515v1",
+   "authors": "Ofir Gilad, Inon Baluka, Andrei Sharf, Moshe Eliasof",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [],
+   "topics": [
+    "数据"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "a4f2cc1e03f0944ec908",
+   "title": "OmniTree: Overcoming Cross-Motion Optimization Conflicts in Humanoid Motion Tracking via Conflict-Driven Expert Tree",
+   "url": "https://arxiv.org/abs/2612.46645v1",
+   "authors": "Ziming Wang, Wei Sui, Chuanchen Luo, Yuxi Liu, Lijun Han, Shixiang Tang, Yonghao He, Muyi Sun, Siye Wang, Huiyuan Fu, Man Zhang, Junran Peng",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "具身"
+   ],
+   "topics": [
+    "算力与部署",
+    "治理"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "a2a6360a4413fb1dcef2",
+   "title": "InstantWAM: Instant World Action Model via Asymmetric One-Step Decoding",
+   "url": "https://arxiv.org/abs/2612.46840v1",
+   "authors": "Guiyi Wu, Siyuan Xu",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "具身"
+   ],
+   "topics": [
+    "推理"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "9fbb32f764310ada5e27",
+   "title": "Multi-step Critic Learning with Density Ratio Based Off-Policy Correction and OOD Action Handling for Offline RL",
+   "url": "https://arxiv.org/abs/2612.46539v1",
+   "authors": "Jongseong Chae, Yongjae Shin, Seongmin Kim, Jongeui Park, Woohyeon Byeon, Youngchul Sung",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [],
+   "topics": [
+    "治理"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "9e093a509dfc238b6a41",
+   "title": "Revealing Structure in Movement Variability: A Multi-Domain Analysis of Human Upper-Limb 3D Transport Trajectories",
+   "url": "https://arxiv.org/abs/2612.47174v1",
+   "authors": "Tim Sziburis, Susanne Blex, Tobias Glasmachers, Ioannis Iossifidis",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "图像"
+   ],
+   "topics": [
+    "评测",
+    "可解释性",
+    "产业应用"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "9c9431224a5d570f4304",
+   "title": "SurfaceGen: Surface-by-Surface Lens Design and Continuation with Ray-Tracing Feedback",
+   "url": "https://arxiv.org/abs/2612.46196v1",
+   "authors": "Yanghan Zhou, Weijian Hu, Xiaolong Qian, Yao Gao, Kaiwei Wang",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [],
+   "topics": [
+    "架构",
+    "评测",
+    "产业应用"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "9be27da50a586d595fd5",
+   "title": "RadarLRP - Part I: Indoor Positioning with Active Radar Sensing and Passive Reflectors",
+   "url": "https://arxiv.org/abs/2612.46448v1",
+   "authors": "Sven Hinderer, Bin Yang",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "具身"
+   ],
+   "topics": [
+    "算力与部署"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "9a6773159a3f33d960df",
+   "title": "DuoFrame: Steering Vision-Language-Action Models Towards Robust Spatial Grounding",
+   "url": "https://arxiv.org/abs/2612.46521v1",
+   "authors": "Yanyan Zhang, Xinpeng Li, Wang Yang, Chaoda Song, Shouren Wang, Mohsen Hariri, Debargha Ganguly, Kai Ye, Vipin Chaudhary, Yu Yin",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "多模态",
+    "图像"
+   ],
+   "topics": [
+    "评测",
+    "治理"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "9a64eae62c92360dcb1d",
+   "title": "How Much of the Night Do You Need? Task-Specific Temporal Budgeting for Polysomnography Prediction with Foundation Models",
+   "url": "https://arxiv.org/abs/2612.46860v1",
+   "authors": "Boshra Khajehpiri, Fiona C. Baker, Massimiliano de Zambotti, Eric Granger, Mohamad Forouzanfar",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [],
+   "topics": [
+    "架构",
+    "预训练",
+    "推理"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "9998434ea26708b26289",
+   "title": "Resume, Don't Restart: Replanning without Progress Regression in Action-Chunked Robot Policies",
+   "url": "https://arxiv.org/abs/2612.46317v1",
+   "authors": "Weijue Bu, Jingfeng Zhang, Jilong Wang, Qiheng Lyu, Xingjun Ma",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "具身"
+   ],
+   "topics": [
+    "后训练",
+    "推理",
+    "评测"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "953fb8036dd0fe429607",
+   "title": "Query-Based Flow Matching for Text-Guided Crowd Velocity Field Generation",
+   "url": "https://arxiv.org/abs/2612.46439v1",
+   "authors": "Ziyi Chang, Julien Pettre",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "图像"
+   ],
+   "topics": [],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "945719ac2010be8711c3",
+   "title": "When Mismatches Overlap: Concurrent Verification for Speculative Decoding",
+   "url": "https://arxiv.org/abs/2612.46503v1",
+   "authors": "Zhenzhen Shen, Xiang Li, Lili Niu, Yang Xu, Juan Luo, Liantao Wu, Honglong Chen, Peng Sun",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "语言"
+   ],
+   "topics": [
+    "推理"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "92b561384b1fc9635df4",
+   "title": "V2W: Vision-Guided Precision Dexterous Manipulation via Weight-Space Programming",
+   "url": "https://arxiv.org/abs/2612.46069v1",
+   "authors": "Haochen Liu, Xing Liu, Yaowen Hu, Zhenyu Zou, Shichuang Wang, Cheng Cheng",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "图像"
+   ],
+   "topics": [
+    "架构",
+    "后训练",
+    "推理"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "9222ed6df02d0f5816c9",
+   "title": "Demystifying Maximum Attention-Logit Dynamics in Muon Training",
+   "url": "https://arxiv.org/abs/2612.46356v1",
+   "authors": "Tianyu Ruan, Fengzhuo Zhang, Shenggui Li, Shuche Wang, Tianwei Zhang, Shihua Zhang",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [],
+   "topics": [
+    "架构"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "8f364b184e35c09f7408",
+   "title": "MixWorld: Sim-and-Real Co-Training for Robotic World Models",
+   "url": "https://arxiv.org/abs/2612.47093v1",
+   "authors": "Lei Huang, Abhay Deshpande, Samuel M. Batema, Edison Zhu, Muhammad Zubair Irshad, Sergey Zakharov, Zhengbo Zou, Dhruv Shah",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "具身"
+   ],
+   "topics": [
+    "数据",
+    "推理",
+    "评测"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "8dfac7c7108478e4e52d",
+   "title": "Clustering and trainability thresholds for deep stochastic transformers",
+   "url": "https://arxiv.org/abs/2612.46652v1",
+   "authors": "Matteo Scardala, Andrea Agazzi, Marco Romito, Giuseppe Bruno",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [],
+   "topics": [
+    "架构"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "8d70201307ae98836104",
+   "title": "Understanding the Role of History in Time Series Foundation Models",
+   "url": "https://arxiv.org/abs/2612.46637v1",
+   "authors": "Xilin Dai, Wanxu Cai, Boya Zhang, Chi Zhang, Qiang Xu",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "时序与表格"
+   ],
+   "topics": [
+    "架构",
+    "预训练"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "8c433a3247c3136f3b4d",
+   "title": "Energy-based modelling of a coupled tendon-driven robot finger with locking friction: identification from built-in sensors and prediction of contact behaviour on the Shadow Dexterous Hand",
+   "url": "https://arxiv.org/abs/2612.46347v1",
+   "authors": "Rajmeet Singh, Manveen Kaur, Shahpour Alirezaee",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "具身"
+   ],
+   "topics": [
+    "算力与部署"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "8b1d76dec4f31ee3e63b",
+   "title": "RoboX: Scaffolding End-to-End Training for Robot Manipulation Agents",
+   "url": "https://arxiv.org/abs/2612.46910v1",
+   "authors": "Zixing Lei, Pei Lin, Haoyang Li, Anzhe Chen, Yichen Li, Gengze Zhou, Ye Wang, Chenxi Xiao, Ziyuan Jiao, Weixin Li, Siheng Chen",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "具身"
+   ],
+   "topics": [
+    "智能体"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "894cb69281bc78f5ac3e",
+   "title": "ECoRetarget: Edge-based Coordinated Retargeting via Receding Horizon Optimization",
+   "url": "https://arxiv.org/abs/2612.46631v1",
+   "authors": "Xiaozihua Li, Haoze Li, Mingming Zhang, Jun Zhang",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "具身"
+   ],
+   "topics": [
+    "评测"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "870e6a2b5312c56778e4",
+   "title": "SLIM-Q: Empirical Analysis of Tied-Embedding Compression, Vocabulary Pruning, and Asymmetric Quantization for Edge SLMs",
+   "url": "https://arxiv.org/abs/2612.46551v1",
+   "authors": "Wei Zhang",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "语言",
+    "图像"
+   ],
+   "topics": [
+    "检索",
+    "算力与部署"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "8620fcd560ddab943ebd",
+   "title": "From Training to Formulas: Rethinking Linear Probing",
+   "url": "https://arxiv.org/abs/2612.46473v1",
+   "authors": "Jiahuan Wang",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "图像"
+   ],
+   "topics": [],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "847e97d94a8470432965",
+   "title": "Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models",
+   "url": "https://arxiv.org/abs/2612.47121v1",
+   "authors": "Akshit Srivastava, Pin-Yu Chen",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "语言"
+   ],
+   "topics": [
+    "推理",
+    "算力与部署",
+    "治理"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "83af4354c611c921b887",
+   "title": "Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation",
+   "url": "https://arxiv.org/abs/2612.46308v1",
+   "authors": "Peiran Wu, Yunze Liu, Jing Wang, Haonan Ge, Yuchao Gu, Jin Cao, Yunong Liu, Zhuoyang Zhang, Wenkun He, Yecheng Wu, Dantong Niu, Zhen Dong, Yuke Zhu, Linxi Fan, Song Han, Han Cai",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "具身"
+   ],
+   "topics": [
+    "后训练",
+    "推理",
+    "智能体",
+    "算力与部署"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "81f4f0cf7608ec4442ec",
+   "title": "Higher Order Quantum Boltzmann Machines",
+   "url": "https://arxiv.org/abs/2612.46871v1",
+   "authors": "Mark Seebode, Shivang Arora, Claudia Linnhoff-Popien, David Bucher, Jonas Stein",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [],
+   "topics": [
+    "架构",
+    "数据"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "80005a5a229d6150f80f",
+   "title": "Online Impedance Adaptation for Contact-Rich Manipulation via Diferentiable Reward Gradients",
+   "url": "https://arxiv.org/abs/2612.46176v1",
+   "authors": "Ziqi Wang, Bruce Qing Tang, Lingbo Feng, Chang Liu, Zhibo Pang",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "具身"
+   ],
+   "topics": [
+    "后训练",
+    "算力与部署",
+    "治理"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "7d2f0bf3f924c6669a9f",
+   "title": "ViT Attention Weight as a Hierarchical Tree",
+   "url": "https://arxiv.org/abs/2612.46668v1",
+   "authors": "Junhyeok Kim, Minseo Kim, Seil Kang, Youngmin Kim, Seong Jae Hwang",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "图像"
+   ],
+   "topics": [
+    "架构"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "7cacbe7e4d82d4aa5797",
+   "title": "RoBOReL: Bayes Optimal Offline Meta Reinforcement Learning for Robotic Manipulation",
+   "url": "https://arxiv.org/abs/2612.46184v1",
+   "authors": "Adi Levy, Tal Daniel, Orr Krupnik, Tom Jurgenson, Elisei Shafer, Aviv Tamar",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "具身"
+   ],
+   "topics": [
+    "后训练"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "79ec9cebecb02ca35470",
+   "title": "When and How to Apply Visual Instructions for Vision-Language-Action Models",
+   "url": "https://arxiv.org/abs/2612.46896v1",
+   "authors": "Aleksander Wojsz, Franciszek Sobota, Marek Cygan, Markus Wulfmeier, Mateusz Wyszyński",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "多模态",
+    "图像"
+   ],
+   "topics": [
+    "数据",
+    "后训练",
+    "评测"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "78d609f68d5cf0148440",
+   "title": "A Proper SQ PTAS for Agnostic Learning of Arbitrarily Biased ReLUs",
+   "url": "https://arxiv.org/abs/2612.46328v1",
+   "authors": "Zhengyang Liu, Zihe Wang, Yonglei Yan",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [],
+   "topics": [
+    "架构"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "774eec4f8706935bca22",
+   "title": "Steering or Storing? Hijacking Latent Thoughts to Test How We Interpret Them",
+   "url": "https://arxiv.org/abs/2612.46372v1",
+   "authors": "Matan Ashuach, Stefano Recanatesi",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "语言"
+   ],
+   "topics": [
+    "后训练",
+    "可解释性"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "745e1887a12f3f8657a0",
+   "title": "Benchmarking Neural Combinatorial Optimisation against Evolutionary and Local Search Methods for Multi-Objective Optimisation",
+   "url": "https://arxiv.org/abs/2612.46726v1",
+   "authors": "Yinchu Feng, Qiuyue Liu, Zimin Liang, Chengrui Gao, Leandro L. Minku, Chao Qian, Miqing Li",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [],
+   "topics": [
+    "评测"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "729c948323a79f9912e2",
+   "title": "Seen but Not Acted Upon: Vision-Language Models Compute Compositional Risk Yet Rarely Act on It",
+   "url": "https://arxiv.org/abs/2612.46242v1",
+   "authors": "Yuxiang Peng",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "多模态",
+    "语言",
+    "图像"
+   ],
+   "topics": [
+    "后训练",
+    "治理"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "703a5999d94f0cb119f5",
+   "title": "Interpretable and Efficient Equivariant State Representations for Locomotion Policies",
+   "url": "https://arxiv.org/abs/2612.46728v1",
+   "authors": "Evelyn D'Elia, Luc Brogat-Motte, Edoardo Caldarelli, Giulio Turrisi, Claudio Semini, Lorenzo Rosasco",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "具身"
+   ],
+   "topics": [
+    "可解释性"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "6d83da79f23afe7bd5d7",
+   "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+   "url": "https://arxiv.org/abs/2612.47147",
+   "authors": "Siyuan Ma, Ruotian Peng, Yuntian Wang, YuAn Wang, Yu Qi, Wenqian Zhang, Feiyang Liu, Cheng Ye, Yixuan Ye, Yatian Pang, Siyuan Wang, Zhen Liu, Yandong Wen, Weiyang Liu",
+   "source": "daily",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "图像",
+    "视频"
+   ],
+   "topics": [
+    "评测",
+    "产业应用"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "6d6180841b5751300ccb",
+   "title": "TROPICS: Tropical Geometry for Structured Neural Network Compression through Zonotope Approximation",
+   "url": "https://arxiv.org/abs/2612.46192v1",
+   "authors": "Charalampos Vossos, Petros Maragos",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [],
+   "topics": [
+    "后训练"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "6d54daa70956b1790a53",
+   "title": "Where does learning beat classical solvers on long-range interactions? An equal-accuracy frontier across seven cases",
+   "url": "https://arxiv.org/abs/2612.46479v1",
+   "authors": "Denis Gueyffier",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [],
+   "topics": [
+    "架构",
+    "算力与部署"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "6ca96a22afbeb6a7b7a0",
+   "title": "Non-Orthogonal Binary Hypercube Quantization for Discrete Visual Tokenization",
+   "url": "https://arxiv.org/abs/2612.46560v1",
+   "authors": "Wenxin Li, Anzhe Jiang, Qi Gao, Yin Ma, Hai Wei, Kai Wen",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "图像"
+   ],
+   "topics": [
+    "算力与部署"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "6b4cc04a92d115106aaf",
+   "title": "LLMs Propose, Data Decide: Separating Language-Guided Proposal from Data-Grounded Verification in Equation Discovery",
+   "url": "https://arxiv.org/abs/2612.46862v1",
+   "authors": "Debang Zhang, Haoyang Yu, Hanyuhe Zhang, Cheng Liu, Haozhe Jia, Lei Wang, Wenshuo Chen",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "语言"
+   ],
+   "topics": [
+    "智能体",
+    "产业应用"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "6a50c808dd140ac53f55",
+   "title": "TickSSM 4: Bounded-Drive Oscillatory State Space Models for Full Limit Order Book Microstructure Forecasting",
+   "url": "https://arxiv.org/abs/2612.47039v1",
+   "authors": "Anubhav Pandey",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "时序与表格"
+   ],
+   "topics": [
+    "架构"
+   ],
+   "qf": [
+    "交易与执行"
+   ],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "64466bcb2bf52634f64d",
+   "title": "EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots",
+   "url": "https://arxiv.org/abs/2612.47105v1",
+   "authors": "Xiangru Jian, Zhiang Wu, Lingwei Gu, Wei Pang, Jimmy Lin, Hong Zhang",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "多模态",
+    "语言",
+    "图像"
+   ],
+   "topics": [
+    "智能体",
+    "算力与部署"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "63d57e281dc11316bb44",
+   "title": "Towards Green JPEG AI Decoding via Dual-Stage Mixed-Norm Clipping",
+   "url": "https://arxiv.org/abs/2612.46319v1",
+   "authors": "Michel Barlaud",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [],
+   "topics": [
+    "推理"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "5ec9b09231ed642c52a2",
+   "title": "Minimax-Optimal Average-Reward RL via $λ$-Targeted Q-Learning",
+   "url": "https://arxiv.org/abs/2612.46828v1",
+   "authors": "Zijun Chen, Shengbo Wang, Zaiwei Chen, Nian Si",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [],
+   "topics": [
+    "后训练",
+    "治理"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "5b7c48bfa741c5bbbe83",
+   "title": "TFM-Rank: Efficient In-Context Learning to Rank with Tabular Foundation Models",
+   "url": "https://arxiv.org/abs/2612.46070",
+   "authors": "Maojun Sun, Yancheng Yuan, Binyan Jiang, Ruijian Han, Jian Huang",
+   "source": "daily",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "时序与表格"
+   ],
+   "topics": [
+    "检索",
+    "评测"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "58403c443b3ddaa816d5",
+   "title": "Read Where the Model Reads: Causal Anatomy of ViT Classification and Its Instruments",
+   "url": "https://arxiv.org/abs/2612.46727v1",
+   "authors": "Junhyeok Kim, Jinyeong Kim, Seil Kang, Seong Jae Hwang",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "语言",
+    "图像"
+   ],
+   "topics": [
+    "架构",
+    "检索"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "582da67fa89389c91f1d",
+   "title": "Before Words: Path Signatures for Pre-Generation Error Prediction in Language Models",
+   "url": "https://arxiv.org/abs/2612.46864v1",
+   "authors": "Muhammad Saif, Saad Bin Ather, Ali Hassan Khan, Maryam Bashir, Hajra Waheed",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "语言"
+   ],
+   "topics": [
+    "架构",
+    "数据",
+    "检索"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "542108b4f75ee30b9c88",
+   "title": "Towards Efficient Consistency Models via Variance-Reduced Distillation",
+   "url": "https://arxiv.org/abs/2612.47028v1",
+   "authors": "Useok Choi, Seungjoon Lee, MyeongAh Cho",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [],
+   "topics": [
+    "后训练"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "53930f49492467338d48",
+   "title": "Temperature-Conditional GFlowNets via Convex Doob Potentials",
+   "url": "https://arxiv.org/abs/2612.46556v1",
+   "authors": "Junyu Fan, Tiago da Silva, Salem Lahlou",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "语言"
+   ],
+   "topics": [
+    "治理"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "529026ffd7434da3d66c",
+   "title": "SimpleAD: Exploring Temporal Modeling in Scene-Centric End-to-End Autonomous Driving",
+   "url": "https://arxiv.org/abs/2612.46121v1",
+   "authors": "Xiaoyu Li, Jiajia Fu, Xian Wu, Jianyun Xu, Chunyong Hu, Ruihang Li, Zhiqiang Jiang, Sheng Yang, Lijun Zhao, Lining Sun",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "具身"
+   ],
+   "topics": [
+    "架构",
+    "数据",
+    "推理"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "51d8b07891dace127bd2",
+   "title": "Game-Guided Distributional Reinforcement Learning With Asymmetric Speed Capping for Vehicle-Pedestrian Interaction",
+   "url": "https://arxiv.org/abs/2612.46303v1",
+   "authors": "Dongang Liu, Zhidong Wang, Dachuan Li, Chen Lv, Jing Na, Chuan Hu",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "具身"
+   ],
+   "topics": [
+    "后训练"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "514e1edbd20c720e7226",
+   "title": "Neural networks in contact geometry",
+   "url": "https://arxiv.org/abs/2612.47119v1",
+   "authors": "Mark Lowell, Kevin Sackel, Michael G. Sullivan",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [],
+   "topics": [],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "4fec405a2fd67d59cd31",
+   "title": "After the First Misread: Local Error Propagation in Rewritable Associative Memory",
+   "url": "https://arxiv.org/abs/2612.46963v1",
+   "authors": "Yucheng Xiao",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [],
+   "topics": [
+    "检索"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "4e92db58c042f0d0758a",
+   "title": "Before or After the Last Recurrent Update? Supervised Answer Interfaces on a Permutation Task",
+   "url": "https://arxiv.org/abs/2612.46838v1",
+   "authors": "Mahesh Reddy Pagadala",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [],
+   "topics": [
+    "架构",
+    "推理"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "4ccf6931a11e24e7a8ca",
+   "title": "Certify What You Do Not Measure: Audited Drift Certificates for Prompt-Editing Agents",
+   "url": "https://arxiv.org/abs/2612.46720v1",
+   "authors": "Shivam Akhauri",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [],
+   "topics": [
+    "智能体"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "4c7dd6a76a0c91f36c8b",
+   "title": "Unlocking Precomputation for Temporal Link Prediction",
+   "url": "https://arxiv.org/abs/2612.47049v1",
+   "authors": "Xiaoteng Fan, Meng Liu",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [],
+   "topics": [
+    "检索",
+    "评测",
+    "算力与部署"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "4b84570caa5c84fdc502",
+   "title": "Discovering Efficient Formulas from Code World Models",
+   "url": "https://arxiv.org/abs/2612.47064v1",
+   "authors": "Kai Ruan, Hao Sun",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "图像",
+    "视频"
+   ],
+   "topics": [
+    "智能体",
+    "评测",
+    "算力与部署"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "49eebb3e62552bf9d242",
+   "title": "Orbit: State Tracking with Orthogonal and Triangular State-Space Models",
+   "url": "https://arxiv.org/abs/2612.47027v1",
+   "authors": "Dennis Rochau",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "语言"
+   ],
+   "topics": [
+    "架构"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "497085a328c4d941bb3e",
+   "title": "Aligned by Default, Divergent on Request:Human LLM Judgments of Social Touch for Embodied AI",
+   "url": "https://arxiv.org/abs/2612.46877v1",
+   "authors": "Hiroki Ishizuka, Chiaki Ishiguro",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "语言",
+    "具身"
+   ],
+   "topics": [
+    "智能体",
+    "评测",
+    "产业应用"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "47383f836274c2c8c347",
+   "title": "Axis-aware spatiotemporal foundation modeling for distributed acoustic sensing",
+   "url": "https://arxiv.org/abs/2612.46518v1",
+   "authors": "Jintao Li, Weichang Li",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "时序与表格"
+   ],
+   "topics": [
+    "预训练"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "46a16d82ed849908e5ed",
+   "title": "Instant-RUA: Less Reasoning through Skill and Program Reuse",
+   "url": "https://arxiv.org/abs/2612.46283v1",
+   "authors": "Kangjie Chen, Xiangyu Li, Boyi Sun, Wenxuan Zeng, Choo Sin Wai, Dake Zhong, Puyi Wang, Jinlong Wang, Dongbin Zhang, Yu Zhang, Xianming Liu, Boyang Wang",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "语言",
+    "具身"
+   ],
+   "topics": [
+    "推理"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "4698abd5f3b4bced7fbe",
+   "title": "ChangeJEPA: Learning and Planning in the Space of Changes",
+   "url": "https://arxiv.org/abs/2612.32781",
+   "authors": "Liang Yao, Fan Liu, Hongbo Lu, Xiang Gu, Yijun Shen, Chuanyi Zhang, Pai Peng",
+   "source": "daily",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "图像"
+   ],
+   "topics": [
+    "架构",
+    "智能体",
+    "检索"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "43293b481084f23d9f4c",
+   "title": "uFedProto: Unsupervised Prototype Based Federated Learning for Non-IID Load Forecasting",
+   "url": "https://arxiv.org/abs/2612.47137v1",
+   "authors": "Yohannis Kifle Telila, Dumindu Tissera, Katarina Grolinger",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "时序与表格"
+   ],
+   "topics": [
+    "架构",
+    "数据",
+    "后训练"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "3f5e8794112dedd841fb",
+   "title": "Randomized Subspace Gradient Descent without Smoothness Information: Adapting to Matrix Smoothness",
+   "url": "https://arxiv.org/abs/2612.46709v1",
+   "authors": "Gaku Omiya, Pierre-Louis Poirion, Akiko Takeda",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [],
+   "topics": [],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "3f0670ca3ed076d60422",
+   "title": "Trojan Workers in Decentralized LLM Inference",
+   "url": "https://arxiv.org/abs/2612.47153v1",
+   "authors": "Niccolò Ronchetti",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "语言"
+   ],
+   "topics": [
+    "推理"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "3b3db795f0b5718e138a",
+   "title": "Understanding and Predicting Majority Voting Scaling Dynamics: A Probabilistic Perspective",
+   "url": "https://arxiv.org/abs/2612.46804v1",
+   "authors": "Yexiang Liu, Jie Cao, Zekun Li, Zhi Fang, Huaibo Huang, Ran He",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "多模态",
+    "语言"
+   ],
+   "topics": [
+    "数据",
+    "推理",
+    "评测"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "3932a4a88b2dd2501249",
+   "title": "On JEPA Isotropy",
+   "url": "https://arxiv.org/abs/2612.47036v1",
+   "authors": "Thomas Y. L. Lin, Han Liu, Jerry Yao-Chieh Hu",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [],
+   "topics": [
+    "架构",
+    "检索"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "38c1b2af0c1eb6d77243",
+   "title": "Unlocking reliable dexterous manipulation from real-world online learning through a soft hand",
+   "url": "https://arxiv.org/abs/2612.47051v1",
+   "authors": "Longyan Wu, Jieji Ren, Jun Jiang, Chenghang Jiang, Xinyu Yang, Junxi Zhou, Ziye Wang, Bangjun Wang, Ran Huang, Ningbin Zhang, Zhenjie Yang, Hongyang Li, Guoying Gu",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "具身"
+   ],
+   "topics": [
+    "后训练",
+    "治理"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "37c7a0a7353db05ddd82",
+   "title": "A Self-Learning Logical World Model for Hyperspectral Image Analysis: System Design and Initial Results",
+   "url": "https://arxiv.org/abs/2612.46500v1",
+   "authors": "Jee Eun Kim, Donghyeon Choi, Sunho Lee, Seonhwa Kim, Jungin Jang, Woo Kyoung Han, Byeonghun Lee, Pureum Kim, Hyunmin Cho, Jiwon Kim, Dahoon Park, Yongjoo Jang, Donghun Lee, Yejun Choi …",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "图像"
+   ],
+   "topics": [
+    "智能体"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "35ef70d907b7d0aff96c",
+   "title": "When Can We Stop Evaluating a Large Language Model? Synchronous Elimination and Optimal Query Costs on Finite Benchmarks",
+   "url": "https://arxiv.org/abs/2612.46254v1",
+   "authors": "Zhikai Jia, Qiufen Xia",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "语言"
+   ],
+   "topics": [
+    "评测"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "35590b9b8d52019f1dac",
+   "title": "Recursive Sim-to-Real: Co-Evolving a Simulator and a Policy through Physical Self-Improvement",
+   "url": "https://arxiv.org/abs/2612.46234v1",
+   "authors": "Hanjiang Hu, Silong Yong, Cheng Yang, Menglei Chai, Spencer Ma, Bowei Li, Chen Cao, Leo Chenghui Li",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "语言",
+    "视频",
+    "具身"
+   ],
+   "topics": [
+    "治理"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "338ea2e0721a626db975",
+   "title": "A Paired Evaluation of Time-Series Foundation Models Under Subject and Class Shift",
+   "url": "https://arxiv.org/abs/2612.46883v1",
+   "authors": "Diyari Mohammed Salih",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "时序与表格"
+   ],
+   "topics": [
+    "评测"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "31e6d6fd68f3fb34c8f9",
+   "title": "When Is Branching Structure Learnable? Detection and Assignment Thresholds from Sparse Longitudinal Data",
+   "url": "https://arxiv.org/abs/2612.47037v1",
+   "authors": "Tawsik Jawad, Vikram Ravindra",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [],
+   "topics": [],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "30d690dd12f5337f98f8",
+   "title": "Tabular Foundation Models for Regression: A Statistical Analysis of Comparative Prediction Risk",
+   "url": "https://arxiv.org/abs/2612.46775v1",
+   "authors": "Jin Su, Jian Huang",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "时序与表格"
+   ],
+   "topics": [
+    "预训练",
+    "评测",
+    "算力与部署"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "301dfb0d53e1e1d72d14",
+   "title": "TabVeto: Overruling Missing Values That Switch Sides in TabPFN",
+   "url": "https://arxiv.org/abs/2612.46917v1",
+   "authors": "Quanrui Feng",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "时序与表格"
+   ],
+   "topics": [],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "2f350d3011cde25b7898",
+   "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
+   "url": "https://arxiv.org/abs/2612.47187v1",
+   "authors": "Yuxuan Wu, Gus Xia",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "多模态"
+   ],
+   "topics": [
+    "后训练"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "2a793fbe117c65177c05",
+   "title": "Repeated Linear Contract under Joint Learning",
+   "url": "https://arxiv.org/abs/2612.46752v1",
+   "authors": "Hari Prapan, Manisha Padala",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [],
+   "topics": [
+    "智能体"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "273c96eba7d6739d7ec6",
+   "title": "Marker-Free Infrastructure-Based Localization of Multiple Ground Robots with Two Stereo Depth Cameras",
+   "url": "https://arxiv.org/abs/2612.46003v1",
+   "authors": "Muhammad Rizwan, Muhammad Awais Khan, Muhammad Huzaifa Rahim Malik, Muhammad Mohsin Razaqi, Muhammad Ahmad Kamran",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "具身"
+   ],
+   "topics": [
+    "评测"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "256f2b5093faee23418f",
+   "title": "Stronger Baselines for Text-Guided Protein Design",
+   "url": "https://arxiv.org/abs/2612.46659v1",
+   "authors": "Yifan Deng, Xiao Luo, Anthony Gitter",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "多模态",
+    "语言"
+   ],
+   "topics": [
+    "数据",
+    "后训练",
+    "推理"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "2545ae178f69526a5d51",
+   "title": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med",
+   "url": "https://arxiv.org/abs/2612.47157v1",
+   "authors": "Deepti Gupta, Lulu Xie, Akshay Mhatre, Noujoud Nader, Lavanya Elluria, Jia Zou",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "多模态"
+   ],
+   "topics": [
+    "检索",
+    "评测",
+    "算力与部署"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "242ba844be10cdd32f96",
+   "title": "Task-Aware Embedding Sanitization for Utility Preservation and Reduced Record Linkage",
+   "url": "https://arxiv.org/abs/2612.46544v1",
+   "authors": "Dimitrios P. Panagoulias, Evangelia-Aikaterini Tsichrintzi, Stamatios Theocharis, Evangelos Sakkopoulos, Ioannis Bargiotas",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [],
+   "topics": [
+    "检索"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "24016c4829e853b55a77",
+   "title": "DStream: Parallel Speculative Decoding with Streaming Target Features",
+   "url": "https://arxiv.org/abs/2612.46599v1",
+   "authors": "Jinwei Gan, Zhihao Chen, Yong Wang, Zifeng Cheng, Dunyao Xue, Zhiwei Jiang, Qing Gu, Xiangxiang Chu",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [],
+   "topics": [
+    "推理"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "232e17b20c1cf36a4381",
+   "title": "Reducing the expected cost of robot morphology-control co-design via progress-aware joint optimization",
+   "url": "https://arxiv.org/abs/2612.46706v1",
+   "authors": "Woohyun Byun, Sungwon Lim, Woochul Nam",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "具身"
+   ],
+   "topics": [
+    "后训练",
+    "治理"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "229cdfd35fdfbc513662",
+   "title": "Sharp Bounds for High-Dimensional Online Calibration",
+   "url": "https://arxiv.org/abs/2612.46695v1",
+   "authors": "Jingwu Tang",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [],
+   "topics": [],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "226843b844ad0be88c67",
+   "title": "Mechanized Verification of Byzantine-Resilient Gradient Aggregation in Federated Learning",
+   "url": "https://arxiv.org/abs/2612.46395v1",
+   "authors": "Anuj Sharma, Kunal Parewa, Suresh Kumar",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [],
+   "topics": [],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "213fec2291ae7b9bfa2a",
+   "title": "Learning ReLU Networks with Few Negative Output Weights in Polynomial Time",
+   "url": "https://arxiv.org/abs/2612.46329v1",
+   "authors": "Zhengyang Liu, Yonglei Yan",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [],
+   "topics": [],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "1f985d3205f72922ff13",
+   "title": "Can Embodied Agents Proactively Take Socially Appropriate Actions?",
+   "url": "https://arxiv.org/abs/2612.46056v1",
+   "authors": "Yuto Shibata, Ryo Hachiuma, Liwei Jiang, Yu-Chiang Frank Wang, Yoshimitsu Aoki, Yusuke Hirota",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "具身"
+   ],
+   "topics": [
+    "智能体"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "1ea1fed3bc031b1eb249",
+   "title": "Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching",
+   "url": "https://arxiv.org/abs/2612.47173v1",
+   "authors": "Khoi Tran, Minh-Khang Tran, Minh-Hieu Duong",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [],
+   "topics": [
+    "算力与部署"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "1e53de1a912d67d6f7d5",
+   "title": "Accelerating World Action Models at Test Time via Parallel Sampling",
+   "url": "https://arxiv.org/abs/2612.46000v1",
+   "authors": "Yuanzhe Liu, Dongxing Mao, Weicheng Yu, Gen Li, Jianchong Chen, Jingyuan Zhu, Tianjiao Yu, Yanbang Li, Yuejiang Liu, Ismini Lourentzou, Mengdi Xu",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "视频",
+    "具身"
+   ],
+   "topics": [
+    "推理",
+    "算力与部署"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "1d396fa491d758c63ced",
+   "title": "Visually Similar, Materially Different: A Dataset for Robot Material Discrimination and Manipulation",
+   "url": "https://arxiv.org/abs/2612.45925v1",
+   "authors": "Jiahao Zhao, Chaofan Yang, Mingjun Yang, Bo Zhang",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "具身"
+   ],
+   "topics": [
+    "数据"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "1baf28c258a04f4eab82",
+   "title": "TempusRADAR: Exploiting Multi-View Complementarity by Inferring Target-Forecast Geometry for Time Series Forecasting",
+   "url": "https://arxiv.org/abs/2612.46635v1",
+   "authors": "Lin Zhang, Qing Li, Jingmei Zhao, Rui Cheng",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "时序与表格"
+   ],
+   "topics": [
+    "评测"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "1958bc0f565bec53e19b",
+   "title": "Think Long, Read Once: Reasoning Models Still Pay for the Size of Their Input",
+   "url": "https://arxiv.org/abs/2612.46915v1",
+   "authors": "Jiwei Fang, Zhirui Fang, Xiu Li",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "语言"
+   ],
+   "topics": [
+    "推理"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "17702cd118b4f33ea77e",
+   "title": "Keep What You Know, Fix As You Go: Evolving Vision-Language-Action Models Beyond Demonstrations",
+   "url": "https://arxiv.org/abs/2612.46774v1",
+   "authors": "Mingxi Jiang, Zikang Chen, Xinran Yu, Yasutaka Narazaki, Ziying Song",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "多模态",
+    "图像"
+   ],
+   "topics": [
+    "后训练",
+    "推理"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "174cd916b1d54c755c52",
+   "title": "Joint Adversarial and Contrastive Debiasing of Clinical Diagnostic-Code Text for Gender and Ethnicity",
+   "url": "https://arxiv.org/abs/2612.47026v1",
+   "authors": "Ankita Agarwal",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [],
+   "topics": [
+    "评测",
+    "治理"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "1682d4fb1c0b7b7b029f",
+   "title": "BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications",
+   "url": "https://arxiv.org/abs/2612.46224v1",
+   "authors": "Dahui Gao, Kewei Shi, Meishan Guo, Lu Liu, Ruonan Wu, Xiangrui Hou, Jiayi Zhou, Chaozhuo Li, Chenhao Yu, Yaodong Yang, Wei Cui, Bowen Qin, Xi Wang, Jiakang Liu, Wenxuan Song …",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "多模态",
+    "语言",
+    "图像"
+   ],
+   "topics": [
+    "评测"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "163f1edfbfff0d0cb705",
+   "title": "Reading Behavior from Frozen Video Tokens via Structured Slot Readouts",
+   "url": "https://arxiv.org/abs/2612.46810v1",
+   "authors": "Yiwen Zhu, Shuo Liu, Jinyi Liu, Haonan Ye, Shuang Liu, Jing-Wen Yang",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "视频"
+   ],
+   "topics": [
+    "架构",
+    "后训练",
+    "检索"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "15f18f044a06429e24dd",
+   "title": "Do Humanoid Motion Trackers Execute the Flights They Are Asked For? A Flight-Event Audit",
+   "url": "https://arxiv.org/abs/2612.46197v1",
+   "authors": "Zihao Lian, Junjie Qiao, Chenxu Zhao, Xueguan Song, Ziyun Kan",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "具身"
+   ],
+   "topics": [
+    "评测",
+    "算力与部署"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "159c3ea3890acdcb374a",
+   "title": "Task-Oriented Cross-Layer Adaptive Residual Enhancement for EEG Foundation Models",
+   "url": "https://arxiv.org/abs/2612.46309v1",
+   "authors": "Chenchao Yu, Yanbo Meng, Zhouyang Xu, Yulong Liu, Yonghao Song, Ge Rong, Xuan Wen, Haojie Xiao, Sirui Han, Yike Guo, Xiaorong Gao",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [],
+   "topics": [
+    "架构",
+    "数据",
+    "推理"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "157500b83f5d2f4b903e",
+   "title": "RoSTA-0.1: Embodying an AI Agent in a Surgical Robot -- Needle Driving in Simulated Suturing Without Task Training",
+   "url": "https://arxiv.org/abs/2612.46256v1",
+   "authors": "Yechan Seo, Dongho Yee, Seong Jeong, Hyuk Choi, Kyu Eun Lee, Hyoun-Joong Kong",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "具身"
+   ],
+   "topics": [
+    "智能体"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "12add05ed6dc965faf13",
+   "title": "A Square Law for Directional Curvature in Deep Linear Networks",
+   "url": "https://arxiv.org/abs/2612.46266v1",
+   "authors": "Yiheng Zhang, Jiayu Chen, Leong Hou U",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [],
+   "topics": [],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "1129d134ff22bbad89f7",
+   "title": "False Witnesses: When Irrelevant Facts Change Transformer Answers",
+   "url": "https://arxiv.org/abs/2612.47085v1",
+   "authors": "Xianquan Yan, Kehan Liu, Hakan Akgün, Kenji Kawaguchi, Ching Hua Lee",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "语言"
+   ],
+   "topics": [
+    "架构"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "11136ae3528f1308a4e5",
+   "title": "Where Should Capacity Go? Rethinking Channel Pruning in Mixture-of-Experts Language Models",
+   "url": "https://arxiv.org/abs/2612.46404v1",
+   "authors": "Xinpei Gao",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "语言"
+   ],
+   "topics": [
+    "架构"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "0f4c9ad3f82cdbc122df",
+   "title": "LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers",
+   "url": "https://arxiv.org/abs/2612.46746",
+   "authors": "Zhiyi Hong, Shilin Li, Shoukun Han, Yuyang Ding, Mingqing Yuan, Juntao Li",
+   "source": "daily",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "语言"
+   ],
+   "topics": [
+    "架构"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "0f41b0e4e94ec6047e00",
+   "title": "Local Conflict-Based Trajectory Repair for Coordinating Fleets of Car-Like Unmanned Ground Vehicles",
+   "url": "https://arxiv.org/abs/2612.47115v1",
+   "authors": "Batbaina Guikoura, Daniel Bonilla Licea, Giuseppe Silano",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "具身"
+   ],
+   "topics": [],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "0d33f42890218319ed2e",
+   "title": "ReCAST-WAM: Rethinking Conditioning and Supervision Targets for Robust World-Action Modeling",
+   "url": "https://arxiv.org/abs/2612.46953v1",
+   "authors": "Shubin Chen, Zhiyuan Liu, Zhihao Zhan, Jianhao Lai, Guangrun Wang",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "图像",
+    "视频",
+    "具身"
+   ],
+   "topics": [
+    "架构",
+    "后训练",
+    "推理"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "0c4abeb88abecb0e0673",
+   "title": "On Relational Contact Grounding for Visual Robotic Manipulation from Play",
+   "url": "https://arxiv.org/abs/2612.46151v1",
+   "authors": "Adam T. Müller, Nicolaj C. Stache, Robby T. Tan",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "图像",
+    "具身"
+   ],
+   "topics": [
+    "架构",
+    "评测"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "0c4032771f35a07c8740",
+   "title": "MonoEndoPos: Monocular Metric Position Estimation for Tendon-Driven Endoscopic Robots Using Vision-Hysteresis Fusion",
+   "url": "https://arxiv.org/abs/2612.46093v1",
+   "authors": "Dong-Geol Lee, Hae Yeon Park, Dong-Soo Kwon, Jee-Hwan Ryu, Hansoul Kim",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "图像",
+    "具身"
+   ],
+   "topics": [
+    "预训练",
+    "评测",
+    "算力与部署"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "0b9f40f607ea332b9bd1",
+   "title": "Towards Free-Breathing 3D Ultrasound Imaging: A Respiratory Motion-Aware Robotic Framework",
+   "url": "https://arxiv.org/abs/2612.46984v1",
+   "authors": "Feng Li, Ziyuan Li, Nassir Navab",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "图像",
+    "具身"
+   ],
+   "topics": [
+    "后训练",
+    "评测",
+    "产业应用"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "06639d72931d1e5aef03",
+   "title": "Idle-Frame Removal Can Erase Gripper Events: A Data-Export Pitfall in Vision-Language-Action Fine-Tuning",
+   "url": "https://arxiv.org/abs/2612.46019v1",
+   "authors": "Xinlei Li, Jing Du, Xian Li",
+   "source": "ax-cs.RO",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "多模态",
+    "图像"
+   ],
+   "topics": [
+    "后训练"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "058857f0454698949e01",
+   "title": "What Does It Cost to Trust a Prediction? An Efficient Frontier for Best-Arm Identification with Advice",
+   "url": "https://arxiv.org/abs/2612.46213v1",
+   "authors": "Amirhossein Meisami",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [],
+   "topics": [
+    "评测"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "0114e565922c180265ba",
+   "title": "Clew: Using Predicted Flag Effects to Reduce Code Size",
+   "url": "https://arxiv.org/abs/2612.47047v1",
+   "authors": "Reza Sajjadinasab, Xiteng Yao, Sanjay Arora, Ulrich Drepper, Martin Herbordt",
+   "source": "ax-cs.LG",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [],
+   "topics": [
+    "评测"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
   {
    "id": "e69ef195ac7c92080dfb",
    "title": "The latest AI news we announced in December 2026",
@@ -418,6 +3113,81 @@
    ],
    "qf": [],
    "seen": "2026-12-29T22:25:01+00:00"
+  },
+  {
+   "id": "f7dc8a6070cddff57cd9",
+   "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+   "url": "https://arxiv.org/abs/2612.45409",
+   "authors": "Yanghao Wang, Hongrui Wang, Dong Liang, Yiling Kuang, Bowen Dong, Rongjin Guo, Leung Ka Chun, Yunqiao Yang, Jiale Yuan, Huankang Guan, Yuyang He, Xinyu Fu, Yang Bo, Tianyu Huang …",
+   "source": "daily",
+   "date": "2026-12-28",
+   "kind": "论文",
+   "mods": [
+    "多模态",
+    "图像",
+    "视频"
+   ],
+   "topics": [
+    "架构",
+    "数据",
+    "后训练"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "f3742b69c89b66fe157e",
+   "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+   "url": "https://arxiv.org/abs/2612.45408",
+   "authors": "Dianyi Wang, Leheyi De, Shu Yao, Wenhan Wang, Wenhao Fan, Xiangzhao Hao, Xiaotian Yang, Zhiyue Zhao, Zhongyao Wang, Zongbao Zhang, Bo Peng, Chaofan Ma, Gengxiong Zhuang, Ji Zhao …",
+   "source": "daily",
+   "date": "2026-12-28",
+   "kind": "论文",
+   "mods": [
+    "多模态",
+    "图像",
+    "音频"
+   ],
+   "topics": [
+    "智能体"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "939bfdc5f3ce81fef383",
+   "title": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors",
+   "url": "https://arxiv.org/abs/2612.45443",
+   "authors": "Zimu Zhang, Chenghong Li, Ziming Quan, Lingwei Dang, Wei Min, Yebin Liu",
+   "source": "daily",
+   "date": "2026-12-28",
+   "kind": "论文",
+   "mods": [
+    "图像",
+    "视频"
+   ],
+   "topics": [
+    "推理"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "029fbfc7af58c229375d",
+   "title": "When Agents Can Rewrite Model Weights",
+   "url": "https://arxiv.org/abs/2612.44245",
+   "authors": "Yutao Sun, Yue Xu, Mingshuai Chen, Tiancheng Zhao",
+   "source": "daily",
+   "date": "2026-12-28",
+   "kind": "论文",
+   "mods": [
+    "语言"
+   ],
+   "topics": [
+    "智能体"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
   },
   {
    "id": "78bfd9d720e55cb69d0f",
@@ -3361,25 +6131,6 @@
    "seen": "2026-12-29T13:04:56+00:00"
   },
   {
-   "id": "8c815803a66df4b46a76",
-   "title": "AdaPolar: Noise-Aware Polar Optimization for Deep Learning",
-   "url": "https://arxiv.org/abs/2612.44591v1",
-   "authors": "Mingyu Gao, Yijun Liu, Changhong Cai, Youxin Jiang, Yilin Wang, Qingfu Zhu, Wanxiang Che",
-   "source": "ax-cs.LG",
-   "date": "2026-12-28",
-   "kind": "论文",
-   "mods": [
-    "图像"
-   ],
-   "topics": [
-    "预训练",
-    "后训练",
-    "推理"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T13:04:56+00:00"
-  },
-  {
    "id": "8c569bec3d3100c4b262",
    "title": "Bounded AI Agents for Small Security Teams: An Open-Source Agentic SOC on a Basic SIEM",
    "url": "https://arxiv.org/abs/2612.45199v1",
@@ -3423,19 +6174,6 @@
    "url": "https://arxiv.org/abs/2612.45123v1",
    "authors": "Brice Huang, Rupert Li, Andrea Montanari",
    "source": "ax-stat.ML",
-   "date": "2026-12-28",
-   "kind": "论文",
-   "mods": [],
-   "topics": [],
-   "qf": [],
-   "seen": "2026-12-29T13:04:56+00:00"
-  },
-  {
-   "id": "8bd726b456e622791a1c",
-   "title": "Optimal Rates for Learning $k$-Means",
-   "url": "https://arxiv.org/abs/2612.45100v1",
-   "authors": "Yang Cao, Haoran Qi, Hanzhi Wang",
-   "source": "ax-cs.LG",
    "date": "2026-12-28",
    "kind": "论文",
    "mods": [],
@@ -3497,19 +6235,6 @@
    "seen": "2026-12-29T13:04:56+00:00"
   },
   {
-   "id": "88ce7fa147727860ae27",
-   "title": "Smooth and Stable Spurious Critical Points of the Sliced-Wasserstein Loss",
-   "url": "https://arxiv.org/abs/2612.44910v1",
-   "authors": "Beomjun Choi, Geuntaek Seo",
-   "source": "ax-cs.LG",
-   "date": "2026-12-28",
-   "kind": "论文",
-   "mods": [],
-   "topics": [],
-   "qf": [],
-   "seen": "2026-12-29T13:04:56+00:00"
-  },
-  {
    "id": "8891f5c15e0ddd17b316",
    "title": "Slower Where It Counts: Layer-Selective FlashAttention Under a Fixed Time Budget",
    "url": "https://arxiv.org/abs/2612.44163v1",
@@ -3523,23 +6248,6 @@
    "topics": [
     "架构",
     "后训练"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T13:04:56+00:00"
-  },
-  {
-   "id": "87ebb369e0b398779d53",
-   "title": "FAME: Factorized Astronomical Multimodal Embeddings",
-   "url": "https://arxiv.org/abs/2612.44525v1",
-   "authors": "Ilay Kamai, Hagai B. Perets, Alex M. Bronstein",
-   "source": "ax-cs.LG",
-   "date": "2026-12-28",
-   "kind": "论文",
-   "mods": [
-    "多模态"
-   ],
-   "topics": [
-    "检索"
    ],
    "qf": [],
    "seen": "2026-12-29T13:04:56+00:00"
@@ -3843,24 +6551,6 @@
    "seen": "2026-12-29T13:04:56+00:00"
   },
   {
-   "id": "754b004f7bbad0e8ab6a",
-   "title": "FastRSI Technical Report: Fast, Non-Intrusive Recursive Self-Improvement on Production Inference Engines",
-   "url": "https://arxiv.org/abs/2612.45300v1",
-   "authors": "Yifei Wu, Luping Wang, Jiyu Luo, Weigao Chen, Haoran Geng, Wenchao Wu, Rui Zhang, Yonghe Zhang",
-   "source": "ax-cs.LG",
-   "date": "2026-12-28",
-   "kind": "论文",
-   "mods": [
-    "语言"
-   ],
-   "topics": [
-    "推理",
-    "产业应用"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T13:04:56+00:00"
-  },
-  {
    "id": "74fa8eff664a913f6a91",
    "title": "SkillMonitor: Applicability-Driven Dynamic Skill Injection for LLM Agents",
    "url": "https://arxiv.org/abs/2612.44826v1",
@@ -3929,38 +6619,6 @@
    "seen": "2026-12-29T13:04:56+00:00"
   },
   {
-   "id": "732120c889a994842db0",
-   "title": "Tailrace: Severity-Conditioned Heavy-Tailed Flow Matching for Probabilistic Forecasting of Extreme Troughs in Sleep EEG",
-   "url": "https://arxiv.org/abs/2612.45194v1",
-   "authors": "Jayabrata Bhaduri, Emre Yusuf, Soham Santra",
-   "source": "ax-cs.LG",
-   "date": "2026-12-28",
-   "kind": "论文",
-   "mods": [
-    "时序与表格"
-   ],
-   "topics": [
-    "数据"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T13:04:56+00:00"
-  },
-  {
-   "id": "7255c4464058b405aa2a",
-   "title": "Beyond Value Prediction: Local Action Fidelity in Centralized Action-Value Critics for Multi-Agent Continuous Control",
-   "url": "https://arxiv.org/abs/2612.44787v1",
-   "authors": "Manas Shil, G N Pillai, Manu Kumar Gupta",
-   "source": "ax-cs.LG",
-   "date": "2026-12-28",
-   "kind": "论文",
-   "mods": [],
-   "topics": [
-    "智能体"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T13:04:56+00:00"
-  },
-  {
    "id": "7236b5463e58974d01de",
    "title": "Learning Decision-Aware Forward Dynamics with Path-Conditioned Risk for Humanoid Navigation",
    "url": "https://arxiv.org/abs/2612.44446v1",
@@ -3976,19 +6634,6 @@
     "评测",
     "治理"
    ],
-   "qf": [],
-   "seen": "2026-12-29T13:04:56+00:00"
-  },
-  {
-   "id": "7212c1a9b7a5d76d7bed",
-   "title": "Neuro-Fuzzy Kolmogorov's Network: Relation to Kolmogorov-Arnold Networks and Open-Source Code",
-   "url": "https://arxiv.org/abs/2612.45126v1",
-   "authors": "Vitaliy Kolodyazhniy",
-   "source": "ax-cs.LG",
-   "date": "2026-12-28",
-   "kind": "论文",
-   "mods": [],
-   "topics": [],
    "qf": [],
    "seen": "2026-12-29T13:04:56+00:00"
   },
@@ -4154,19 +6799,6 @@
    "seen": "2026-12-29T13:04:56+00:00"
   },
   {
-   "id": "674e89c2adee1009abdf",
-   "title": "Generalization through Bayesian Prediction in Diffusion Models",
-   "url": "https://arxiv.org/abs/2612.45077v1",
-   "authors": "Tomoei Takahashi",
-   "source": "ax-cs.LG",
-   "date": "2026-12-28",
-   "kind": "论文",
-   "mods": [],
-   "topics": [],
-   "qf": [],
-   "seen": "2026-12-29T13:04:56+00:00"
-  },
-  {
    "id": "66441ffc7fa3828a7f4c",
    "title": "DASH: A Dual-Path Harness for Zero-Shot 3D Grounding with Small VLMs",
    "url": "https://arxiv.org/abs/2612.44838v1",
@@ -4182,23 +6814,6 @@
     "预训练",
     "评测",
     "算力与部署"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T13:04:56+00:00"
-  },
-  {
-   "id": "65e3a37850426d8d0457",
-   "title": "KV-Kashin: Codebook-Free Two-Bit KV-Cache Compression",
-   "url": "https://arxiv.org/abs/2612.44913v1",
-   "authors": "Talgat Daulbaev, Ivan Oseledets",
-   "source": "ax-cs.LG",
-   "date": "2026-12-28",
-   "kind": "论文",
-   "mods": [],
-   "topics": [
-    "架构",
-    "推理",
-    "检索"
    ],
    "qf": [],
    "seen": "2026-12-29T13:04:56+00:00"
@@ -4308,40 +6923,6 @@
    "seen": "2026-12-29T13:04:56+00:00"
   },
   {
-   "id": "62a84ba307b9857e1964",
-   "title": "Sobol-leverage collocation sets for the quasi-Newton phase of physics-informed neural network training",
-   "url": "https://arxiv.org/abs/2612.44597v1",
-   "authors": "Kevin von Bargen",
-   "source": "ax-cs.LG",
-   "date": "2026-12-28",
-   "kind": "论文",
-   "mods": [],
-   "topics": [
-    "预训练",
-    "评测"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T13:04:56+00:00"
-  },
-  {
-   "id": "60942d8bb9815e72fe44",
-   "title": "MagpieBridge: Multi-Topology-Aware Generative Paths for Integer-Step Exploration of Interior Permanent-Magnet Synchronous Motor Designs",
-   "url": "https://arxiv.org/abs/2612.44819v1",
-   "authors": "Leekyo Jeong, Jinseong Han, Dongwoo Kim, Kijong Park, Namwoo Kang",
-   "source": "ax-cs.LG",
-   "date": "2026-12-28",
-   "kind": "论文",
-   "mods": [
-    "图像"
-   ],
-   "topics": [
-    "推理",
-    "评测"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T13:04:56+00:00"
-  },
-  {
    "id": "5eabe208cd5b23388372",
    "title": "Pre-training, Learning Rate and Annotation Budget in Amodal Instance Segmentation: A Controlled Study on Apples and Broccoli",
    "url": "https://arxiv.org/abs/2612.45179v1",
@@ -4428,24 +7009,6 @@
    "seen": "2026-12-29T13:04:56+00:00"
   },
   {
-   "id": "5a09411eb6272c3ceba1",
-   "title": "AcceleGrad#: Adaptive Geometry-Aware Acceleration",
-   "url": "https://arxiv.org/abs/2612.45328v1",
-   "authors": "Hanka Goralija, Francesco Tonin, Kimon Antonakopoulos, Alp Yurtsever, Volkan Cevher",
-   "source": "ax-cs.LG",
-   "date": "2026-12-28",
-   "kind": "论文",
-   "mods": [
-    "语言",
-    "图像"
-   ],
-   "topics": [
-    "算力与部署"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T13:04:56+00:00"
-  },
-  {
    "id": "59dbd1083ea123a708ae",
    "title": "LeGend: Towards 3D Lesion Grounding in Multimodal Large Language Models",
    "url": "https://arxiv.org/abs/2612.44471v1",
@@ -4462,23 +7025,6 @@
     "数据",
     "后训练",
     "评测"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T13:04:56+00:00"
-  },
-  {
-   "id": "59d1231e6e07a7d362c9",
-   "title": "Auditing Confounds in Medical Classifiers with Calibrated Iterative Falsification Tests",
-   "url": "https://arxiv.org/abs/2612.45103v1",
-   "authors": "Rez Samantha Z. Floresca, Edric Castel C. Hao",
-   "source": "ax-cs.LG",
-   "date": "2026-12-28",
-   "kind": "论文",
-   "mods": [
-    "图像"
-   ],
-   "topics": [
-    "推理"
    ],
    "qf": [],
    "seen": "2026-12-29T13:04:56+00:00"
@@ -4637,21 +7183,6 @@
    "seen": "2026-12-29T13:04:56+00:00"
   },
   {
-   "id": "53bc4874805f5b50b0dc",
-   "title": "Collective Modes of Expert Differentiation in Mixture-of-Experts Models",
-   "url": "https://arxiv.org/abs/2612.45011v1",
-   "authors": "Xinyu Zhang",
-   "source": "ax-cs.LG",
-   "date": "2026-12-28",
-   "kind": "论文",
-   "mods": [],
-   "topics": [
-    "架构"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T13:04:56+00:00"
-  },
-  {
    "id": "5327c87f740d1b00d3b6",
    "title": "Mochi 2: Scaling Next-Frame Prediction for Generalist Robot Intelligence",
    "url": "https://arxiv.org/abs/2612.44398v1",
@@ -4773,23 +7304,6 @@
    "seen": "2026-12-29T13:04:56+00:00"
   },
   {
-   "id": "4cfc2c8f675d587e517e",
-   "title": "Cryptanalytic Extraction of Multi-Layer Mixture-of-Experts Transformers",
-   "url": "https://arxiv.org/abs/2612.45023v1",
-   "authors": "Shi Tang, Zirui Chen, Jiaqi Zheng, Xiaoyang Dong",
-   "source": "ax-cs.LG",
-   "date": "2026-12-28",
-   "kind": "论文",
-   "mods": [
-    "语言"
-   ],
-   "topics": [
-    "架构"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T13:04:56+00:00"
-  },
-  {
    "id": "4c605eb3fd84c3a29576",
    "title": "CodeVFX: Programmable Proxies for Controllable and Editable Visual Effects",
    "url": "https://arxiv.org/abs/2612.44984v1",
@@ -4826,23 +7340,6 @@
    "seen": "2026-12-29T13:04:56+00:00"
   },
   {
-   "id": "4aedf7bb740cb29c48ba",
-   "title": "Anchor-TDF: Coupling Temporal-Difference Flows through Discrete Occupancy",
-   "url": "https://arxiv.org/abs/2612.45045v1",
-   "authors": "Joonho Kim, Byoung-Tak Zhang",
-   "source": "ax-cs.LG",
-   "date": "2026-12-28",
-   "kind": "论文",
-   "mods": [
-    "多模态"
-   ],
-   "topics": [
-    "治理"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T13:04:56+00:00"
-  },
-  {
    "id": "4a370a3968b1059514a1",
    "title": "When Local Matches Conflict: Rethinking Feature Reuse in Diffusion Style Transfer",
    "url": "https://arxiv.org/abs/2612.44455v1",
@@ -4871,24 +7368,6 @@
    "topics": [
     "后训练",
     "推理"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T13:04:56+00:00"
-  },
-  {
-   "id": "48ae8dccf8a704b3decd",
-   "title": "Vibe-LCAO-DFT: Fast GPU hybrid DFT for metal-containing devices at thousand-atom scale, written by an AI agent",
-   "url": "https://arxiv.org/abs/2612.44744v1",
-   "authors": "Atsushi Takigawa, Akihide Hayashi, Iori Kurata",
-   "source": "ax-cs.LG",
-   "date": "2026-12-28",
-   "kind": "论文",
-   "mods": [
-    "语言"
-   ],
-   "topics": [
-    "智能体",
-    "算力与部署"
    ],
    "qf": [],
    "seen": "2026-12-29T13:04:56+00:00"
@@ -4981,40 +7460,6 @@
    "seen": "2026-12-29T13:04:56+00:00"
   },
   {
-   "id": "4602fb28c66bbcd82915",
-   "title": "ReAscent: Recursive Self-Improvement Beyond Reinforcement Learning Plateaus",
-   "url": "https://arxiv.org/abs/2612.45062v1",
-   "authors": "Guanyu Wang, Xu Chu",
-   "source": "ax-cs.LG",
-   "date": "2026-12-28",
-   "kind": "论文",
-   "mods": [
-    "语言"
-   ],
-   "topics": [
-    "后训练"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T13:04:56+00:00"
-  },
-  {
-   "id": "45fc0803d0707d94aff0",
-   "title": "Lightweight Deep Learning-Based Multi-Class Physical-Layer Interference Detection in LoRaWAN",
-   "url": "https://arxiv.org/abs/2612.44772v1",
-   "authors": "Sainey Danso, Amavi Dossa, El Mehdi Amhoud",
-   "source": "ax-cs.LG",
-   "date": "2026-12-28",
-   "kind": "论文",
-   "mods": [],
-   "topics": [
-    "架构",
-    "后训练",
-    "算力与部署"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T13:04:56+00:00"
-  },
-  {
    "id": "459a1dcc2cbf340d2ed9",
    "title": "RTS-Bench for Measuring Repeatability and Transfer After First Success in Open-Weight LLMs",
    "url": "https://arxiv.org/abs/2612.45009v1",
@@ -5044,21 +7489,6 @@
     "推理",
     "智能体",
     "评测"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T13:04:56+00:00"
-  },
-  {
-   "id": "424fcb7c6828dc63825a",
-   "title": "Testing rates for rotary transformers",
-   "url": "https://arxiv.org/abs/2612.44736v1",
-   "authors": "Byeongchan Lee",
-   "source": "ax-cs.LG",
-   "date": "2026-12-28",
-   "kind": "论文",
-   "mods": [],
-   "topics": [
-    "架构"
    ],
    "qf": [],
    "seen": "2026-12-29T13:04:56+00:00"
@@ -5289,23 +7719,6 @@
    "seen": "2026-12-29T13:04:56+00:00"
   },
   {
-   "id": "330d8ed65e56fdcfcc31",
-   "title": "Forget as if Never Learned: LLM Unlearning by Agentic Weight Programming",
-   "url": "https://arxiv.org/abs/2612.44693v1",
-   "authors": "Peng Zhang, Xiaojing Ma, Zilong Wang, Ruiyang Li, Shuai Chen, Songfeng Lu, Jinkun Chang, Bin Zhu",
-   "source": "ax-cs.LG",
-   "date": "2026-12-28",
-   "kind": "论文",
-   "mods": [
-    "语言"
-   ],
-   "topics": [
-    "智能体"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T13:04:56+00:00"
-  },
-  {
    "id": "324beca718d57ebc7803",
    "title": "Separating Deterministic and Probabilistic Tool Calls: Enforced Controls for Agentic Systems in Model-Risk-Regulated Environments",
    "url": "https://arxiv.org/abs/2612.45209v1",
@@ -5360,41 +7773,6 @@
    "seen": "2026-12-29T13:04:56+00:00"
   },
   {
-   "id": "30d6b117986b4337be5c",
-   "title": "Local Boxes Are Not Enough: Forced Classifications and Complexity of Box Models for Metric-Temporal Rules",
-   "url": "https://arxiv.org/abs/2612.45112v1",
-   "authors": "Jan Christian Redlich, Sebastian Bosse",
-   "source": "ax-cs.LG",
-   "date": "2026-12-28",
-   "kind": "论文",
-   "mods": [],
-   "topics": [
-    "检索",
-    "产业应用"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T13:04:56+00:00"
-  },
-  {
-   "id": "30be30118e2b66bbd0e5",
-   "title": "Data-Computed Low-Order Predictors as Inductive Biases for Neural Network Training",
-   "url": "https://arxiv.org/abs/2612.45204v1",
-   "authors": "A. Constantin, A. Lukas, L. A. Nutricati",
-   "source": "ax-cs.LG",
-   "date": "2026-12-28",
-   "kind": "论文",
-   "mods": [
-    "图像"
-   ],
-   "topics": [
-    "数据",
-    "后训练",
-    "产业应用"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T13:04:56+00:00"
-  },
-  {
    "id": "30711091e4a1585a5e01",
    "title": "Positional Distribution of Verb Roots in Mapudüngun Radical Concatenation Where Does Compounding End and Suffixation Begin?",
    "url": "https://arxiv.org/abs/2612.44906v1",
@@ -5439,23 +7817,6 @@
    "mods": [],
    "topics": [
     "智能体"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T13:04:56+00:00"
-  },
-  {
-   "id": "2cbd949dac947bbe91a7",
-   "title": "SGBC: A Stackelberg Game for Bidding and Charge Correction",
-   "url": "https://arxiv.org/abs/2612.44833v1",
-   "authors": "Luzhan Yuan, Jice Liu, Chao Mi, Linghui Meng, Yi Mao, Shengsheng Niu, Xin Zhu, Jie He, Zhangang Lin, Ching Law",
-   "source": "ax-cs.LG",
-   "date": "2026-12-28",
-   "kind": "论文",
-   "mods": [],
-   "topics": [
-    "数据",
-    "治理",
-    "产业应用"
    ],
    "qf": [],
    "seen": "2026-12-29T13:04:56+00:00"
@@ -5590,23 +7951,6 @@
    "seen": "2026-12-29T13:04:56+00:00"
   },
   {
-   "id": "262a8f9cc6c00b8fa5ff",
-   "title": "PHINN-2: Topology-Conditioned Probabilistic Forecasting of Geomagnetic Storm Recovery in Hourly Dst",
-   "url": "https://arxiv.org/abs/2612.45236v1",
-   "authors": "Jayabrata Bhaduri, Emre Yusuf, Soham Santra",
-   "source": "ax-cs.LG",
-   "date": "2026-12-28",
-   "kind": "论文",
-   "mods": [
-    "时序与表格"
-   ],
-   "topics": [
-    "评测"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T13:04:56+00:00"
-  },
-  {
    "id": "2548a17bb5fdb4de7c48",
    "title": "Kinvas: Grounding World Action Models with Kinematic Canvases",
    "url": "https://arxiv.org/abs/2612.44926v1",
@@ -5727,19 +8071,6 @@
    "topics": [
     "评测"
    ],
-   "qf": [],
-   "seen": "2026-12-29T13:04:56+00:00"
-  },
-  {
-   "id": "1f005a508769ecf0180c",
-   "title": "A predictive framework for non-stationary change-point detection",
-   "url": "https://arxiv.org/abs/2612.45359v1",
-   "authors": "Alex Huang, Jonghyeok Lee, Yao Xie",
-   "source": "ax-cs.LG",
-   "date": "2026-12-28",
-   "kind": "论文",
-   "mods": [],
-   "topics": [],
    "qf": [],
    "seen": "2026-12-29T13:04:56+00:00"
   },
@@ -6097,23 +8428,6 @@
     "推理",
     "检索",
     "评测"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T13:04:56+00:00"
-  },
-  {
-   "id": "0f6a920bd43ba3b1ace2",
-   "title": "RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded",
-   "url": "https://arxiv.org/abs/2612.45376v1",
-   "authors": "Ely Sheikh",
-   "source": "ax-cs.LG",
-   "date": "2026-12-28",
-   "kind": "论文",
-   "mods": [
-    "语言"
-   ],
-   "topics": [
-    "后训练"
    ],
    "qf": [],
    "seen": "2026-12-29T13:04:56+00:00"
@@ -6500,22 +8814,6 @@
    "seen": "2026-12-29T13:04:56+00:00"
   },
   {
-   "id": "03ec5987bc932b40ef24",
-   "title": "Fast Joint Graph Laplacian Learning with Nonconvex Sparsity Control",
-   "url": "https://arxiv.org/abs/2612.45068v1",
-   "authors": "Meixia Lin, Qian Zhang, Yangjing Zhang",
-   "source": "ax-cs.LG",
-   "date": "2026-12-28",
-   "kind": "论文",
-   "mods": [],
-   "topics": [
-    "数据",
-    "可解释性"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T13:04:56+00:00"
-  },
-  {
    "id": "039c4a14590cca46d052",
    "title": "InvFace: Privacy-Preserving Face Recognition using Identity-Distilling Inversion",
    "url": "https://arxiv.org/abs/2612.44538v1",
@@ -6584,21 +8882,6 @@
    "seen": "2026-12-29T13:04:56+00:00"
   },
   {
-   "id": "00d152a6800ca3a34ea6",
-   "title": "Learning Where to Adapt: Sparse Delta Learning for Online Test-Time Adaptation",
-   "url": "https://arxiv.org/abs/2612.44892v1",
-   "authors": "Yachen Gao, Kengyi Wang, Wenxiao Wu, Yanwei Fu, Xinwei Sun",
-   "source": "ax-cs.LG",
-   "date": "2026-12-28",
-   "kind": "论文",
-   "mods": [],
-   "topics": [
-    "推理"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T13:04:56+00:00"
-  },
-  {
    "id": "fe812e200199a8362d19",
    "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
    "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
@@ -6655,6 +8938,53 @@
    "topics": [],
    "qf": [],
    "seen": "2026-12-28T19:26:12+00:00"
+  },
+  {
+   "id": "e4f63e11bd50b7bbed0e",
+   "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
+   "url": "https://arxiv.org/abs/2612.43788",
+   "authors": "Ziming Li, Jiatan Huang, Xiaoguang Guo, Xiao-ming Wu, Zehong Wang, Yanfang Ye, Chuxu Zhang",
+   "source": "daily",
+   "date": "2026-12-27",
+   "kind": "论文",
+   "mods": [],
+   "topics": [
+    "智能体"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "60535e322897f6aa62c7",
+   "title": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering",
+   "url": "https://arxiv.org/abs/2612.43752",
+   "authors": "Yuzhuo Chen, Xinyu Wang, Huafeng Shi, Haoqin Hong, Jiahang Tu, Yucheng Wang, Shujuan Li, Zhiyuan Song, Teng Xi, Guoxin Zhang, Zehua Ma, Weiming Zhang",
+   "source": "daily",
+   "date": "2026-12-27",
+   "kind": "论文",
+   "mods": [
+    "图像",
+    "视频",
+    "具身"
+   ],
+   "topics": [],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "256719986b6112ed2287",
+   "title": "Human-Centered Reinforcement Learning",
+   "url": "https://arxiv.org/abs/2612.43363",
+   "authors": "Stephanie Milani",
+   "source": "daily",
+   "date": "2026-12-27",
+   "kind": "论文",
+   "mods": [],
+   "topics": [
+    "后训练"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
   },
   {
    "id": "d0e154b92f5daa497e0b",
@@ -7421,21 +9751,6 @@
    "seen": "2026-12-29T03:14:15+00:00"
   },
   {
-   "id": "daa97d8e71c5c774a4a8",
-   "title": "Subgroup Rank-1 Lattices: Structured Quadrature with an $O(n\\log d)$ Feature Transform and Deterministic Guarantees in Korobov and Sobolev Spaces",
-   "url": "https://arxiv.org/abs/2612.42471v1",
-   "authors": "Yueming Lyu",
-   "source": "ax-cs.LG",
-   "date": "2026-12-26",
-   "kind": "论文",
-   "mods": [],
-   "topics": [
-    "产业应用"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
    "id": "d391792c9b365e6c7c0b",
    "title": "Reading Is Not Endorsing: Low-Dimensional Control of Religious Claim Endorsement in Language Models",
    "url": "https://arxiv.org/abs/2612.42439v1",
@@ -7529,34 +9844,6 @@
    "seen": "2026-12-29T03:14:15+00:00"
   },
   {
-   "id": "89a0e201706f139cef6f",
-   "title": "Beyond Answer Correctness: Executable Derivation Faithfulness for Urban Spatial Reasoning",
-   "url": "https://arxiv.org/abs/2612.42497v1",
-   "authors": "Yixuan Wang, Pengyang Wang",
-   "source": "ax-cs.LG",
-   "date": "2026-12-26",
-   "kind": "论文",
-   "mods": [],
-   "topics": [
-    "推理"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "837525fccd079d6487a7",
-   "title": "Memory and Sample Complexity of Learning Parities and Boolean Polynomials",
-   "url": "https://arxiv.org/abs/2612.42478v1",
-   "authors": "Saman Farhat, Farzad Didehvar",
-   "source": "ax-cs.LG",
-   "date": "2026-12-26",
-   "kind": "论文",
-   "mods": [],
-   "topics": [],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
    "id": "7447c3e8efa024318464",
    "title": "MiniDots: A Minimalist Harness for Proactive and Personal Agents",
    "url": "https://arxiv.org/abs/2612.42491v1",
@@ -7569,21 +9856,6 @@
    ],
    "topics": [
     "智能体"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "5ea3221e9ff9db13a5aa",
-   "title": "Dynamic Perception Model (DPM): A Hybrid Physics and Deep Learning Approach for Interpretable Car-Following Modeling",
-   "url": "https://arxiv.org/abs/2612.42503v1",
-   "authors": "Yan Chen, Yunmei Liu",
-   "source": "ax-cs.LG",
-   "date": "2026-12-26",
-   "kind": "论文",
-   "mods": [],
-   "topics": [
-    "可解释性"
    ],
    "qf": [],
    "seen": "2026-12-29T03:14:15+00:00"
@@ -7672,24 +9944,6 @@
     "智能体"
    ],
    "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "34d657e86b7229613279",
-   "title": "When Backtests Lie: Execution Assumptions in Learned Market Making",
-   "url": "https://arxiv.org/abs/2612.42444v1",
-   "authors": "Sunny Zhang, Katherine Shaw, Manas Kohli, Bosco Yu",
-   "source": "ax-cs.LG",
-   "date": "2026-12-26",
-   "kind": "论文",
-   "mods": [],
-   "topics": [
-    "算力与部署",
-    "治理"
-   ],
-   "qf": [
-    "交易与执行"
-   ],
    "seen": "2026-12-29T03:14:15+00:00"
   },
   {
@@ -7783,41 +10037,6 @@
    "seen": "2026-12-29T03:14:15+00:00"
   },
   {
-   "id": "ff8ad93880981dd29502",
-   "title": "Nonlinear Periodic Dynamics of Magnetic Soft Robotic Structures via Discrete Differential Geometry and Harmonic Balance Method",
-   "url": "https://arxiv.org/abs/2612.41612v1",
-   "authors": "Hanyu Zhang, Bohan Zhang, Dezhong Tong, Abhishek Ghosh, Mokarram Hossain, Mingchao Liu, Weicheng Huang",
-   "source": "ax-cs.RO",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "具身"
-   ],
-   "topics": [
-    "评测",
-    "产业应用"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "ff864826b1e871e787b1",
-   "title": "Teaching Coding Agents Engineering Judgment",
-   "url": "https://arxiv.org/abs/2612.42393v1",
-   "authors": "Sushant Mehta, Nick Heiner, Edwin Chen",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "音频"
-   ],
-   "topics": [
-    "智能体"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
    "id": "fef93b0f4be712f1971b",
    "title": "Personalizing Multimodal Large Language Models: Targets, Capabilities, and Mechanisms",
    "url": "https://arxiv.org/abs/2612.41901v1",
@@ -7871,23 +10090,6 @@
    "seen": "2026-12-29T03:14:15+00:00"
   },
   {
-   "id": "fb93d74ce71d06a691ae",
-   "title": "PACE: Proxy-Assisted Continuous Exploration for UAV Active Scene Reconstruction",
-   "url": "https://arxiv.org/abs/2612.41679v1",
-   "authors": "Yixuan Han, Guo Pu, Zhouhui Lian",
-   "source": "ax-cs.RO",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "图像"
-   ],
-   "topics": [
-    "评测"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
    "id": "fb0551afa4c1b2c3d475",
    "title": "Towards Optimal Quality-Speed Trade-off: The Spectral Geometry of Parallel Decoding in Masked Diffusion Language Models",
    "url": "https://arxiv.org/abs/2612.41789v1",
@@ -7899,27 +10101,6 @@
     "语言"
    ],
    "topics": [
-    "推理"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "fb0451439658f2df8a2f",
-   "title": "Decoupling High-Frequency Kinematics from Open-Vocabulary Semantics for Egocentric Temporal Action Captioning",
-   "url": "https://arxiv.org/abs/2612.41830v1",
-   "authors": "Bingxi Liu, Hong Zhang",
-   "source": "ax-cs.RO",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "多模态",
-    "语言",
-    "图像"
-   ],
-   "topics": [
-    "架构",
-    "数据",
     "推理"
    ],
    "qf": [],
@@ -7958,21 +10139,6 @@
    "seen": "2026-12-29T03:14:15+00:00"
   },
   {
-   "id": "f96fdee0345dc9c5887b",
-   "title": "Flow-Driven Multi-Property Optimization with Preference-Conditioned Hypernetworks for Novel Crystal Material Discovery",
-   "url": "https://arxiv.org/abs/2612.41922v1",
-   "authors": "Zhenzhong Wang, Lu Qiu, Jon Garibaldi, Min Jiang",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [],
-   "topics": [
-    "产业应用"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
    "id": "f92a1be812a5f1eb130a",
    "title": "Validation of MRI-Free Diffusion Priors for Low-Count Brain PET Image Reconstruction",
    "url": "https://arxiv.org/abs/2612.42095v1",
@@ -7982,23 +10148,6 @@
    "kind": "论文",
    "mods": [
     "图像"
-   ],
-   "topics": [
-    "评测"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "f9005cd7641451945ced",
-   "title": "Exposure-Aware Generative Creator Ranking",
-   "url": "https://arxiv.org/abs/2612.42165v1",
-   "authors": "Niloufar Naeeni, Shayan Alipour, Mehdi Kargar, Morteza Zihayat",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "语言"
    ],
    "topics": [
     "评测"
@@ -8039,23 +10188,6 @@
    "seen": "2026-12-29T03:14:15+00:00"
   },
   {
-   "id": "f51fdf01e43d692ed0d7",
-   "title": "Clinical prediction models written by a large language model without patient data: a frozen evaluation in the International Stroke Trial",
-   "url": "https://arxiv.org/abs/2612.42073v1",
-   "authors": "Zhiyu Liu, Xinyu Yang",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "语言"
-   ],
-   "topics": [
-    "评测"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
    "id": "f1a90f628bc6e24a180b",
    "title": "LiveHuman-Omni: Towards Unified Control of Human Appearance, Motion and Voice in Audiovisual Generation",
    "url": "https://arxiv.org/abs/2612.42025v1",
@@ -8086,25 +10218,6 @@
    ],
    "topics": [
     "后训练"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "f0b7d11ef4435990f1d8",
-   "title": "Residual Reinforcement Learning for Policy Optimization in Dual-Arm Cooperative Manipulation",
-   "url": "https://arxiv.org/abs/2612.42096v1",
-   "authors": "Yongle Zhong, Bin Zhang, Shunshun Bao, Weiwei Shang",
-   "source": "ax-cs.RO",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "图像",
-    "具身"
-   ],
-   "topics": [
-    "后训练",
-    "治理"
    ],
    "qf": [],
    "seen": "2026-12-29T03:14:15+00:00"
@@ -8180,26 +10293,6 @@
    "seen": "2026-12-29T03:14:15+00:00"
   },
   {
-   "id": "eb3aa2444d4e609ff57f",
-   "title": "DexHarness: Harness Learning for Dexterous Manipulation",
-   "url": "https://arxiv.org/abs/2612.42300v1",
-   "authors": "Dongjae Jeon, Hyunseung Kim, Kangwook Lee",
-   "source": "ax-cs.RO",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "语言",
-    "具身"
-   ],
-   "topics": [
-    "预训练",
-    "后训练",
-    "智能体"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
    "id": "eadab93d8f665d92f004",
    "title": "Decompose to Restore: Factor-Specific Adaptation for Image Restoration under Composite Degradations",
    "url": "https://arxiv.org/abs/2612.42059v1",
@@ -8232,21 +10325,6 @@
    "seen": "2026-12-29T03:14:15+00:00"
   },
   {
-   "id": "e88e8ee4e83151b8ec5c",
-   "title": "3DProgramWorld: Learning Programmatic World Models for Dense 3D Dynamics",
-   "url": "https://arxiv.org/abs/2612.41623v1",
-   "authors": "Ali Bahri, Hongliang Li, Mehrdad Noori, Mahdi Beitollahi, Sobhan Hemati, Mehdi Setayesh, Jie Chuai, Zhitang Chen",
-   "source": "ax-cs.RO",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "图像"
-   ],
-   "topics": [],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
    "id": "e79cc4773ea3115f94c5",
    "title": "Pathology-Oriented Unified Parameter-Efficient Fine-Tuning for Cataract Classification",
    "url": "https://arxiv.org/abs/2612.41752v1",
@@ -8259,42 +10337,6 @@
    ],
    "topics": [
     "后训练"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "e782a91a021dc7df6a91",
-   "title": "Where Rewards Lie",
-   "url": "https://arxiv.org/abs/2612.42432v1",
-   "authors": "Samridh Aggarwal",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "时序与表格"
-   ],
-   "topics": [
-    "架构",
-    "智能体",
-    "治理"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "e699ffa7b54e88c0b005",
-   "title": "QualSense: From Detecting Social Interactions to Sensing Social Experience Quality with Smartwatch Audio",
-   "url": "https://arxiv.org/abs/2612.42384v1",
-   "authors": "Md Sabbir Ahmed, Indrajeet Ghosh, Kaitlyn Dorothy Petz, Alejandro Vistorte Salgado, Noah French, Bethany A. Teachman, Subigya K Nepal, Laura E. Barnes",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "音频"
-   ],
-   "topics": [
-    "数据"
    ],
    "qf": [],
    "seen": "2026-12-29T03:14:15+00:00"
@@ -8349,25 +10391,6 @@
    "seen": "2026-12-29T03:14:15+00:00"
   },
   {
-   "id": "e359a01cab731349d061",
-   "title": "Energy Neurons: Learning with Adaptive Internal Energy Landscapes",
-   "url": "https://arxiv.org/abs/2612.42373v1",
-   "authors": "Maksim A. Kazanskii",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "图像"
-   ],
-   "topics": [
-    "检索",
-    "评测",
-    "产业应用"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
    "id": "e24288dbf97eb70e92bb",
    "title": "Soccer4D: Monocular Match Reconstruction via Specialist Perception and Vision-Language Reasoning",
    "url": "https://arxiv.org/abs/2612.42206v1",
@@ -8381,24 +10404,6 @@
    ],
    "topics": [
     "推理"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "e0f7bc227b6fa8aa17c4",
-   "title": "Decoupled Counterfactual Action Distillation: Resolving the Debiasing-Manipulation Conflict in Vision-Language-Action Models",
-   "url": "https://arxiv.org/abs/2612.41990v1",
-   "authors": "Jinyi Li, Jingbo Wang, Xuemiao Xu, Zilai Wang, Yiyang Yao, Dijia Zhan, Jie Tang",
-   "source": "ax-cs.RO",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "多模态",
-    "图像"
-   ],
-   "topics": [
-    "后训练"
    ],
    "qf": [],
    "seen": "2026-12-29T03:14:15+00:00"
@@ -8423,21 +10428,6 @@
    "seen": "2026-12-29T03:14:15+00:00"
   },
   {
-   "id": "dcdc6f0e6f53225bd469",
-   "title": "Securing the Winning Ticket: Neural Network Architecture Learning",
-   "url": "https://arxiv.org/abs/2612.42119v1",
-   "authors": "Mohammad Amin Omidi, Babak Seyfe, Shahrokh Valaee",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [],
-   "topics": [
-    "架构"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
    "id": "dc6c7af1d21c13136bdb",
    "title": "Kanon: Infrastructure-Level Recursive Self-Improvement for LLM Accelerator Kernels",
    "url": "https://arxiv.org/abs/2612.41831v1",
@@ -8450,76 +10440,6 @@
    ],
    "topics": [
     "算力与部署"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "db0bdf38fc2174dfce4f",
-   "title": "Large language models as knowledge-guided optimizers for interpretable small-sample tabular learning",
-   "url": "https://arxiv.org/abs/2612.42039v1",
-   "authors": "Xinzhe Peng, Jielin Li, Kun Feng, Mengyuan Zhao, Jijun Tang, Xueying Zhan, Zhao Li",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "语言",
-    "时序与表格"
-   ],
-   "topics": [
-    "可解释性"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "dac5170184e046366e12",
-   "title": "Don't Wait for the Brain: Latency-Aware Plan Prefetching and Re-grounding for Hierarchical VLA Agents",
-   "url": "https://arxiv.org/abs/2612.41960v1",
-   "authors": "Junyan Liu, Cheng Peng, Song Hu, Kun Zou, Peijie Huang, Bowen Zhang, Xiaojiang Peng, Ah Chung Tsoi",
-   "source": "ax-cs.RO",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "多模态",
-    "图像",
-    "具身"
-   ],
-   "topics": [
-    "智能体",
-    "算力与部署"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "da48595637d3d861190e",
-   "title": "Weight-Space Programming for Cross-Species Aging Clocks: Plato-Inspired Alignment and Pareto Trade-offs in Single-Cell Foundation Models",
-   "url": "https://arxiv.org/abs/2612.41682v1",
-   "authors": "Mohammad Aman Ullah Al Amin, Hong Qin",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [],
-   "topics": [
-    "后训练"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "d975250a50dd4cdf0a50",
-   "title": "Uni-MemRSI: Recursive Self-Improvement through Generalizable Memory for Robot-Use Agents",
-   "url": "https://arxiv.org/abs/2612.41662v1",
-   "authors": "Zefan Feng, Yaoyu Yang, Tianqi Ni, Zhi Tao, Sifan Zhou, Fengyu Yang",
-   "source": "ax-cs.RO",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "具身"
-   ],
-   "topics": [
-    "智能体"
    ],
    "qf": [],
    "seen": "2026-12-29T03:14:15+00:00"
@@ -8638,21 +10558,6 @@
    "seen": "2026-12-29T03:14:15+00:00"
   },
   {
-   "id": "d271ed0cc775b1b09068",
-   "title": "How Wrong Can the Standard Error of Cross-Validation Be? Sharp Bounds for Fitting, Choosing, and Testing on the Same Labels",
-   "url": "https://arxiv.org/abs/2612.42377v1",
-   "authors": "Honghui Du, Zhiguang Liu, Xin Li, Binyao Guo, Runze Liu",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [],
-   "topics": [
-    "算力与部署"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
    "id": "d256c7ff39c14547a661",
    "title": "Certified Edits: Automatic Shortcut Edits with a Per-Class Label Test",
    "url": "https://arxiv.org/abs/2612.42317v1",
@@ -8686,24 +10591,6 @@
    "seen": "2026-12-29T03:14:15+00:00"
   },
   {
-   "id": "cf5f56f2618259a2e2c2",
-   "title": "Kinematic Spectral Preview: Compact Curvature Encoding for Learning-Based Path Tracking in Automated Driving",
-   "url": "https://arxiv.org/abs/2612.41685v1",
-   "authors": "Xinyu Wang, Bingli Zhang, Zhihao Lin, Dezong Zhao, Yafei Wang, Chongfeng Wei",
-   "source": "ax-cs.RO",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "具身"
-   ],
-   "topics": [
-    "后训练",
-    "治理"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
    "id": "cf3de0fe482bc538f7c0",
    "title": "Selective Transfer of Motion Priors for Monocular and Multi-View Human Motion Capture",
    "url": "https://arxiv.org/abs/2612.41765v1",
@@ -8717,23 +10604,6 @@
    "topics": [
     "数据",
     "算力与部署"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "ce28c4e10d525c3ec9cd",
-   "title": "From 1D to 4D: A Unified Sequence Prediction Framework with the KUN-v2 Architecture",
-   "url": "https://arxiv.org/abs/2612.42063v1",
-   "authors": "Jiang You, Xiaotang Sun, Wenqing Zhang, Arben Cela",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "时序与表格"
-   ],
-   "topics": [
-    "架构"
    ],
    "qf": [],
    "seen": "2026-12-29T03:14:15+00:00"
@@ -8757,38 +10627,6 @@
    "seen": "2026-12-29T03:14:15+00:00"
   },
   {
-   "id": "c8735f380091b059ffb4",
-   "title": "ActMVS++: Online Monocular Active Reconstruction with Accurate Pose Estimation and Hierarchical Planning",
-   "url": "https://arxiv.org/abs/2612.41688v1",
-   "authors": "Yixuan Han, Guo Pu, Zhouhui Lian",
-   "source": "ax-cs.RO",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "图像",
-    "具身"
-   ],
-   "topics": [
-    "评测",
-    "算力与部署"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "c7f863ae09c6506b5fd3",
-   "title": "Low-rank tensors for estimating multi-dimensional Markov models",
-   "url": "https://arxiv.org/abs/2612.42313v1",
-   "authors": "Madeline Navarro, Sergio Rozada, Antonio G. Marques, Santiago Segarra",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [],
-   "topics": [],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
    "id": "c6f1a7d67b1e332cc76a",
    "title": "Automating AI Incident Management: The ASPIRE Framework for Standardized Response in Critical Infrastructure",
    "url": "https://arxiv.org/abs/2612.41834v1",
@@ -8803,21 +10641,6 @@
     "后训练",
     "评测",
     "治理"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "c6e034ce78b5028c216b",
-   "title": "TrajDC: Efficient Trajectory Similarity Learning with Length-Adaptive Dataset Condensation",
-   "url": "https://arxiv.org/abs/2612.41886v1",
-   "authors": "Yupu Zhang, Liwei Deng, Hao Miao, Ximu Zeng, Yan Zhao, Kai Zheng",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [],
-   "topics": [
-    "数据"
    ],
    "qf": [],
    "seen": "2026-12-29T03:14:15+00:00"
@@ -8872,21 +10695,6 @@
    "seen": "2026-12-29T03:14:15+00:00"
   },
   {
-   "id": "c24d4edb44dc9e476b59",
-   "title": "Counterfactual explanations for kernel k-means clustering",
-   "url": "https://arxiv.org/abs/2612.42262v1",
-   "authors": "Konstantinos Vardakas, Georgios Vardakas, Aristidis Likas",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [],
-   "topics": [
-    "算力与部署"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
    "id": "c1dc5e76e557527621b3",
    "title": "ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting",
    "url": "https://arxiv.org/abs/2612.41929v1",
@@ -8912,40 +10720,6 @@
    "mods": [],
    "topics": [
     "治理"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "c0d8fe8d3ea3eb48bacf",
-   "title": "OpenPAL: An Open Pet and Animal Longitudinal Data Standard",
-   "url": "https://arxiv.org/abs/2612.42430v1",
-   "authors": "Mingcheng Zhu, Jinning Liang",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [],
-   "topics": [
-    "数据",
-    "评测"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "bff583d55bddb4b7e768",
-   "title": "Expressivity of Lightweight Decompose-and-Share Time-Series Forecasters: From Error Analysis to Kronecker Lifting",
-   "url": "https://arxiv.org/abs/2612.41920v1",
-   "authors": "Hoang-Thang Ta",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "时序与表格"
-   ],
-   "topics": [
-    "数据",
-    "评测"
    ],
    "qf": [],
    "seen": "2026-12-29T03:14:15+00:00"
@@ -9016,24 +10790,6 @@
    "seen": "2026-12-29T03:14:15+00:00"
   },
   {
-   "id": "b717188fa6c043939a15",
-   "title": "Data-Efficient Sim-to-Real Transfer for Multi-Agent Trajectory Generation in Professional Soccer",
-   "url": "https://arxiv.org/abs/2612.42244v1",
-   "authors": "Takayuki Mizuno, Shouji Fujimoto, Atushi Ishikawa, Takuma Narizuka, Hiroshi Iyetomi",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "视频",
-    "时序与表格"
-   ],
-   "topics": [
-    "智能体"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
    "id": "b63054c90210c2e7664b",
    "title": "FILVEN: Training-Free Sparse Stereo Matching and Layered Novel View Synthesis on a CPU",
    "url": "https://arxiv.org/abs/2612.42361v1",
@@ -9064,19 +10820,6 @@
    "topics": [
     "算力与部署"
    ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "b4145f8c989bda6846d4",
-   "title": "Ample classes of VC dimension $3$ have unlabeled sample compression schemes of size $3$",
-   "url": "https://arxiv.org/abs/2612.41877v1",
-   "authors": "Kevin Guan",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [],
-   "topics": [],
    "qf": [],
    "seen": "2026-12-29T03:14:15+00:00"
   },
@@ -9151,38 +10894,6 @@
    "seen": "2026-12-29T03:14:15+00:00"
   },
   {
-   "id": "aff46f8c5c2e37105cc9",
-   "title": "Best-of-both-worlds Proximal Policy Optimization for Heavy-tailed Markov Decision Processes",
-   "url": "https://arxiv.org/abs/2612.41849v1",
-   "authors": "Canzhe Zhao, Shinji Ito, Fang Kong, Jinhang Zuo, Vincent Y. F. Tan",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "时序与表格"
-   ],
-   "topics": [
-    "治理"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "afe23819f6cba70d75ce",
-   "title": "Gaussian Kernel Ladders: Cumulative Depth, Adaptive Selection, and Finite Realization",
-   "url": "https://arxiv.org/abs/2612.42374v1",
-   "authors": "Mahdi Mohammadigohari, Peijun Sang",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [],
-   "topics": [
-    "算力与部署"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
    "id": "af7a702b7123526f04a7",
    "title": "CRISP: Cluster-and-Refine Superpixels with a Differentiable Counterpart",
    "url": "https://arxiv.org/abs/2612.42204v1",
@@ -9197,36 +10908,6 @@
     "架构",
     "数据",
     "算力与部署"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "af0358b0c321f6b9c6c9",
-   "title": "Learn Only What Helps: Task-Prioritized Distillation from Heterogeneous Teachers for 2D Molecular Property Prediction",
-   "url": "https://arxiv.org/abs/2612.41916v1",
-   "authors": "Yujie Zhong, Zhiyong Yang, Shilong Bao, Zitai Wang, Qianqian Xu, Qingming Huang",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [],
-   "topics": [
-    "后训练"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "ae9ba1ab4e4889e19b7a",
-   "title": "Mild Joint Perturbations of Attention Keys for Sequence Regression",
-   "url": "https://arxiv.org/abs/2612.41949v1",
-   "authors": "Shaoqi Wang, Siwei Lou, Dali Gao, Yuelin Yang, Chunjie Yang",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [],
-   "topics": [
-    "架构"
    ],
    "qf": [],
    "seen": "2026-12-29T03:14:15+00:00"
@@ -9297,25 +10978,6 @@
    "seen": "2026-12-29T03:14:15+00:00"
   },
   {
-   "id": "ac214cce37c053d73919",
-   "title": "HippoMapping: A Hippocampal-Inspired Cognitive Mapping",
-   "url": "https://arxiv.org/abs/2612.41645v1",
-   "authors": "Duc Pham, Anh Nguyen, Tuan Dang",
-   "source": "ax-cs.RO",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "图像"
-   ],
-   "topics": [
-    "架构",
-    "评测",
-    "产业应用"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
    "id": "aa8f8ad26c8c394deb02",
    "title": "Enhancing Learned Relevance Eviction with Temporal Optimization and Semantic Decision Models",
    "url": "https://arxiv.org/abs/2612.42192v1",
@@ -9350,43 +11012,6 @@
    "seen": "2026-12-29T03:14:15+00:00"
   },
   {
-   "id": "a9ba24a927fea38cb759",
-   "title": "Hypergraph-guided Complex Structure Enhancement for Accurate 3D Molecule Generation",
-   "url": "https://arxiv.org/abs/2612.42142v1",
-   "authors": "Haozhe Huang, Aming Wu, Xiangji Kong, Dongliang Zhou, Yahong Han",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "图像"
-   ],
-   "topics": [
-    "架构",
-    "产业应用"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "a806819330658f3341f3",
-   "title": "DSSF: Robust Latent State Construction for JEPA-Based Visual Planning",
-   "url": "https://arxiv.org/abs/2612.42044v1",
-   "authors": "Hongda Zhang, Yi Liu, Siao Liu, Ziqing Zhou, Chen Yuning, Linqiang Hu, Chun Ouyang, Zhongxue Gan",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "图像"
-   ],
-   "topics": [
-    "架构",
-    "推理",
-    "检索"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
    "id": "a7e91f4fa112c1da5aa9",
    "title": "Resolving Structure in Singular Bayesian Learning: Sample Insertion, Thermodynamic Geometry,and Higher-Order Response",
    "url": "https://arxiv.org/abs/2612.41807v1",
@@ -9412,75 +11037,6 @@
    ],
    "topics": [
     "智能体"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "a66681b85330a23afde4",
-   "title": "Open PIM: A Benchmark for External PIM Cancellation and a Bridge Between Signal Processing and Machine Learning",
-   "url": "https://arxiv.org/abs/2612.42050v1",
-   "authors": "Gleb Karpov, Svetlana Kuziakina, Alexander Ryabov, Evgeny Burnaev, Egor Shvetsov",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [],
-   "topics": [
-    "评测"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "a5f5ecabb66148b66a77",
-   "title": "Hierarchical Causal Distillation: Selecting Sufficient Causal Supervision",
-   "url": "https://arxiv.org/abs/2612.41933v1",
-   "authors": "Jacqueline C. K. Lam, Victor O. K. Li, Yang Han, Tingyu Mo, Jon Crowcroft",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "语言"
-   ],
-   "topics": [
-    "后训练"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "a59869e1244596d26dcd",
-   "title": "Prompt-Adapted Transport Control: Contextual Tokenwise LLM Behaviour Steering via Flow Matching",
-   "url": "https://arxiv.org/abs/2612.42149v1",
-   "authors": "Stefan Sylvius Wagner, John Hartley, Greig A. Cowan, Raad Khraishi",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "语言"
-   ],
-   "topics": [
-    "评测"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "a49f459926492e6a7021",
-   "title": "WareVerse: From Seeing to Interacting via Digital Twin Refinement for Warehouse Humanoids",
-   "url": "https://arxiv.org/abs/2612.41737v1",
-   "authors": "Lingjun Zhao, Yanwei Du, Andrew Li, Yanyu Zhang, Patricio Vela, James Hays, Lu Gan",
-   "source": "ax-cs.RO",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "图像",
-    "具身"
-   ],
-   "topics": [
-    "数据",
-    "智能体",
-    "算力与部署"
    ],
    "qf": [],
    "seen": "2026-12-29T03:14:15+00:00"
@@ -9534,25 +11090,6 @@
     "数据",
     "评测",
     "算力与部署"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "a33d4cab2738e8933ebb",
-   "title": "The Speed--Accuracy--Diversity Trilemma in Diffusion Language Models",
-   "url": "https://arxiv.org/abs/2612.41707v1",
-   "authors": "Rongyao Cai, Tian Zhou, Linxiao Yang, Wenwei Wang, Bingqing Peng, Kexin Zhang, Hang Yu, Liang Sun",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "语言"
-   ],
-   "topics": [
-    "后训练",
-    "推理",
-    "评测"
    ],
    "qf": [],
    "seen": "2026-12-29T03:14:15+00:00"
@@ -9614,21 +11151,6 @@
    "seen": "2026-12-29T03:14:15+00:00"
   },
   {
-   "id": "a00c00c22ac50e18b3b2",
-   "title": "The Convex Hull of Scalar Softmax Attention",
-   "url": "https://arxiv.org/abs/2612.41648v1",
-   "authors": "Elena Raikova",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [],
-   "topics": [
-    "架构"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
    "id": "9f0c556d041a827e4e7a",
    "title": "Palm-JEPA: Structurally Anchored Joint-Embedding Predictive Architecture for Domain-Robust Palmprint Recognition",
    "url": "https://arxiv.org/abs/2612.42200v1",
@@ -9680,38 +11202,6 @@
    "seen": "2026-12-29T03:14:15+00:00"
   },
   {
-   "id": "9b823b008a86c0982bdd",
-   "title": "Beyond Discrete Samples: Embeddings as Geometric Lenses on High-Dimensional Data",
-   "url": "https://arxiv.org/abs/2612.42233v1",
-   "authors": "Xinyu Zhang, Klaus Mueller",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "图像"
-   ],
-   "topics": [
-    "检索"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "9ae87f711798c988a483",
-   "title": "FrameRA: Frame-Anchored Low-Rank Adaptation for RLVR",
-   "url": "https://arxiv.org/abs/2612.41670v1",
-   "authors": "Meijia Chen, Hao Li, Rui Zhang, Zichen Yuan, Donghan Li, Yufan Zou, Zijun Tian, Hongshan Lin, Weizhi Du, Tianyu Shi, Jiangbo Yu, Alaa Khamis",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [],
-   "topics": [
-    "后训练"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
    "id": "994e24e46970999981ed",
    "title": "LongSpeak: Mitigating Error Accumulation in Continuous Autoregressive Models for Long-Form TTS",
    "url": "https://arxiv.org/abs/2612.42061v1",
@@ -9728,19 +11218,6 @@
     "检索",
     "评测"
    ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "94e9578fcc1916822c1b",
-   "title": "Optimal shot complexity for certifying gate updates in variational quantum machine learning",
-   "url": "https://arxiv.org/abs/2612.41888v1",
-   "authors": "Boxuan Ai, Yueyue Shi, Pengfei Gao, Hongbao Liu",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [],
-   "topics": [],
    "qf": [],
    "seen": "2026-12-29T03:14:15+00:00"
   },
@@ -9762,21 +11239,6 @@
    "seen": "2026-12-29T03:14:15+00:00"
   },
   {
-   "id": "907d34f7750b9c9866a1",
-   "title": "Singularity-frozen extreme learning machine using auxiliary mapping technique for solving Poisson equation with corner singularities",
-   "url": "https://arxiv.org/abs/2612.41860v1",
-   "authors": "Yiting Huang, Xiong Xiong, Nianyu Yi, Yidan Zhang",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [],
-   "topics": [
-    "架构"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
    "id": "8ff7943609fbea0d619f",
    "title": "Hyperspectral imaging and explainable deep learning for classifying surface conditions of silicon PV panels: Class-specific gains over RGB",
    "url": "https://arxiv.org/abs/2612.42210v1",
@@ -9789,23 +11251,6 @@
    ],
    "topics": [
     "可解释性"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "8fe5c155f8210296aa2d",
-   "title": "Noise-tolerant Interest-Chain Distillation from Heterogeneous Evidence for LLM-based Recommendation Systems",
-   "url": "https://arxiv.org/abs/2612.42006v1",
-   "authors": "Jing Gao, Zhi Cai, Ji-ao Zhang, Fangyuan Luo, Heng Deng, Fuzhen Li, Zhixiang Yang, Youru Li",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "语言"
-   ],
-   "topics": [
-    "后训练"
    ],
    "qf": [],
    "seen": "2026-12-29T03:14:15+00:00"
@@ -9914,24 +11359,6 @@
    "seen": "2026-12-29T03:14:15+00:00"
   },
   {
-   "id": "81964f1a4b581e508f84",
-   "title": "Khronos-2: Lifelong Spatio-Temporal Metric-Semantic SLAM with Bounded Memory",
-   "url": "https://arxiv.org/abs/2612.41628v1",
-   "authors": "Marcus Abate, Nathan Hughes, Yun Chang, Lukas Rosenberger Schmid, Luca Carlone",
-   "source": "ax-cs.RO",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "语言",
-    "具身"
-   ],
-   "topics": [
-    "评测"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
    "id": "8138f51e6252db123738",
    "title": "AGE: Agentic Gaussian Editing in 3D Scenarios",
    "url": "https://arxiv.org/abs/2612.42191v1",
@@ -9944,40 +11371,6 @@
    ],
    "topics": [
     "智能体"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "81357a108da077808444",
-   "title": "AtomBFM: A Humanoid Behavior Foundation Model with Composable and Extensible Control Atoms",
-   "url": "https://arxiv.org/abs/2612.42238v1",
-   "authors": "Chao Yang, Yiqing Sun, Hao Huang, Chong Yu, Zhengquan Mao, Boyang Xing, Tao Chen",
-   "source": "ax-cs.RO",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "语言",
-    "具身"
-   ],
-   "topics": [
-    "预训练",
-    "后训练"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "809e265366d7905f2ea5",
-   "title": "U-Loop: Rethinking Recurrent Computation in Looped Transformers",
-   "url": "https://arxiv.org/abs/2612.41726v1",
-   "authors": "Yanzuo Jiang, Tonghan Wang",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [],
-   "topics": [
-    "架构"
    ],
    "qf": [],
    "seen": "2026-12-29T03:14:15+00:00"
@@ -10117,23 +11510,6 @@
    "seen": "2026-12-29T03:14:15+00:00"
   },
   {
-   "id": "768bdaa1538eae50cebe",
-   "title": "Batch-Invariant LLM Serving by Fixing the Reduction Order in GPU Kernels",
-   "url": "https://arxiv.org/abs/2612.41668v1",
-   "authors": "Seongyeon Park, Sebastian Burckhardt, Tyler Sorensen, Jinho Lee, Abhinav Jangda",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "语言"
-   ],
-   "topics": [
-    "算力与部署"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
    "id": "755d6135f035777f5ed3",
    "title": "Agentic AI for Wireless Communications Research: Current State, Domain Challenges, and Future Horizons",
    "url": "https://arxiv.org/abs/2612.42315v1",
@@ -10146,24 +11522,6 @@
    ],
    "topics": [
     "智能体"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "75308fa3178745384f98",
-   "title": "PRISM: A Gait-Preserving Fourier Motion Prior for Quadrupedal Locomotion on Complex Terrain",
-   "url": "https://arxiv.org/abs/2612.42141v1",
-   "authors": "Haozhe Xu, Hongrui Sang, Wenhao Feng, Chenhui Dong, Yifei Zhao, Zhipeng Wang, Bin He",
-   "source": "ax-cs.RO",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "具身"
-   ],
-   "topics": [
-    "预训练",
-    "治理"
    ],
    "qf": [],
    "seen": "2026-12-29T03:14:15+00:00"
@@ -10275,21 +11633,6 @@
    "seen": "2026-12-29T03:14:15+00:00"
   },
   {
-   "id": "6b53cedcd904e4617a3b",
-   "title": "Steering to Arrive on Time: Time-Aware Guiding Vector Fields",
-   "url": "https://arxiv.org/abs/2612.42298v1",
-   "authors": "Nicolas Ryzhov Rando, Jesus Bautista Villar, Weijia Yao, Hector Garcia de Marina",
-   "source": "ax-cs.RO",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "具身"
-   ],
-   "topics": [],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
    "id": "6b3afb096d4afd60c9c3",
    "title": "Simultaneous risk certification and robustness to distributional shift for scenario decisions",
    "url": "https://arxiv.org/abs/2612.41884v1",
@@ -10352,55 +11695,6 @@
    "seen": "2026-12-29T03:14:15+00:00"
   },
   {
-   "id": "65e2b300927203365ae1",
-   "title": "SHARC-Drive: Hardware-Aware Simulation for Real-Time Autonomous Driving",
-   "url": "https://arxiv.org/abs/2612.41626v1",
-   "authors": "Yasin Sonmez, Shengmin Liu, Tyler Brady, Yash Mathur, Malavikha Sudarshan, Murat Arcak",
-   "source": "ax-cs.RO",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "具身"
-   ],
-   "topics": [
-    "算力与部署"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "65d926bbdf6f329f103f",
-   "title": "DIVE-Mapping: Metric-Divergence-Guided Large-Scale Multi-Session LiDAR Mapping",
-   "url": "https://arxiv.org/abs/2612.41852v1",
-   "authors": "Xiaoyi Zhong, Lijie Wang, Xieyuanli Chen, Yuxin Fan, Shuhang Ji, Kenghou Hoi, Qianhao Wang, Jialiang Hou, Fei Gao",
-   "source": "ax-cs.RO",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "具身"
-   ],
-   "topics": [
-    "数据",
-    "后训练",
-    "评测"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "6476ebf59bd6883fab0a",
-   "title": "The Complexity of Exactly Training Constant-Size ReLU Networks",
-   "url": "https://arxiv.org/abs/2612.42320v1",
-   "authors": "Dimitrios Myrisiotis",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [],
-   "topics": [],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
    "id": "642f2fc4f5a939464109",
    "title": "Who Verifies the Agent? Agent Work Recorded as Human Inflates the Measured Effects of Coding-Agent Adoption",
    "url": "https://arxiv.org/abs/2612.41889v1",
@@ -10454,42 +11748,6 @@
    "seen": "2026-12-29T03:14:15+00:00"
   },
   {
-   "id": "6145d25104ed38ee075f",
-   "title": "EEAfford: A Benchmark for Multi-End-Effector 3D Affordance Grounding",
-   "url": "https://arxiv.org/abs/2612.41753v1",
-   "authors": "Zeqi Liu, Rongjiang Zhu, Junyu Chen, Shuo Yang, Xinxiao Wu",
-   "source": "ax-cs.RO",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "图像"
-   ],
-   "topics": [
-    "评测"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "600278f1bf52a4267dda",
-   "title": "TRIAD: A Tri-Layer Embodied Knowledge Graph for Precondition-Grounded Long-Horizon Planning",
-   "url": "https://arxiv.org/abs/2612.41839v1",
-   "authors": "Gang Li, Changhao Gong, Shuo Jiang",
-   "source": "ax-cs.RO",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "具身"
-   ],
-   "topics": [
-    "评测",
-    "算力与部署",
-    "产业应用"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
    "id": "5f3836a8cfb4f7d216e3",
    "title": "Spatial-RSI: Recursive Harness Evolution for Agentic Spatial Reasoning",
    "url": "https://arxiv.org/abs/2612.42406v1",
@@ -10523,55 +11781,6 @@
    "seen": "2026-12-29T03:14:15+00:00"
   },
   {
-   "id": "5d4e1b29848b63eb71d3",
-   "title": "Lightweight Causal Temporal Modeling for Online Phase and Step Recognition in Robot-Assisted Radical Prostatectomy",
-   "url": "https://arxiv.org/abs/2612.42174v1",
-   "authors": "Weirong Wang, Mengni Xu, Fan Zhang, Gonghui Li, Jianjun Gu, Bo Pan",
-   "source": "ax-cs.RO",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "具身"
-   ],
-   "topics": [
-    "数据",
-    "推理",
-    "检索"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "5b3faf8f104876ec97b8",
-   "title": "Why Did You Do That? The Role of Explanations for Proactive Robots",
-   "url": "https://arxiv.org/abs/2612.42122v1",
-   "authors": "Maithili Patel, Alexander Karpekov, Abivishaq Balasubramanian, Sonia Chernova",
-   "source": "ax-cs.RO",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "具身"
-   ],
-   "topics": [
-    "评测"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "5ab45bd999d88fe0e046",
-   "title": "Understanding the NP-Completeness of ReLU Neural Network Verification: Unified Reductions and Lean 4 Formalization",
-   "url": "https://arxiv.org/abs/2612.42414v1",
-   "authors": "ThanhVu Nguyen",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [],
-   "topics": [],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
    "id": "5ab27aab255e226a7ab9",
    "title": "Assessing Implicit Gender and Racial Biases Towards Professions in Large Language Models: An Empirical Investigation",
    "url": "https://arxiv.org/abs/2612.42150v1",
@@ -10589,23 +11798,6 @@
    "seen": "2026-12-29T03:14:15+00:00"
   },
   {
-   "id": "5955cfe9e12be541941d",
-   "title": "Coordinated Articulated Object Loco-Manipulation with Terrain-Aware Reinforcement Learning",
-   "url": "https://arxiv.org/abs/2612.42070v1",
-   "authors": "Kenian Lin, Zhihao Zhang, Xin Liu, Ziyuan Jiao",
-   "source": "ax-cs.RO",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "具身"
-   ],
-   "topics": [
-    "后训练"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
    "id": "57c4799c6e128672b63c",
    "title": "Learning-Assisted Multi-Target Direct Localization in Cooperative ISAC Networks",
    "url": "https://arxiv.org/abs/2612.41821v1",
@@ -10616,23 +11808,6 @@
    "mods": [],
    "topics": [
     "产业应用"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "554dc472ceddf1857ed5",
-   "title": "Divide and Conquer: Factored-Cognition Control Protocols with Untrusted Decomposition",
-   "url": "https://arxiv.org/abs/2612.42163v1",
-   "authors": "Yonatan Vernik, John Fleming, Shan Pandya, Daniel Phillips",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [],
-   "topics": [
-    "后训练",
-    "智能体",
-    "评测"
    ],
    "qf": [],
    "seen": "2026-12-29T03:14:15+00:00"
@@ -10674,21 +11849,6 @@
    "seen": "2026-12-29T03:14:15+00:00"
   },
   {
-   "id": "5175a18837cf8b32b171",
-   "title": "Merged, but Maintained? Refactoring and Code Quality in Agent-Authored Pull Requests",
-   "url": "https://arxiv.org/abs/2612.42292v1",
-   "authors": "Razvan Mihai Popescu, Inaesh Joshi, Maliheh Izadi",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [],
-   "topics": [
-    "智能体"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
    "id": "50147e1f705b5a276d0a",
    "title": "A Spectral Perspective on Latent Diffusion Language Models",
    "url": "https://arxiv.org/abs/2612.42077v1",
@@ -10706,23 +11866,6 @@
    "seen": "2026-12-29T03:14:15+00:00"
   },
   {
-   "id": "4eb90688a4bc04e5148b",
-   "title": "Feather-Inspired Capacitive Sensing of Airflow and Wing Kinematics for Flapping-Wing Aerial Vehicles",
-   "url": "https://arxiv.org/abs/2612.41999v1",
-   "authors": "Shiyu Song, Qixiao Zhou, Dongrui Ruan, Chen Qian, Tiefeng Li",
-   "source": "ax-cs.RO",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "具身"
-   ],
-   "topics": [
-    "产业应用"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
    "id": "4e76b2f5228296d2cc02",
    "title": "Generating PCG from ECG Using a Diffusion Transformer Trained via Latent Flow Matching",
    "url": "https://arxiv.org/abs/2612.41938v1",
@@ -10735,126 +11878,6 @@
    ],
    "topics": [
     "架构"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "4bbbb44aeb070dc89862",
-   "title": "Freight-mediated transmission of Strait of Hormuz disruptions to UK energy prices and inflation",
-   "url": "https://arxiv.org/abs/2612.42341v1",
-   "authors": "Thao Pham Phuong, Quang-Anh N. D., Ha Phuong Vu, Huan X. Nguyen",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "时序与表格"
-   ],
-   "topics": [
-    "治理"
-   ],
-   "qf": [
-    "风险与宏观"
-   ],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "4acf865af416142d9ef0",
-   "title": "Teaching World Action Models to Put the Future into Words",
-   "url": "https://arxiv.org/abs/2612.42047v1",
-   "authors": "Chongkei Chang, Zhidong Deng",
-   "source": "ax-cs.RO",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "视频",
-    "具身"
-   ],
-   "topics": [],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "4a5df25bba98b6e017c6",
-   "title": "Swinging Like Tarzan: Learning Coordinated Continuous Bar-Skipping Brachiation for Humanoids",
-   "url": "https://arxiv.org/abs/2612.41686v1",
-   "authors": "Yuebo Tan, Chuang Cheng, Yanze Yuan, Mingjie Sun, Yunfeng Mao, Chenghao Shi, Zhiwen Zeng, Jianjun Ma, Huimin Lu",
-   "source": "ax-cs.RO",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "具身"
-   ],
-   "topics": [
-    "后训练",
-    "算力与部署",
-    "治理"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "44c08246194eb6d20d2f",
-   "title": "Geometry-Aware Dual-Stage Self-Supervised Learning with a Unified Objective and Cross-Level Filtering",
-   "url": "https://arxiv.org/abs/2612.42424v1",
-   "authors": "Mohamed Mahmoud Amar, Nairouz Mrabah, Mohamed Bouguessa, Abdoulaye Banire Diallo",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [],
-   "topics": [
-    "数据",
-    "预训练",
-    "后训练"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "441a0da192b39b7319ff",
-   "title": "Robust Bayesian-Informed Predict-Update Neural Filtering for Nonlinear Systems under Imperfect Dynamics",
-   "url": "https://arxiv.org/abs/2612.41663v1",
-   "authors": "Ji Shi, Songlin Zhou, Xiaopei Jiao, Mingyuan Ma, Di Huang, Stephen S. -T. Yau",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [],
-   "topics": [
-    "架构",
-    "可解释性"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "40d34a66d4e9ac70712a",
-   "title": "Subexponential-Time Agnostic Learning of Halfspace Compositions",
-   "url": "https://arxiv.org/abs/2612.42369v1",
-   "authors": "Hossein Esfandiari, Mohammad Hajiaghayi",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [],
-   "topics": [],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "40bbe5c719197c7fe313",
-   "title": "DexWAR: Reliable Dexterous Manipulation via World Model-Guided Action Refinement",
-   "url": "https://arxiv.org/abs/2612.41909v1",
-   "authors": "Changhong He, Xuetao Xing, Zhibo Zhang",
-   "source": "ax-cs.RO",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "多模态",
-    "图像"
-   ],
-   "topics": [
-    "推理",
-    "评测",
-    "治理"
    ],
    "qf": [],
    "seen": "2026-12-29T03:14:15+00:00"
@@ -10894,24 +11917,6 @@
    "seen": "2026-12-29T03:14:15+00:00"
   },
   {
-   "id": "3df57d101d2dbb10d6cf",
-   "title": "From Metals to Chips to Compute: Preregistered Tail Forecasts and Shock Cascades with a Topology-Conditioned Generative Model",
-   "url": "https://arxiv.org/abs/2612.41993v1",
-   "authors": "Jayabrata Bhaduri, Emre Yusuf",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "时序与表格"
-   ],
-   "topics": [
-    "评测",
-    "算力与部署"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
    "id": "3d699d79d0ccebbb1239",
    "title": "Preference Elicitation through Natural Language Interaction over Multi-Objective Combinatorial Optimization",
    "url": "https://arxiv.org/abs/2612.42078v1",
@@ -10924,45 +11929,6 @@
    ],
    "topics": [],
    "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "3cd89680835f7b4b5c85",
-   "title": "Evaluating LoRA on Visual Spatial Reasoning with Matched, Shuffled, Blank, and Text-Only Inputs",
-   "url": "https://arxiv.org/abs/2612.42431v1",
-   "authors": "Khagendra Khatri",
-   "source": "ax-cs.RO",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "图像"
-   ],
-   "topics": [
-    "后训练",
-    "推理",
-    "评测"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "3c515dc5fd0839dd36a5",
-   "title": "An FTTE-LGBM-RL Model for Irregular Electricity Price Forecasting",
-   "url": "https://arxiv.org/abs/2612.41735v1",
-   "authors": "Wei Lu, Yuming Li, Jay Wang, Tek Tjing Lie, Siwen Xiao",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "时序与表格"
-   ],
-   "topics": [
-    "评测",
-    "产业应用"
-   ],
-   "qf": [
-    "交易与执行"
-   ],
    "seen": "2026-12-29T03:14:15+00:00"
   },
   {
@@ -11001,22 +11967,6 @@
    "seen": "2026-12-29T03:14:15+00:00"
   },
   {
-   "id": "3a599a91db32f23bc7bc",
-   "title": "Phased Norm-Gated Weight Decay for Faster Grokking",
-   "url": "https://arxiv.org/abs/2612.41913v1",
-   "authors": "Hoang-Thang Ta",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [],
-   "topics": [
-    "数据",
-    "评测"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
    "id": "39d24cbc6940b284eca4",
    "title": "Position Without Positional Embeddings: A Directional Mechanism in NoPE Transformers",
    "url": "https://arxiv.org/abs/2612.41896v1",
@@ -11030,42 +11980,6 @@
    "topics": [
     "架构",
     "检索"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "3960bc8a88c94f4a1591",
-   "title": "Explainable Pooled Hybrid Forecasting of Unemployment with Shapley Attributions and Phase-Plane Cycles",
-   "url": "https://arxiv.org/abs/2612.42420v1",
-   "authors": "Diego Alejandro Manrique-Cabezas, Guberney Muñetón-Santa, Andrés Marino Álvarez-Meza",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "时序与表格"
-   ],
-   "topics": [
-    "可解释性"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "3917990815befe19a5fb",
-   "title": "FieldDrive: Field-Guided One-Step Trajectory Generation and Reward Optimization for Autonomous Driving",
-   "url": "https://arxiv.org/abs/2612.41799v1",
-   "authors": "Yiming Hu, Xueyi Liu, Junli Wang, Yiqing Zhang, Zichong Gu, Wei Du, Xun Yang, Dong Pan, Ningyu Che, Jie Ling, Qiankun Yu, Qichao Zhang",
-   "source": "ax-cs.RO",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "具身"
-   ],
-   "topics": [
-    "后训练",
-    "推理",
-    "产业应用"
    ],
    "qf": [],
    "seen": "2026-12-29T03:14:15+00:00"
@@ -11102,59 +12016,6 @@
    "seen": "2026-12-29T03:14:15+00:00"
   },
   {
-   "id": "32afb93d81aa40b6146f",
-   "title": "Generalist Policy for the k-Server Problem on Graphs using Deep Reinforcement Learning with Action-Value Decomposition",
-   "url": "https://arxiv.org/abs/2612.41712v1",
-   "authors": "Iliyas Bektas, Ayan Mukhopadhyay, Aron Laszka",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [],
-   "topics": [
-    "后训练",
-    "治理"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "3001d22524af452cd0db",
-   "title": "RaTrack2: Revisiting Moving Object Detection and Tracking with 4D Radar Point Cloud",
-   "url": "https://arxiv.org/abs/2612.42403v1",
-   "authors": "Aldrich Zhijun Pan, Hantao Zhong",
-   "source": "ax-cs.RO",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "图像"
-   ],
-   "topics": [
-    "算力与部署"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "2fa4dc1b6780daacc2a3",
-   "title": "TrajScale-VLA: Trajectory Aligned Scale Autoregressive Action Generation for Vision-Language-Action Models",
-   "url": "https://arxiv.org/abs/2612.42222v1",
-   "authors": "Feihong Zhang, Yinuo Wang, Shiqi Liu, Zeyu He, Maanping Shao, Guojian Zhan, Zuxing Lu, Jiang Wu, Letian Tao, Tianyi Zhang, Tianze Zhu, Jingliang Duan, Yao Lyu, Shengbo Eben Li",
-   "source": "ax-cs.RO",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "多模态",
-    "图像"
-   ],
-   "topics": [
-    "后训练",
-    "推理",
-    "治理"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
    "id": "2cda43911ecf22756a96",
    "title": "Do Better Answers Make Better Learners? Testing a Path to Recursive Self-Improvement in Language Models",
    "url": "https://arxiv.org/abs/2612.42271v1",
@@ -11166,47 +12027,6 @@
     "语言"
    ],
    "topics": [],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "2b9db89474f0afb01ca7",
-   "title": "PV-JEPA: Multimodal Predictive Representation Learning for Probabilistic Ultra-Short-Term Photovoltaic Power Forecasting",
-   "url": "https://arxiv.org/abs/2612.41937v1",
-   "authors": "Liang Pan, Xixi Sun, Yuyu Yin",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "多模态",
-    "时序与表格"
-   ],
-   "topics": [
-    "架构",
-    "预训练",
-    "后训练"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "27ac84fdcf090df1df23",
-   "title": "EvoPMG-Nav: Recursive Self-Improvement for Navigation over Physical Memory Graphs",
-   "url": "https://arxiv.org/abs/2612.42242v1",
-   "authors": "Fun Ken Zhu, Hanwen Liu, Jiaxuan Lu",
-   "source": "ax-cs.RO",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "多模态",
-    "图像",
-    "具身"
-   ],
-   "topics": [
-    "架构",
-    "评测",
-    "算力与部署"
-   ],
    "qf": [],
    "seen": "2026-12-29T03:14:15+00:00"
   },
@@ -11240,40 +12060,6 @@
    ],
    "topics": [
     "评测"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "22a54529058195ab75a4",
-   "title": "Understanding Unfaithful CoT through the Think-Say Gap",
-   "url": "https://arxiv.org/abs/2612.42162v1",
-   "authors": "Chenxiang Sun, Xiaoce Wang, Junxiao Yang, Shiyao Cui, Hao Zhou, Fandong Meng, Minlie Huang",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "语言"
-   ],
-   "topics": [
-    "后训练",
-    "推理"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "2262b7af7cbdd820ddde",
-   "title": "Which Geometry Predicts Generalization Depends on What You Vary --- Activation or Optimizer?",
-   "url": "https://arxiv.org/abs/2612.42428v1",
-   "authors": "Halima Akhter, Gangqing Hu, Gianfranco Doretto, Donald A. Adjeroh",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [],
-   "topics": [
-    "架构",
-    "数据"
    ],
    "qf": [],
    "seen": "2026-12-29T03:14:15+00:00"
@@ -11366,44 +12152,6 @@
    "seen": "2026-12-29T03:14:15+00:00"
   },
   {
-   "id": "1b8fcb21e705a6b706f0",
-   "title": "SPOT-FM: A Zero-Shot Hypothesis Test for Tabular Anomalies via In-Context Synthetic Contrasts",
-   "url": "https://arxiv.org/abs/2612.41767v1",
-   "authors": "Mayank Jauhari, Amir Raza, Abishek Sankararaman, Anurag Tripathi, Vipul Joshi, Vikash Sharma, Boris N. Oreshkin",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "时序与表格"
-   ],
-   "topics": [
-    "数据",
-    "预训练",
-    "推理"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "1b4cf06463a6f4c59f06",
-   "title": "CLARiM: Closed-Loop Active Perception for Relational Grounding in Mobile Manipulation",
-   "url": "https://arxiv.org/abs/2612.42007v1",
-   "authors": "Wenhui Hu, Duoyao Xu, Xinhao Jiang, Chenyue Zhou, Zhijie Yan, Xiyu Wang, Zhiyuan Liu, Qiu Shen, Xiaoxiao Long, Zihao Zhang",
-   "source": "ax-cs.RO",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "图像"
-   ],
-   "topics": [
-    "推理",
-    "智能体",
-    "算力与部署"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
    "id": "1adc2aae89ed0d55af15",
    "title": "A language model for eliciting evidence and identifying core concerns in depression counselling",
    "url": "https://arxiv.org/abs/2612.41898v1",
@@ -11416,23 +12164,6 @@
    ],
    "topics": [
     "智能体"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "1ad1ff342028560a4cc1",
-   "title": "Orthogonal Preconditioning Axes in Heavy-Tailed Output Spaces: Local Adaptivity Meets Global Spectral Conditioning",
-   "url": "https://arxiv.org/abs/2612.41755v1",
-   "authors": "Pengbo Wang",
-   "source": "ax-cs.LG",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [],
-   "topics": [
-    "架构",
-    "检索",
-    "算力与部署"
    ],
    "qf": [],
    "seen": "2026-12-29T03:14:15+00:00"
@@ -11455,42 +12186,6 @@
    "seen": "2026-12-29T03:14:15+00:00"
   },
   {
-   "id": "19481a6b9d4bad947da0",
-   "title": "What a Fool Believes: Characterizing Plausible Environments from Weak Sensing Histories",
-   "url": "https://arxiv.org/abs/2612.42372v1",
-   "authors": "Aral Köse, Vadim Weinstein, Steven M. LaValle",
-   "source": "ax-cs.RO",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "具身"
-   ],
-   "topics": [],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "17432d7ed323d139a93a",
-   "title": "Code2World2Action: Code-Guided World Action Models",
-   "url": "https://arxiv.org/abs/2612.42338v1",
-   "authors": "Wenrui Bao, Xinxin Liu, Bin Ren, Yunhao Ge, Yuzhang Shang",
-   "source": "ax-cs.RO",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "图像",
-    "视频",
-    "具身"
-   ],
-   "topics": [
-    "后训练",
-    "推理",
-    "智能体"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
    "id": "159f1f5b05d2a8772afd",
    "title": "Doubly Robust Causal Inference in Vertically Federated Data",
    "url": "https://arxiv.org/abs/2612.41791v1",
@@ -11506,23 +12201,6 @@
    "seen": "2026-12-29T03:14:15+00:00"
   },
   {
-   "id": "157772aa5ec5ad2710ad",
-   "title": "Impact of Viewpoint Optimality and Localization Accuracy on UAV-based 3D Gaussian Splatting",
-   "url": "https://arxiv.org/abs/2612.42018v1",
-   "authors": "Joan Bernaus Casadesús, Daniel Johannes Bugelnig, Xavier Costa-Pérez, Bernhard Rinner, Filip Lemic",
-   "source": "ax-cs.RO",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "图像"
-   ],
-   "topics": [
-    "评测"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
    "id": "143aed72b0f35ce52838",
    "title": "Dr. Scout: Teaching Self-Evolving Search Agents Where to Search Next",
    "url": "https://arxiv.org/abs/2612.42089v1",
@@ -11531,23 +12209,6 @@
    "date": "2026-12-25",
    "kind": "论文",
    "mods": [],
-   "topics": [
-    "智能体"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "1252e0dda7ace433f964",
-   "title": "ImiAgent: Geometry-Grounded Agentic Imitation for Robotic Manipulation",
-   "url": "https://arxiv.org/abs/2612.41945v1",
-   "authors": "Hung Mai, Hanh Nguyen, Tuan Do, Bin Zhu",
-   "source": "ax-cs.RO",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "具身"
-   ],
    "topics": [
     "智能体"
    ],
@@ -11570,24 +12231,6 @@
    "seen": "2026-12-29T03:14:15+00:00"
   },
   {
-   "id": "092117b8864f9627a830",
-   "title": "JoyBench 1.0: A Benchmark and Paired Egocentric Dataset for Long-Horizon Robotic Manipulation",
-   "url": "https://arxiv.org/abs/2612.41875v1",
-   "authors": "Dongjiang Li, Chenshuo Wang, Yang Zhang, Zimu Han, Wenshuo Zhou, Ning Qiao, Lei Kang, Fei Hu, Wenxuan Feng, Shuguang Chu, Xiang Liu, Jiawei Li, Junwu Xiong, Chenguang Gui …",
-   "source": "ax-cs.RO",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "具身"
-   ],
-   "topics": [
-    "数据",
-    "评测"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
    "id": "039fd13e8d1725c5676c",
    "title": "APUS-Reflex4-10M: A Unified Foundation Architecture for Zero-CoT Multimodal Decision Modeling at 10M-Token Scale",
    "url": "https://arxiv.org/abs/2612.41873v1",
@@ -11600,25 +12243,6 @@
    ],
    "topics": [
     "架构"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "0237f85c674f95a0e376",
-   "title": "Scaling Physical Intelligence through Verifiable Experience",
-   "url": "https://arxiv.org/abs/2612.41881v1",
-   "authors": "Wei Chen, Ruihao Xiao, Rufeng Xiao, Zihan Yang, Aoxiang Gong, Boran Zhang, Jae Kyu Choi, Jiayu Wu, Jieqi Chen, Xinhai Sun",
-   "source": "ax-cs.RO",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "具身"
-   ],
-   "topics": [
-    "架构",
-    "推理",
-    "智能体"
    ],
    "qf": [],
    "seen": "2026-12-29T03:14:15+00:00"
@@ -11639,6 +12263,79 @@
    ],
    "qf": [],
    "seen": "2026-12-26T15:50:34+00:00"
+  },
+  {
+   "id": "3749320cc378b1044967",
+   "title": "DEYES: Denoise Everything You Ever Saw: Pretrained Visual Priors for Spatiotemporal Monte Carlo Denoising",
+   "url": "https://arxiv.org/abs/2612.41484",
+   "authors": "Vaibhav Vavilala, D. A. Forsyth",
+   "source": "daily",
+   "date": "2026-12-24",
+   "kind": "论文",
+   "mods": [
+    "图像",
+    "时序与表格"
+   ],
+   "topics": [
+    "预训练"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "2f27afa59cd5820895bb",
+   "title": "GRAM: Geometric Relational Action Model for Robotic Manipulation",
+   "url": "https://arxiv.org/abs/2612.40603",
+   "authors": "Yingji Zhong, Xiaoji Zheng, Xiaoyang Guo, Xiaoyu Yue, Jiawang Bai, Jiacheng Wei, Yixiao Ge, Dan Xu",
+   "source": "daily",
+   "date": "2026-12-24",
+   "kind": "论文",
+   "mods": [
+    "具身"
+   ],
+   "topics": [
+    "推理",
+    "评测",
+    "治理"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "0d609929521ab49cfd3a",
+   "title": "From Lexical Baselines to Agentic Retrieval-Augmented Generation: Structured Skill and Responsibility-Level Extraction with the SFIA Framework",
+   "url": "https://arxiv.org/abs/2609.35806",
+   "authors": "Ranuga Disansa, U. S. Samarasinghe, Lasith Gunawardena",
+   "source": "daily",
+   "date": "2026-12-24",
+   "kind": "论文",
+   "mods": [
+    "语言"
+   ],
+   "topics": [
+    "智能体",
+    "检索"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
+   "id": "008a1d83b790e451ca09",
+   "title": "Probe, Predict, Plan: Hardware-Aware Test-Time Scaling on Personal Devices",
+   "url": "https://arxiv.org/abs/2612.40754",
+   "authors": "Sneha Deshmukh",
+   "source": "daily",
+   "date": "2026-12-24",
+   "kind": "论文",
+   "mods": [
+    "语言"
+   ],
+   "topics": [
+    "推理",
+    "算力与部署"
+   ],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
   },
   {
    "id": "b51ded02cf48ea4f3a09",
@@ -11770,23 +12467,6 @@
    "seen": "2026-12-29T13:04:56+00:00"
   },
   {
-   "id": "efa83b95c2cf7e0669a3",
-   "title": "Trust Rules as Explicit MPC: Three Thresholds Match Receding-Horizon Control of Drone Search Fleets",
-   "url": "https://arxiv.org/abs/2612.41474v1",
-   "authors": "Nicholas Cheng",
-   "source": "ax-cs.RO",
-   "date": "2026-12-24",
-   "kind": "论文",
-   "mods": [
-    "具身"
-   ],
-   "topics": [
-    "治理"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
    "id": "dcefa1d5f0d6bdf8c20f",
    "title": "Resolution Limit of Contrastive Learning on Thermal Hardware",
    "url": "https://arxiv.org/abs/2612.42037v1",
@@ -11852,24 +12532,6 @@
    "seen": "2026-12-29T03:14:15+00:00"
   },
   {
-   "id": "adedcef5d4f2b8b45ed0",
-   "title": "Back to State: Explicit Physical State World Models for Continuous Control",
-   "url": "https://arxiv.org/abs/2612.41525v1",
-   "authors": "Youyuan Long, Gökhan Solak, Heng Zhang, Arash Ajoudani",
-   "source": "ax-cs.RO",
-   "date": "2026-12-24",
-   "kind": "论文",
-   "mods": [
-    "具身"
-   ],
-   "topics": [
-    "评测",
-    "算力与部署"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
    "id": "a591cf59e1235d6fdc42",
    "title": "From Zero-Shot to Fine-Tuned: Speech-in-Noise Intelligibility Benefits Across Open-Source Voice-Cloning Systems",
    "url": "https://arxiv.org/abs/2612.40385v1",
@@ -11882,24 +12544,6 @@
    ],
    "topics": [
     "后训练"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "7829ef9956850c47fccf",
-   "title": "LyapEvolve: Recursive LLM Self-Improvement via Feedback Prompting for Lyapunov-Based Control Synthesis",
-   "url": "https://arxiv.org/abs/2612.41600v1",
-   "authors": "Haohan Zou, Xiyuan Zhang, Jorge I. Poveda, Yuanyuan Shi",
-   "source": "ax-cs.RO",
-   "date": "2026-12-24",
-   "kind": "论文",
-   "mods": [
-    "语言"
-   ],
-   "topics": [
-    "评测",
-    "可解释性"
    ],
    "qf": [],
    "seen": "2026-12-29T03:14:15+00:00"
@@ -11989,23 +12633,6 @@
    "seen": "2026-12-28T07:26:50+00:00"
   },
   {
-   "id": "fc6e39906c258800ecc8",
-   "title": "PPATO: Whole-Body Trajectory Optimization with a Tracking-Policy Prior for Humanoid-Object Interaction",
-   "url": "https://arxiv.org/abs/2612.41247v1",
-   "authors": "Wenxuan Ma, Jens Beißwenger, Anna Manasyan, Georg Martius, Wieland Brendel",
-   "source": "ax-cs.RO",
-   "date": "2026-12-24",
-   "kind": "论文",
-   "mods": [
-    "具身"
-   ],
-   "topics": [
-    "治理"
-   ],
-   "qf": [],
-   "seen": "2026-12-26T15:50:34+00:00"
-  },
-  {
    "id": "fbef442c4fe63e634555",
    "title": "CPformer: A Multi-Scale Cross-Patch Transformer for Time Series Forecasting",
    "url": "https://arxiv.org/abs/2612.40413v1",
@@ -12018,77 +12645,6 @@
    ],
    "topics": [
     "架构"
-   ],
-   "qf": [],
-   "seen": "2026-12-26T15:50:34+00:00"
-  },
-  {
-   "id": "fb83d38742d739825f1e",
-   "title": "GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents",
-   "url": "https://arxiv.org/abs/2612.41331v1",
-   "authors": "Yuanshuai Li, Yuping Yan, Yunqi Zhao, Jiaqi Cheng, Bingxun Guo, Yaochu Jin",
-   "source": "ax-cs.RO",
-   "date": "2026-12-24",
-   "kind": "论文",
-   "mods": [
-    "具身"
-   ],
-   "topics": [
-    "智能体"
-   ],
-   "qf": [],
-   "seen": "2026-12-26T15:50:34+00:00"
-  },
-  {
-   "id": "fb2630499299c5cae284",
-   "title": "Distributed Guidance for the Coordination of Fixed-Wing Drones on Elliptic Paths",
-   "url": "https://arxiv.org/abs/2612.40599v1",
-   "authors": "Diego Vela Calcerrada, Jesus Bautista Villar, Jose Hinojosa Hidalgo, Hector Garcia de Marina",
-   "source": "ax-cs.RO",
-   "date": "2026-12-24",
-   "kind": "论文",
-   "mods": [
-    "具身"
-   ],
-   "topics": [
-    "智能体",
-    "治理"
-   ],
-   "qf": [],
-   "seen": "2026-12-26T15:50:34+00:00"
-  },
-  {
-   "id": "face013f88831e8d41ba",
-   "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
-   "url": "https://arxiv.org/abs/2612.40783v1",
-   "authors": "Weiyao Zhang, Guojin Zhong, Yue Han, Qirong Wen, Yunbo Tao, Shikun Yang, Conghan Yue, Xingsong Ye, Zhineng Chen",
-   "source": "ax-cs.RO",
-   "date": "2026-12-24",
-   "kind": "论文",
-   "mods": [
-    "图像",
-    "具身"
-   ],
-   "topics": [
-    "后训练",
-    "智能体"
-   ],
-   "qf": [],
-   "seen": "2026-12-26T15:50:34+00:00"
-  },
-  {
-   "id": "f5aef6ca72973997f55a",
-   "title": "SkydivetoLab: From Screen Actions to Robot Motion and Scientific Measurements",
-   "url": "https://arxiv.org/abs/2612.40507v1",
-   "authors": "Haocheng Wang, Sha Zhang, Youquan Liu, Ben Fei, Runnan Chen",
-   "source": "ax-cs.RO",
-   "date": "2026-12-24",
-   "kind": "论文",
-   "mods": [
-    "具身"
-   ],
-   "topics": [
-    "智能体"
    ],
    "qf": [],
    "seen": "2026-12-26T15:50:34+00:00"
@@ -12425,136 +12981,6 @@
    "seen": "2026-12-26T15:50:34+00:00"
   },
   {
-   "id": "d0bfb980f63f1442253c",
-   "title": "MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs",
-   "url": "https://arxiv.org/abs/2612.41128v1",
-   "authors": "Yifan Chang, Jiangnan Shao, Xiaofeng Wang, Guosheng Zhao, Xinyu Zhou, Hengtao Li, Boyuan Wang, Guan Huang, Zheng Zhu, Xingang Wang",
-   "source": "ax-cs.RO",
-   "date": "2026-12-24",
-   "kind": "论文",
-   "mods": [
-    "多模态",
-    "图像",
-    "具身"
-   ],
-   "topics": [
-    "后训练",
-    "治理"
-   ],
-   "qf": [],
-   "seen": "2026-12-26T15:50:34+00:00"
-  },
-  {
-   "id": "d0a3848774b2019ba174",
-   "title": "DiffTau: Gradients Through Hard-Contact Events via Saltation Matrices for Both Actor and Critic",
-   "url": "https://arxiv.org/abs/2612.40433v1",
-   "authors": "Xiaoyong Zhang, Xiyan Liu, Guoyong Mao",
-   "source": "ax-cs.RO",
-   "date": "2026-12-24",
-   "kind": "论文",
-   "mods": [
-    "具身"
-   ],
-   "topics": [
-    "后训练",
-    "治理"
-   ],
-   "qf": [],
-   "seen": "2026-12-26T15:50:34+00:00"
-  },
-  {
-   "id": "d035745308ac933eedc7",
-   "title": "SuTaR: Surrogate-Guided Tactile Residual Learning for Vision-Language-Action Models",
-   "url": "https://arxiv.org/abs/2612.40558v1",
-   "authors": "Bo Yin, Jingyun Chang, Yifan Chen, Kaiyou Song",
-   "source": "ax-cs.RO",
-   "date": "2026-12-24",
-   "kind": "论文",
-   "mods": [
-    "多模态",
-    "图像"
-   ],
-   "topics": [
-    "预训练",
-    "后训练",
-    "算力与部署"
-   ],
-   "qf": [],
-   "seen": "2026-12-26T15:50:34+00:00"
-  },
-  {
-   "id": "cfc26a40c44eb6b6f3d7",
-   "title": "LeanRetarget: Are We Overcomplicating Physics-Based Dexterous Retargeting?",
-   "url": "https://arxiv.org/abs/2612.40583v1",
-   "authors": "Mingrui Yu, Yufei Jia, Hao-Fang Cheng, Changhao Wang, Yongpeng Jiang, Shuqi Zhao, Yixiao Wang, Masayoshi Tomizuka",
-   "source": "ax-cs.RO",
-   "date": "2026-12-24",
-   "kind": "论文",
-   "mods": [
-    "具身"
-   ],
-   "topics": [
-    "数据",
-    "后训练",
-    "评测"
-   ],
-   "qf": [],
-   "seen": "2026-12-26T15:50:34+00:00"
-  },
-  {
-   "id": "cf6b3706925370361b8f",
-   "title": "ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies",
-   "url": "https://arxiv.org/abs/2612.41434v1",
-   "authors": "Sooyoung Kim, Nicolas Dickenmann, Sai Haneesh Allu, Daniel Wu, Jack Xu, Ankit Goyal",
-   "source": "ax-cs.RO",
-   "date": "2026-12-24",
-   "kind": "论文",
-   "mods": [
-    "语言",
-    "图像",
-    "具身"
-   ],
-   "topics": [
-    "智能体"
-   ],
-   "qf": [],
-   "seen": "2026-12-26T15:50:34+00:00"
-  },
-  {
-   "id": "ce012bdc6c0e9f4e723d",
-   "title": "Adapting Strong Receding-Horizon Quadruped Stair Policies: Action Selection, Dynamics Identification, Tracking Compensation, and Capability Retention",
-   "url": "https://arxiv.org/abs/2612.40820v1",
-   "authors": "Yumu Wang",
-   "source": "ax-cs.RO",
-   "date": "2026-12-24",
-   "kind": "论文",
-   "mods": [
-    "具身"
-   ],
-   "topics": [
-    "治理"
-   ],
-   "qf": [],
-   "seen": "2026-12-26T15:50:34+00:00"
-  },
-  {
-   "id": "c503c1ed6de217840d45",
-   "title": "A 28nm Tactile-to-Control Processor Enabling 4.6-ms, 1.4-mJ/Loop Agile Reaction for Scalable Dexterous-Hand Sensing",
-   "url": "https://arxiv.org/abs/2612.40755v1",
-   "authors": "Shuyuan Zhang, Zizhu Chen, Tengxun Ye, Yuan Yin, Yixuan Li, Hanqing Lu, Keyu Guo, Huazhong Yang, Yongpan Liu, Jiancheng Lai, Hongyang Jia",
-   "source": "ax-cs.RO",
-   "date": "2026-12-24",
-   "kind": "论文",
-   "mods": [
-    "图像"
-   ],
-   "topics": [
-    "算力与部署"
-   ],
-   "qf": [],
-   "seen": "2026-12-26T15:50:34+00:00"
-  },
-  {
    "id": "c40c384f6c9e641ba84e",
    "title": "ACE Music v1 Flash: Loop Is All You Need for SOTA Music Generation",
    "url": "https://arxiv.org/abs/2612.40640v1",
@@ -12568,26 +12994,6 @@
    "topics": [
     "架构",
     "算力与部署"
-   ],
-   "qf": [],
-   "seen": "2026-12-26T15:50:34+00:00"
-  },
-  {
-   "id": "c3fdc0c97fbd067f323c",
-   "title": "Auriga-Atom: Hierarchical Composition of Deliberative Planners and Action Models for Bimanual Manipulation",
-   "url": "https://arxiv.org/abs/2612.40608v1",
-   "authors": "Chengcheng Wang, Yuheng Shi, Jinjing Zhao, Yutong Wang, Siyu Xu, Chenghao Xia, Yuechuan Ma, Wenbo Wang, Yanxiang Ma, Zijian Wang, Minjing Dong, Xiu Su, Yunke Wang, Chengbin Du …",
-   "source": "ax-cs.RO",
-   "date": "2026-12-24",
-   "kind": "论文",
-   "mods": [
-    "多模态",
-    "图像",
-    "具身"
-   ],
-   "topics": [
-    "架构",
-    "评测"
    ],
    "qf": [],
    "seen": "2026-12-26T15:50:34+00:00"
@@ -12663,42 +13069,6 @@
    "seen": "2026-12-26T15:50:34+00:00"
   },
   {
-   "id": "b5d13a7473bc3a069e9c",
-   "title": "LoopRUA: A Self-Improving Robot-Use Agent: the Winning Solution to PhyRC 2027 Phase 1",
-   "url": "https://arxiv.org/abs/2612.40549v1",
-   "authors": "Jiaming Wang",
-   "source": "ax-cs.RO",
-   "date": "2026-12-24",
-   "kind": "论文",
-   "mods": [
-    "具身"
-   ],
-   "topics": [
-    "智能体"
-   ],
-   "qf": [],
-   "seen": "2026-12-26T15:50:34+00:00"
-  },
-  {
-   "id": "b41696504776cd5a3653",
-   "title": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf",
-   "url": "https://arxiv.org/abs/2612.40954v1",
-   "authors": "Yichong Zhang, Jiayi Qian, Yanxiang Zhu, Zizhuo Wang, Jason Jabbour, Zishen Wan",
-   "source": "ax-cs.RO",
-   "date": "2026-12-24",
-   "kind": "论文",
-   "mods": [
-    "具身"
-   ],
-   "topics": [
-    "架构",
-    "推理",
-    "评测"
-   ],
-   "qf": [],
-   "seen": "2026-12-26T15:50:34+00:00"
-  },
-  {
    "id": "b3a47d37d2b80c8346ab",
    "title": "DuplexOne: Real-Time Tool and Computer Use with a Single Full-Duplex Policy",
    "url": "https://arxiv.org/abs/2612.40869v1",
@@ -12746,40 +13116,6 @@
    ],
    "topics": [
     "智能体"
-   ],
-   "qf": [],
-   "seen": "2026-12-26T15:50:34+00:00"
-  },
-  {
-   "id": "acd34cca061b179760f8",
-   "title": "Attention-Guided Multimodal Physiological Signal Fusion Network for Driver Cognitive Workload Recognition",
-   "url": "https://arxiv.org/abs/2612.40852v1",
-   "authors": "Wenzhuo Liu, Yifan Duan, Qiannan Guo, Yunsheng Du, Zhaokun Chen, Zikun Zhou, Zirui Li, Chen Lv, Wenshuo Wang, Huaping Liu",
-   "source": "ax-cs.RO",
-   "date": "2026-12-24",
-   "kind": "论文",
-   "mods": [
-    "多模态"
-   ],
-   "topics": [
-    "架构"
-   ],
-   "qf": [],
-   "seen": "2026-12-26T15:50:34+00:00"
-  },
-  {
-   "id": "aa7a262f52f5e75b04d6",
-   "title": "YanLing: Contact-Centric Humanoid Skill Learning from Language and Human Demonstrations",
-   "url": "https://arxiv.org/abs/2612.41243v1",
-   "authors": "Minghua Liu, Bingqing Zhao, Han Yu, Yuchen Huang, Yifan Wang, LingTak Chung, Jintao Xu, Xinzhou Wang",
-   "source": "ax-cs.RO",
-   "date": "2026-12-24",
-   "kind": "论文",
-   "mods": [
-    "具身"
-   ],
-   "topics": [
-    "检索"
    ],
    "qf": [],
    "seen": "2026-12-26T15:50:34+00:00"
@@ -13375,26 +13711,6 @@
    "seen": "2026-12-28T07:26:50+00:00"
   },
   {
-   "id": "2cb0221586ccd2aedb5c",
-   "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
-   "url": "https://arxiv.org/abs/2612.37610",
-   "authors": "Geyi Fan, Yuji Wang, Yi Su, Tong Zhang, Shilin Ma, Mu Lin, Peilang Zou, Yansong Tang",
-   "source": "daily",
-   "date": "2026-12-23",
-   "kind": "论文",
-   "mods": [
-    "多模态",
-    "图像",
-    "音频"
-   ],
-   "topics": [
-    "智能体",
-    "评测"
-   ],
-   "qf": [],
-   "seen": "2026-12-28T07:26:50+00:00"
-  },
-  {
    "id": "f29696b0fe48ac9be6e3",
    "title": "Agreeing on Allocation: Shared-Prefix Selective Adaptation for Frozen Speech Codecs",
    "url": "https://arxiv.org/abs/2612.38256v1",
@@ -13696,57 +14012,6 @@
    "seen": "2026-12-26T15:50:34+00:00"
   },
   {
-   "id": "a5a3f68ee75f5e791421",
-   "title": "Polyphase Looped Language Models",
-   "url": "https://arxiv.org/abs/2612.39608",
-   "authors": "Zekun Wang, Shijie Geng, Huiyuan Chen, Chuanneng Sun, Zekai Wang, Yingqiang Ge",
-   "source": "daily",
-   "date": "2026-12-23",
-   "kind": "论文",
-   "mods": [
-    "语言"
-   ],
-   "topics": [
-    "预训练",
-    "后训练",
-    "推理"
-   ],
-   "qf": [],
-   "seen": "2026-12-26T15:50:34+00:00"
-  },
-  {
-   "id": "a4610b048bc77aaf771b",
-   "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
-   "url": "https://arxiv.org/abs/2612.38888",
-   "authors": "Thomas De Min, Dawid J. Kopiczko, Stéphane Lathuilière, Elisa Ricci, Massimiliano Mancini, Yuki M. Asano",
-   "source": "daily",
-   "date": "2026-12-23",
-   "kind": "论文",
-   "mods": [
-    "语言"
-   ],
-   "topics": [
-    "后训练"
-   ],
-   "qf": [],
-   "seen": "2026-12-26T15:50:34+00:00"
-  },
-  {
-   "id": "9fd629bed8e2b4216cf9",
-   "title": "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets",
-   "url": "https://arxiv.org/abs/2612.39800",
-   "authors": "Xinyu Lian, Jian Mao, Wanshui Gan, Jinghao Yan, Kaixu Chen, Manwen Liao, Weipeng Zhong, Qiao Yu, Yunsong Zhou, Jiafei Cao, Chunhua Shen, Guang Chen, Bo Dai, Zhaoyang Lyu",
-   "source": "daily",
-   "date": "2026-12-23",
-   "kind": "论文",
-   "mods": [
-    "图像"
-   ],
-   "topics": [],
-   "qf": [],
-   "seen": "2026-12-26T15:50:34+00:00"
-  },
-  {
    "id": "9d195adaf661f7afeb26",
    "title": "The Price of Noise in Online Imitation Learning",
    "url": "https://arxiv.org/abs/2612.38141v1",
@@ -13756,23 +14021,6 @@
    "kind": "论文",
    "mods": [],
    "topics": [],
-   "qf": [],
-   "seen": "2026-12-26T15:50:34+00:00"
-  },
-  {
-   "id": "9ccba7217457032f4576",
-   "title": "Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space",
-   "url": "https://arxiv.org/abs/2612.39846",
-   "authors": "Wanshui Gan, Jinghao Yan, Kaixu Chen, Xinyu Lian, Qiao Yu, Junjie Liu, Jinlong Jiang, Yingxiang Xu, Xueyuan Wei, Yixuan Yang, Xudong Xu, Peizhou Cao, Tao Lu, Linna Yin, Zhaoyang Lyu …",
-   "source": "daily",
-   "date": "2026-12-23",
-   "kind": "论文",
-   "mods": [
-    "多模态"
-   ],
-   "topics": [
-    "评测"
-   ],
    "qf": [],
    "seen": "2026-12-26T15:50:34+00:00"
   },
@@ -13923,23 +14171,6 @@
    "seen": "2026-12-26T15:50:34+00:00"
   },
   {
-   "id": "79388c553624fbfe7123",
-   "title": "CalibFlow: Self-Calibrated Spectral Flow for Training-Free Model Merging",
-   "url": "https://arxiv.org/abs/2612.38977",
-   "authors": "Yan Hong, Ziheng Peng, Yujie Zhou, Zhihao Chen, Jun Lan, Huijia Zhu, Weiqiang Wang, Jianfu Zhang",
-   "source": "daily",
-   "date": "2026-12-23",
-   "kind": "论文",
-   "mods": [],
-   "topics": [
-    "架构",
-    "预训练",
-    "后训练"
-   ],
-   "qf": [],
-   "seen": "2026-12-26T15:50:34+00:00"
-  },
-  {
    "id": "7546650dc64f10d72b06",
    "title": "Optimal Spend Perturbation for Campaign Budget Allocation",
    "url": "https://arxiv.org/abs/2612.38547v1",
@@ -14018,27 +14249,6 @@
    "seen": "2026-12-26T15:50:34+00:00"
   },
   {
-   "id": "6a65b2d3e54f328da408",
-   "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
-   "url": "https://arxiv.org/abs/2612.39353",
-   "authors": "Guanxu Chen, Qihao Lin, Jingyi Yang, Xiaoya Lu, Xuhao Hu, Bo Zhang, Xia Hu, Zhuan Shi, Jing Shao",
-   "source": "daily",
-   "date": "2026-12-23",
-   "kind": "论文",
-   "mods": [
-    "多模态",
-    "图像",
-    "视频"
-   ],
-   "topics": [
-    "智能体",
-    "评测",
-    "算力与部署"
-   ],
-   "qf": [],
-   "seen": "2026-12-26T15:50:34+00:00"
-  },
-  {
    "id": "66c6997efaa9272a4628",
    "title": "The VoicePrivacy 2026 Challenge: Advancing Privacy and Utility in Multilingual Voice Anonymization",
    "url": "https://arxiv.org/abs/2612.38528v1",
@@ -14089,42 +14299,6 @@
    "seen": "2026-12-26T15:50:34+00:00"
   },
   {
-   "id": "6128bdefbf14f178765a",
-   "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
-   "url": "https://arxiv.org/abs/2612.39741",
-   "authors": "Hongbo Zhao, Fanhu Zeng, Mingkun Yang, Fei Zhu, Zhibo Yang, Shuai Bai, Gaofeng Meng, Zhaoxiang Zhang",
-   "source": "daily",
-   "date": "2026-12-23",
-   "kind": "论文",
-   "mods": [
-    "多模态",
-    "图像"
-   ],
-   "topics": [
-    "后训练",
-    "推理"
-   ],
-   "qf": [],
-   "seen": "2026-12-26T15:50:34+00:00"
-  },
-  {
-   "id": "5adb09abfb6113737ec5",
-   "title": "Adaptive Gradient Descent Breaks the Silver Rate",
-   "url": "https://arxiv.org/abs/2612.38130",
-   "authors": "Maxim Divilkovskiy",
-   "source": "daily",
-   "date": "2026-12-23",
-   "kind": "论文",
-   "mods": [],
-   "topics": [
-    "评测",
-    "算力与部署",
-    "治理"
-   ],
-   "qf": [],
-   "seen": "2026-12-26T15:50:34+00:00"
-  },
-  {
    "id": "58f2b9ec36f02586c7e0",
    "title": "When Combining Sources Improves Estimation but Hurts Retrieval",
    "url": "https://arxiv.org/abs/2612.39071v1",
@@ -14151,25 +14325,6 @@
    "kind": "产业动态",
    "mods": [],
    "topics": [],
-   "qf": [],
-   "seen": "2026-12-26T15:50:34+00:00"
-  },
-  {
-   "id": "516ea34648351d83d893",
-   "title": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness",
-   "url": "https://arxiv.org/abs/2612.39594",
-   "authors": "Kazuki Fujii, Hayate Iso, Yueying Li, Pavani Majety, Pantea Zardoshti, Zichao Yue, Shreya Gupta, Rahul Raman, Akash Mehra, Parth Mannan, Terry Kong, Jon Barker, Vitaly Kurin …",
-   "source": "daily",
-   "date": "2026-12-23",
-   "kind": "论文",
-   "mods": [
-    "语言"
-   ],
-   "topics": [
-    "后训练",
-    "推理",
-    "智能体"
-   ],
    "qf": [],
    "seen": "2026-12-26T15:50:34+00:00"
   },
@@ -14289,25 +14444,6 @@
    "seen": "2026-12-26T15:50:34+00:00"
   },
   {
-   "id": "42597acd4531b8891666",
-   "title": "WorldVerse: Any Views To Compose, One World To Traverse",
-   "url": "https://arxiv.org/abs/2612.39578",
-   "authors": "Yuxue Yang, Chenjie Cao, Yisu Zhang, Xuhui Zuo, Yuyang Yin, Junta Wu, Lue Fan, Chunchao Guo, Tengfei Wang, Zhaoxiang Zhang",
-   "source": "daily",
-   "date": "2026-12-23",
-   "kind": "论文",
-   "mods": [
-    "图像",
-    "视频"
-   ],
-   "topics": [
-    "架构",
-    "算力与部署"
-   ],
-   "qf": [],
-   "seen": "2026-12-26T15:50:34+00:00"
-  },
-  {
    "id": "3ea914ecb3ac5e5d5582",
    "title": "Regret Lower Bounds for Best-of-Both-Worlds Bandits under Self-Bounding Constraints",
    "url": "https://arxiv.org/abs/2612.38682v1",
@@ -14388,24 +14524,6 @@
    "seen": "2026-12-26T15:50:34+00:00"
   },
   {
-   "id": "34b88e59ef430e0f9bbf",
-   "title": "Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work",
-   "url": "https://arxiv.org/abs/2612.39025",
-   "authors": "Xilin Xia, Qianzhen Chen, Tianfu Wang, Zhezheng Hao, Ziyan Liu, Lixin Liu, Heying Chen, Yiyang Lu, Haochen Luo, Zishen Meng, Hongyuan Zhu, Liyi Chen",
-   "source": "daily",
-   "date": "2026-12-23",
-   "kind": "论文",
-   "mods": [
-    "语言",
-    "音频"
-   ],
-   "topics": [
-    "智能体"
-   ],
-   "qf": [],
-   "seen": "2026-12-26T15:50:34+00:00"
-  },
-  {
    "id": "3469fb61857b62c2b523",
    "title": "Tools for building a golden library for all of mathematics",
    "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
@@ -14432,27 +14550,6 @@
    ],
    "topics": [
     "检索"
-   ],
-   "qf": [],
-   "seen": "2026-12-26T15:50:34+00:00"
-  },
-  {
-   "id": "2851285078518fce524a",
-   "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
-   "url": "https://arxiv.org/abs/2612.38897",
-   "authors": "Yin Xie, Yunyao Yan, Weisong Liu, Feilong Tang, Zijun Li, Kaicheng Yang, Yize Liu, Weiyang Jin, Xinjie Zhang, Xiaoyi Zhang, Xiangru Chen, Yifei Shen, Han Wang, Senqiao Yang, Ming Hu …",
-   "source": "daily",
-   "date": "2026-12-23",
-   "kind": "论文",
-   "mods": [
-    "多模态",
-    "语言",
-    "图像"
-   ],
-   "topics": [
-    "架构",
-    "推理",
-    "智能体"
    ],
    "qf": [],
    "seen": "2026-12-26T15:50:34+00:00"
@@ -14566,98 +14663,6 @@
    ],
    "qf": [],
    "seen": "2026-12-26T15:50:34+00:00"
-  },
-  {
-   "id": "1aa3aeffbae9a474f404",
-   "title": "Trust, but Countersign: Building the Laboratory Around Pathology Agents",
-   "url": "https://arxiv.org/abs/2612.37636",
-   "authors": "Wenhao Zhang, Zhongliang Zhou, Yi Ping, Shiyuan Zhang, Pinqiao Wang, Lehan Yang, Tianlong Wang, Yiqing Yang, Daiqing Qi, John Kang, Sheng Li",
-   "source": "daily",
-   "date": "2026-12-22",
-   "kind": "论文",
-   "mods": [
-    "语言"
-   ],
-   "topics": [
-    "智能体"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T22:25:01+00:00"
-  },
-  {
-   "id": "927f8cf1492df4b82bfb",
-   "title": "Improving Generalist Policies via Contrastive Flow at Test-Time",
-   "url": "https://arxiv.org/abs/2612.27445",
-   "authors": "Dwip Dalal, Chahit Jain, Aditya Potnis, Paul Pamichev, Yanlin Chen, Svetlana Lazebnik, Unnat Jain",
-   "source": "daily",
-   "date": "2026-12-22",
-   "kind": "论文",
-   "mods": [
-    "多模态",
-    "语言",
-    "图像"
-   ],
-   "topics": [
-    "推理"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T13:04:56+00:00"
-  },
-  {
-   "id": "11293d62af0856a6a893",
-   "title": "Decision Assistants",
-   "url": "https://arxiv.org/abs/2612.37771",
-   "authors": "Shashwat Goel, Shashwat Chandra, Advay Pal, Albert Catalan-Tatjer, Nikhil Chandak, Jonas Geiping",
-   "source": "daily",
-   "date": "2026-12-22",
-   "kind": "论文",
-   "mods": [
-    "语言",
-    "图像",
-    "时序与表格"
-   ],
-   "topics": [
-    "后训练",
-    "智能体",
-    "评测"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T13:04:56+00:00"
-  },
-  {
-   "id": "d29a782cd23a405afa53",
-   "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
-   "url": "https://arxiv.org/abs/2612.37545",
-   "authors": "Andrea Miele, Riccardo Tripodi, Robin Faro, Kimon Protopapas, Aurelien Lucchi, Ilija Bogunovic",
-   "source": "daily",
-   "date": "2026-12-22",
-   "kind": "论文",
-   "mods": [
-    "语言"
-   ],
-   "topics": [
-    "推理"
-   ],
-   "qf": [],
-   "seen": "2026-12-28T19:26:12+00:00"
-  },
-  {
-   "id": "08909ecbae5e38c29a91",
-   "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
-   "url": "https://arxiv.org/abs/2612.37753",
-   "authors": "Minghui Guo, Linghao Liu, Meng Luo, Bobo Li, Hao Fei",
-   "source": "daily",
-   "date": "2026-12-22",
-   "kind": "论文",
-   "mods": [
-    "视频"
-   ],
-   "topics": [
-    "智能体",
-    "产业应用"
-   ],
-   "qf": [],
-   "seen": "2026-12-28T07:26:50+00:00"
   },
   {
    "id": "5f63a274a23c2e95bacf",
@@ -20204,6 +20209,21 @@
    "seen": "2026-12-26T15:50:34+00:00"
   },
   {
+   "id": "38c1797952efe57f2211",
+   "title": "Facile.it now checks 100% of back-office cases with ElevenAgents, up from about 10%",
+   "url": "https://elevenlabs.io/blog/facile-it-agents",
+   "authors": "Allison Milton, Greta Merighi",
+   "source": "eleven",
+   "date": "2026-12-08",
+   "kind": "产业动态",
+   "mods": [
+    "音频"
+   ],
+   "topics": [],
+   "qf": [],
+   "seen": "2026-12-30T07:17:12+00:00"
+  },
+  {
    "id": "2c543c7b7f7bc7e1c8e1",
    "title": "What is an SDK? A practical guide to faster development",
    "url": "https://elevenlabs.io/blog/what-is-an-sdk",
@@ -20294,21 +20314,6 @@
    "qf": [
     "因子与预测"
    ],
-   "seen": "2026-12-26T15:50:34+00:00"
-  },
-  {
-   "id": "c51fd84c7caa9482f8d3",
-   "title": "Ryanair goes from script to voiceover in 10 minutes with ElevenCreative",
-   "url": "https://elevenlabs.io/blog/ryanair",
-   "authors": "Joel Ostdiek",
-   "source": "eleven",
-   "date": "2026-12-08",
-   "kind": "产业动态",
-   "mods": [
-    "音频"
-   ],
-   "topics": [],
-   "qf": [],
    "seen": "2026-12-26T15:50:34+00:00"
   },
   {
