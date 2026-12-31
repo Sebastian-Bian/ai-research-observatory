@@ -1,344 +1,434 @@
 {
- "updated": "2026-12-31T07:20:19+00:00",
+ "updated": "2026-12-31T16:45:12+00:00",
  "status": {
   "openai": {
    "ok": true,
-   "checked": "2026-12-31T07:18:59+00:00",
-   "success": "2026-12-31T07:18:59+00:00",
+   "checked": "2026-12-31T16:44:17+00:00",
+   "success": "2026-12-31T16:44:17+00:00",
    "count": 80,
    "error": ""
   },
   "claude-news": {
    "ok": true,
-   "checked": "2026-12-31T07:18:58+00:00",
-   "success": "2026-12-31T07:18:58+00:00",
+   "checked": "2026-12-31T16:44:17+00:00",
+   "success": "2026-12-31T16:44:17+00:00",
    "count": 25,
    "error": ""
   },
   "claude-research": {
    "ok": true,
-   "checked": "2026-12-31T07:18:59+00:00",
-   "success": "2026-12-31T07:18:59+00:00",
+   "checked": "2026-12-31T16:44:18+00:00",
+   "success": "2026-12-31T16:44:18+00:00",
    "count": 24,
    "error": ""
   },
   "claude-engineering": {
    "ok": true,
-   "checked": "2026-12-31T07:19:00+00:00",
-   "success": "2026-12-31T07:19:00+00:00",
+   "checked": "2026-12-31T16:44:19+00:00",
+   "success": "2026-12-31T16:44:19+00:00",
    "count": 24,
    "error": ""
   },
   "deepseek": {
    "ok": true,
-   "checked": "2026-12-31T07:18:59+00:00",
-   "success": "2026-12-31T07:18:59+00:00",
+   "checked": "2026-12-31T16:44:18+00:00",
+   "success": "2026-12-31T16:44:18+00:00",
    "count": 27,
    "error": ""
   },
   "kimi": {
    "ok": true,
-   "checked": "2026-12-31T07:19:00+00:00",
-   "success": "2026-12-31T07:19:00+00:00",
+   "checked": "2026-12-31T16:44:19+00:00",
+   "success": "2026-12-31T16:44:19+00:00",
    "count": 21,
    "error": ""
   },
   "mistral": {
    "ok": true,
-   "checked": "2026-12-31T07:19:00+00:00",
-   "success": "2026-12-31T07:19:00+00:00",
+   "checked": "2026-12-31T16:44:18+00:00",
+   "success": "2026-12-31T16:44:18+00:00",
    "count": 45,
    "error": ""
   },
   "deepmind": {
    "ok": true,
-   "checked": "2026-12-31T07:19:00+00:00",
-   "success": "2026-12-31T07:19:00+00:00",
+   "checked": "2026-12-31T16:44:18+00:00",
+   "success": "2026-12-31T16:44:18+00:00",
    "count": 45,
    "error": ""
   },
   "google": {
    "ok": true,
-   "checked": "2026-12-31T07:19:00+00:00",
-   "success": "2026-12-31T07:19:00+00:00",
+   "checked": "2026-12-31T16:44:19+00:00",
+   "success": "2026-12-31T16:44:19+00:00",
    "count": 45,
    "error": ""
   },
   "google-ai": {
    "ok": true,
-   "checked": "2026-12-31T07:19:00+00:00",
-   "success": "2026-12-31T07:19:00+00:00",
+   "checked": "2026-12-31T16:44:19+00:00",
+   "success": "2026-12-31T16:44:19+00:00",
    "count": 20,
    "error": ""
   },
   "apple": {
    "ok": true,
-   "checked": "2026-12-31T07:19:00+00:00",
-   "success": "2026-12-31T07:19:00+00:00",
+   "checked": "2026-12-31T16:44:19+00:00",
+   "success": "2026-12-31T16:44:19+00:00",
    "count": 10,
    "error": ""
   },
   "msr": {
    "ok": true,
-   "checked": "2026-12-31T07:19:01+00:00",
-   "success": "2026-12-31T07:19:01+00:00",
+   "checked": "2026-12-31T16:44:19+00:00",
+   "success": "2026-12-31T16:44:19+00:00",
    "count": 10,
    "error": ""
   },
   "amazon": {
    "ok": true,
-   "checked": "2026-12-31T07:19:01+00:00",
-   "success": "2026-12-31T07:19:01+00:00",
+   "checked": "2026-12-31T16:44:19+00:00",
+   "success": "2026-12-31T16:44:19+00:00",
    "count": 25,
    "error": ""
   },
   "runway": {
    "ok": true,
-   "checked": "2026-12-31T07:19:01+00:00",
-   "success": "2026-12-31T07:19:01+00:00",
+   "checked": "2026-12-31T16:44:19+00:00",
+   "success": "2026-12-31T16:44:19+00:00",
    "count": 3,
    "error": ""
   },
   "stability": {
    "ok": true,
-   "checked": "2026-12-31T07:19:01+00:00",
-   "success": "2026-12-31T07:19:01+00:00",
+   "checked": "2026-12-31T16:44:20+00:00",
+   "success": "2026-12-31T16:44:20+00:00",
    "count": 20,
    "error": ""
   },
   "eleven": {
    "ok": true,
-   "checked": "2026-12-31T07:19:01+00:00",
-   "success": "2026-12-31T07:19:01+00:00",
+   "checked": "2026-12-31T16:44:20+00:00",
+   "success": "2026-12-31T16:44:20+00:00",
    "count": 45,
    "error": ""
   },
   "hf": {
    "ok": true,
-   "checked": "2026-12-31T07:18:58+00:00",
-   "success": "2026-12-31T07:18:58+00:00",
+   "checked": "2026-12-31T16:44:17+00:00",
+   "success": "2026-12-31T16:44:17+00:00",
    "count": 45,
    "error": ""
   },
   "nvidia": {
    "ok": true,
-   "checked": "2026-12-31T07:19:01+00:00",
-   "success": "2026-12-31T07:19:01+00:00",
+   "checked": "2026-12-31T16:44:20+00:00",
+   "success": "2026-12-31T16:44:20+00:00",
    "count": 45,
    "error": ""
   },
   "aws": {
    "ok": true,
-   "checked": "2026-12-31T07:19:01+00:00",
-   "success": "2026-12-31T07:19:01+00:00",
+   "checked": "2026-12-31T16:44:20+00:00",
+   "success": "2026-12-31T16:44:20+00:00",
    "count": 20,
    "error": ""
   },
   "pytorch": {
    "ok": true,
-   "checked": "2026-12-31T07:19:01+00:00",
-   "success": "2026-12-31T07:19:01+00:00",
+   "checked": "2026-12-31T16:44:20+00:00",
+   "success": "2026-12-31T16:44:20+00:00",
    "count": 10,
    "error": ""
   },
   "qlib": {
    "ok": true,
-   "checked": "2026-12-31T07:18:59+00:00",
-   "success": "2026-12-31T07:18:59+00:00",
+   "checked": "2026-12-31T16:44:17+00:00",
+   "success": "2026-12-31T16:44:17+00:00",
    "count": 5,
    "error": ""
   },
   "chronos": {
    "ok": true,
-   "checked": "2026-12-31T07:19:00+00:00",
-   "success": "2026-12-31T07:19:00+00:00",
+   "checked": "2026-12-31T16:44:19+00:00",
+   "success": "2026-12-31T16:44:19+00:00",
    "count": 10,
    "error": ""
   },
   "timesfm": {
    "ok": true,
-   "checked": "2026-12-31T07:19:02+00:00",
-   "success": "2026-12-31T07:19:02+00:00",
+   "checked": "2026-12-31T16:44:20+00:00",
+   "success": "2026-12-31T16:44:20+00:00",
    "count": 6,
    "error": ""
   },
   "sglang": {
    "ok": true,
-   "checked": "2026-12-31T07:19:03+00:00",
-   "success": "2026-12-31T07:19:03+00:00",
+   "checked": "2026-12-31T16:44:25+00:00",
+   "success": "2026-12-31T16:44:25+00:00",
    "count": 10,
    "error": ""
   },
   "transformers": {
    "ok": true,
-   "checked": "2026-12-31T07:19:05+00:00",
-   "success": "2026-12-31T07:19:05+00:00",
+   "checked": "2026-12-31T16:44:26+00:00",
+   "success": "2026-12-31T16:44:26+00:00",
    "count": 10,
    "error": ""
   },
   "ax-q-fin": {
    "ok": true,
-   "checked": "2026-12-31T07:18:59+00:00",
-   "success": "2026-12-31T07:18:59+00:00",
+   "checked": "2026-12-31T16:44:17+00:00",
+   "success": "2026-12-31T16:44:17+00:00",
    "count": 42,
    "error": ""
   },
   "ax-cs.AI": {
    "ok": true,
-   "checked": "2026-12-31T07:19:02+00:00",
-   "success": "2026-12-31T07:19:02+00:00",
+   "checked": "2026-12-31T16:44:21+00:00",
+   "success": "2026-12-31T16:44:21+00:00",
    "count": 80,
    "error": ""
   },
   "ax-cs.LG": {
    "ok": true,
-   "checked": "2026-12-31T07:19:06+00:00",
-   "success": "2026-12-31T07:19:06+00:00",
+   "checked": "2026-12-31T16:44:24+00:00",
+   "success": "2026-12-31T16:44:24+00:00",
    "count": 100,
    "error": ""
   },
   "ax-cs.CL": {
    "ok": true,
-   "checked": "2026-12-31T07:19:10+00:00",
-   "success": "2026-12-31T07:19:10+00:00",
+   "checked": "2026-12-31T16:44:28+00:00",
+   "success": "2026-12-31T16:44:28+00:00",
    "count": 90,
    "error": ""
   },
   "ax-cs.CV": {
    "ok": true,
-   "checked": "2026-12-31T07:19:14+00:00",
-   "success": "2026-12-31T07:19:14+00:00",
+   "checked": "2026-12-31T16:44:32+00:00",
+   "success": "2026-12-31T16:44:32+00:00",
    "count": 90,
    "error": ""
   },
   "ax-cs.SD": {
    "ok": true,
-   "checked": "2026-12-31T07:19:18+00:00",
-   "success": "2026-12-31T07:19:18+00:00",
+   "checked": "2026-12-31T16:44:36+00:00",
+   "success": "2026-12-31T16:44:36+00:00",
    "count": 60,
    "error": ""
   },
   "ax-cs.RO": {
    "ok": true,
-   "checked": "2026-12-31T07:19:21+00:00",
-   "success": "2026-12-31T07:19:21+00:00",
+   "checked": "2026-12-31T16:44:40+00:00",
+   "success": "2026-12-31T16:44:40+00:00",
    "count": 60,
    "error": ""
   },
   "ax-stat.ML": {
    "ok": true,
-   "checked": "2026-12-31T07:19:25+00:00",
-   "success": "2026-12-31T07:19:25+00:00",
+   "checked": "2026-12-31T16:44:44+00:00",
+   "success": "2026-12-31T16:44:44+00:00",
    "count": 60,
    "error": ""
   },
   "ax-series": {
    "ok": true,
-   "checked": "2026-12-31T07:19:29+00:00",
-   "success": "2026-12-31T07:19:29+00:00",
+   "checked": "2026-12-31T16:44:48+00:00",
+   "success": "2026-12-31T16:44:48+00:00",
    "count": 36,
    "error": ""
   },
   "daily": {
    "ok": true,
-   "checked": "2026-12-31T07:18:59+00:00",
-   "success": "2026-12-31T07:18:59+00:00",
+   "checked": "2026-12-31T16:44:18+00:00",
+   "success": "2026-12-31T16:44:18+00:00",
    "count": 45,
    "error": ""
   },
   "fed": {
    "ok": true,
-   "checked": "2026-12-31T07:19:01+00:00",
-   "success": "2026-12-31T07:19:01+00:00",
+   "checked": "2026-12-31T16:44:20+00:00",
+   "success": "2026-12-31T16:44:20+00:00",
    "count": 2,
    "error": ""
   },
   "bis": {
    "ok": true,
-   "checked": "2026-12-31T07:19:02+00:00",
-   "success": "2026-12-31T07:19:02+00:00",
+   "checked": "2026-12-31T16:44:20+00:00",
+   "success": "2026-12-31T16:44:20+00:00",
    "count": 2,
    "error": ""
   },
   "ecb": {
    "ok": true,
-   "checked": "2026-12-31T07:19:02+00:00",
-   "success": "2026-12-31T07:19:02+00:00",
+   "checked": "2026-12-31T16:44:21+00:00",
+   "success": "2026-12-31T16:44:21+00:00",
    "count": 2,
    "error": ""
   },
   "nmi": {
    "ok": true,
-   "checked": "2026-12-31T07:19:05+00:00",
-   "success": "2026-12-31T07:19:05+00:00",
+   "checked": "2026-12-31T16:44:20+00:00",
+   "success": "2026-12-31T16:44:20+00:00",
    "count": 40,
    "error": ""
   },
   "aaai": {
    "ok": true,
-   "checked": "2026-12-31T07:19:13+00:00",
-   "success": "2026-12-31T07:19:13+00:00",
+   "checked": "2026-12-31T16:44:25+00:00",
+   "success": "2026-12-31T16:44:25+00:00",
    "count": 40,
    "error": ""
   },
   "qf": {
    "ok": true,
-   "checked": "2026-12-31T07:19:21+00:00",
-   "success": "2026-12-31T07:19:21+00:00",
+   "checked": "2026-12-31T16:44:30+00:00",
+   "success": "2026-12-31T16:44:30+00:00",
    "count": 2,
    "error": ""
   },
   "sifin": {
    "ok": true,
-   "checked": "2026-12-31T07:19:33+00:00",
-   "success": "2026-12-31T07:19:33+00:00",
+   "checked": "2026-12-31T16:44:35+00:00",
+   "success": "2026-12-31T16:44:35+00:00",
    "count": 6,
    "error": ""
   },
   "jf": {
    "ok": true,
-   "checked": "2026-12-31T07:19:40+00:00",
-   "success": "2026-12-31T07:19:40+00:00",
+   "checked": "2026-12-31T16:44:43+00:00",
+   "success": "2026-12-31T16:44:43+00:00",
    "count": 1,
    "error": ""
   },
   "jfe": {
    "ok": true,
-   "checked": "2026-12-31T07:19:50+00:00",
-   "success": "2026-12-31T07:19:50+00:00",
+   "checked": "2026-12-31T16:44:46+00:00",
+   "success": "2026-12-31T16:44:46+00:00",
    "count": 1,
    "error": ""
   },
   "rfs": {
    "ok": true,
-   "checked": "2026-12-31T07:19:57+00:00",
-   "success": "2026-12-31T07:19:57+00:00",
+   "checked": "2026-12-31T16:44:52+00:00",
+   "success": "2026-12-31T16:44:52+00:00",
    "count": 0,
    "error": ""
   },
   "jfec": {
    "ok": true,
-   "checked": "2026-12-31T07:20:05+00:00",
-   "success": "2026-12-31T07:20:05+00:00",
+   "checked": "2026-12-31T16:44:59+00:00",
+   "success": "2026-12-31T16:44:59+00:00",
    "count": 6,
    "error": ""
   },
   "ijf": {
    "ok": true,
-   "checked": "2026-12-31T07:20:13+00:00",
-   "success": "2026-12-31T07:20:13+00:00",
+   "checked": "2026-12-31T16:45:07+00:00",
+   "success": "2026-12-31T16:45:07+00:00",
    "count": 5,
    "error": ""
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-31T07:20:19+00:00",
-   "success": "2026-12-31T07:20:19+00:00",
+   "checked": "2026-12-31T16:45:12+00:00",
+   "success": "2026-12-31T16:45:12+00:00",
    "count": 8,
    "error": ""
   }
  },
  "items": [
+  {
+   "id": "775114b971f0e676d20b",
+   "title": "Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore",
+   "url": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore/",
+   "authors": "Kyutae Park, Ph.D",
+   "source": "aws",
+   "date": "2026-12-31",
+   "kind": "工程与开源",
+   "mods": [],
+   "topics": [
+    "智能体"
+   ],
+   "qf": [],
+   "seen": "2026-12-31T16:45:12+00:00"
+  },
+  {
+   "id": "36ce5c3d507ea7435e01",
+   "title": "Samsung Account AIOps: Multiagent operations automation journey with Amazon Bedrock AgentCore",
+   "url": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-multiagent-operations-automation-journey-with-amazon-bedrock-agentcore/",
+   "authors": "Kyutae Park, Ph.D",
+   "source": "aws",
+   "date": "2026-12-31",
+   "kind": "工程与开源",
+   "mods": [],
+   "topics": [
+    "架构",
+    "智能体",
+    "评测"
+   ],
+   "qf": [],
+   "seen": "2026-12-31T16:45:12+00:00"
+  },
+  {
+   "id": "65e43173822239cf03ff",
+   "title": "DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation",
+   "url": "https://arxiv.org/abs/2612.47762",
+   "authors": "Xulu Zhang, Yuanhang Li, Taiheng Zhang, Shujie Luo, Huaxin Zhang, Yizhen Shao, Min Chen, Longtao Wang, Junze Yu, Han Zhang",
+   "source": "daily",
+   "date": "2026-12-30",
+   "kind": "论文",
+   "mods": [
+    "多模态",
+    "图像",
+    "视频"
+   ],
+   "topics": [
+    "算力与部署"
+   ],
+   "qf": [],
+   "seen": "2026-12-31T16:45:12+00:00"
+  },
+  {
+   "id": "6106a5c43908d6097acf",
+   "title": "The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and Mid-training",
+   "url": "https://arxiv.org/abs/2612.47699",
+   "authors": "Di Yin, Junru Lu, Xinyi Dai, Lingfeng Qiao, Yunjia Xi, Qinglong Zhang, Yun Liu, Haoyu Cao, Zhijun Chen",
+   "source": "daily",
+   "date": "2026-12-30",
+   "kind": "论文",
+   "mods": [
+    "多模态",
+    "图像",
+    "音频",
+    "具身"
+   ],
+   "topics": [
+    "预训练"
+   ],
+   "qf": [],
+   "seen": "2026-12-31T16:45:12+00:00"
+  },
+  {
+   "id": "2b8ef5137a4fcf080594",
+   "title": "ENCORE: Training-Free Few-Step Diffusion Sampling with Terminal Moment Correction",
+   "url": "https://arxiv.org/abs/2612.47778",
+   "authors": "Jinwoo Jung, DongHoon Lim, Joon-Hyuk Chang, Defang Chen",
+   "source": "daily",
+   "date": "2026-12-30",
+   "kind": "论文",
+   "mods": [
+    "图像",
+    "音频"
+   ],
+   "topics": [
+    "预训练",
+    "评测"
+   ],
+   "qf": [],
+   "seen": "2026-12-31T16:45:12+00:00"
+  },
   {
    "id": "ffc74f10d313f2f36b88",
    "title": "Learning What to Keep: Online Semantic Retention for Long-Horizon LLM Contexts",
@@ -6381,6 +6471,135 @@
    "seen": "2026-12-30T17:00:31+00:00"
   },
   {
+   "id": "83abdf7ff45e87c42022",
+   "title": "From Pixels to Sounds -- Towards Native Omni-Modal Understanding",
+   "url": "https://arxiv.org/abs/2612.46057",
+   "authors": "Ningning Wang, Zhiyuan Han, Wenwen Tong, Hewei Guo, Haiwen Diao, Jiahao Wang, Lewei Lu, Ziwei Liu, Beier Zhu, Xun Yang",
+   "source": "daily",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "图像",
+    "音频"
+   ],
+   "topics": [
+    "架构",
+    "后训练",
+    "推理"
+   ],
+   "qf": [],
+   "seen": "2026-12-31T16:45:12+00:00"
+  },
+  {
+   "id": "671434a571f06c115ba6",
+   "title": "VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout",
+   "url": "https://arxiv.org/abs/2612.46430",
+   "authors": "Kuang Wang, Yunxin Li, Zhaokai Sun, Zhenyu Liu, Yitian Rong, Longteng Zhao, Taihua Chen, Xuanyu Zhang, Yunrong Ma, Shuhan Zhang, Zhengjun Yue, Baotian Hu, Min Zhang, Haizhou Li",
+   "source": "daily",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "语言",
+    "图像",
+    "音频"
+   ],
+   "topics": [
+    "数据",
+    "后训练",
+    "评测"
+   ],
+   "qf": [],
+   "seen": "2026-12-31T16:45:12+00:00"
+  },
+  {
+   "id": "5763fac67f29da104c86",
+   "title": "Weight-Space Programming as Compilation",
+   "url": "https://arxiv.org/abs/2612.46094",
+   "authors": "Ahmed Bahloul",
+   "source": "daily",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "语言",
+    "图像"
+   ],
+   "topics": [
+    "架构",
+    "预训练",
+    "后训练"
+   ],
+   "qf": [],
+   "seen": "2026-12-31T16:45:12+00:00"
+  },
+  {
+   "id": "469bb95fc52cacb1873e",
+   "title": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
+   "url": "https://arxiv.org/abs/2612.46643",
+   "authors": "Zhengyuan Lin, Xiaojie Xu, Zhen Li, Yufei Zheng, Runyi Li, Yonghao Yu, Gongxuan Wang, Zian Meng, Yuanyang Yin, Chuanhao Li, Kaipeng Zhang",
+   "source": "daily",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "图像"
+   ],
+   "topics": [
+    "智能体"
+   ],
+   "qf": [],
+   "seen": "2026-12-31T16:45:12+00:00"
+  },
+  {
+   "id": "44ee51dbcc6078a98acf",
+   "title": "Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?",
+   "url": "https://arxiv.org/abs/2612.45939",
+   "authors": "Xiaoyang Chen, Zefeng He, Xinyu Zhang, Yunkai Chai, Dehong Zheng, Jingyi Yang, Tong Zhu, Yafu Li, Yun Luo, Yu Cheng",
+   "source": "daily",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "语言"
+   ],
+   "topics": [
+    "推理"
+   ],
+   "qf": [],
+   "seen": "2026-12-31T16:45:12+00:00"
+  },
+  {
+   "id": "32bd37612d1c71bbeb48",
+   "title": "Soft-Matte Sky Purification for Low-Frequency Mottling in AI-Generated Images",
+   "url": "https://arxiv.org/abs/2612.46857",
+   "authors": "Yicheng Xu, Muting Wang, Jiayin Chen",
+   "source": "daily",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "图像"
+   ],
+   "topics": [
+    "算力与部署"
+   ],
+   "qf": [],
+   "seen": "2026-12-31T16:45:12+00:00"
+  },
+  {
+   "id": "099584d4e83d7ca91ef9",
+   "title": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
+   "url": "https://arxiv.org/abs/2612.47118",
+   "authors": "Haowen Sun, Yiwei Zhang, Ruian Zeng, Yanran Zhang, Wenzhao Zheng, Jie Zhou, Yap-Peng Tan, Jiwen Lu",
+   "source": "daily",
+   "date": "2026-12-29",
+   "kind": "论文",
+   "mods": [
+    "视频"
+   ],
+   "topics": [
+    "智能体"
+   ],
+   "qf": [],
+   "seen": "2026-12-31T16:45:12+00:00"
+  },
+  {
    "id": "e83dc3f9967d5892ff35",
    "title": "Sketched Influence Is Damped Influence Plus Sketch Noise: What Averaging Projections Can and Cannot Fix",
    "url": "https://arxiv.org/abs/2612.47336v1",
@@ -11440,6 +11659,99 @@
    "seen": "2026-12-29T22:25:01+00:00"
   },
   {
+   "id": "bcb6729d6cf45c42401a",
+   "title": "Paidex: Dense Interaction Caption is All You Need",
+   "url": "https://arxiv.org/abs/2612.44304",
+   "authors": "Primotion Team, Shiyi Liang, Xinpan Meng, Tong Lin, Haisen He, Yifan Bai, Zihao Liu, Siyi Lang, Yiming Mao, Zhijie Kang, Chi Zhang, Chunsen Huang, Hanqi Zhang, Gangcheng Zhang …",
+   "source": "daily",
+   "date": "2026-12-28",
+   "kind": "论文",
+   "mods": [
+    "多模态",
+    "语言",
+    "图像"
+   ],
+   "topics": [
+    "架构",
+    "预训练",
+    "后训练"
+   ],
+   "qf": [],
+   "seen": "2026-12-31T16:45:12+00:00"
+  },
+  {
+   "id": "55eface8ecddcaefc357",
+   "title": "Analysing foreign information manipulation and interference (FIMI) and disinformation with MISP",
+   "url": "https://arxiv.org/abs/2612.44631",
+   "authors": "Alexandre Dulaunoy, Cédric Bonhomme",
+   "source": "daily",
+   "date": "2026-12-28",
+   "kind": "论文",
+   "mods": [],
+   "topics": [
+    "推理",
+    "评测"
+   ],
+   "qf": [],
+   "seen": "2026-12-31T16:45:12+00:00"
+  },
+  {
+   "id": "2548a17bb5fdb4de7c48",
+   "title": "Kinvas: Grounding World Action Models with Kinematic Canvases",
+   "url": "https://arxiv.org/abs/2612.44926",
+   "authors": "Weirong Chen, Duncan Frost, Henry Howard-Jenkins, Stefan Popov, Oscar Mañas, Hauke Strasdat, Hanzhi Chen, Lingni Ma, Daniel Cremers, Jakob Julian Engel, Yawar Siddiqui",
+   "source": "daily",
+   "date": "2026-12-28",
+   "kind": "论文",
+   "mods": [
+    "图像",
+    "具身"
+   ],
+   "topics": [
+    "架构",
+    "智能体",
+    "评测"
+   ],
+   "qf": [],
+   "seen": "2026-12-31T16:45:12+00:00"
+  },
+  {
+   "id": "118208f19846026e52c1",
+   "title": "When Offline Evaluation Picks the Wrong In-Context Agent",
+   "url": "https://arxiv.org/abs/2612.45616",
+   "authors": "Bahiskara Ananda Arryanto",
+   "source": "daily",
+   "date": "2026-12-28",
+   "kind": "论文",
+   "mods": [
+    "语言"
+   ],
+   "topics": [
+    "智能体",
+    "评测"
+   ],
+   "qf": [],
+   "seen": "2026-12-31T16:45:12+00:00"
+  },
+  {
+   "id": "0e26d713cddeeaa8843e",
+   "title": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
+   "url": "https://arxiv.org/abs/2612.44628",
+   "authors": "Jianlei Chang, Weiyu Guo, Xiangyu Xu",
+   "source": "daily",
+   "date": "2026-12-28",
+   "kind": "论文",
+   "mods": [
+    "具身"
+   ],
+   "topics": [
+    "后训练",
+    "智能体"
+   ],
+   "qf": [],
+   "seen": "2026-12-31T16:45:12+00:00"
+  },
+  {
    "id": "c8a04fbfa85f372334f8",
    "title": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps",
    "url": "https://arxiv.org/abs/2612.45578",
@@ -13691,24 +14003,6 @@
    "seen": "2026-12-29T13:04:56+00:00"
   },
   {
-   "id": "240a5814061174340bd1",
-   "title": "Sim-to-Real Distillation and Adapter Scaling for Autonomous Laboratory Agents",
-   "url": "https://arxiv.org/abs/2612.44020",
-   "authors": "Emmanuel A. Olowe, Danial Chitnis",
-   "source": "daily",
-   "date": "2026-12-27",
-   "kind": "论文",
-   "mods": [
-    "语言"
-   ],
-   "topics": [
-    "后训练",
-    "智能体"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T13:04:56+00:00"
-  },
-  {
    "id": "1b731d4ff3405473c9fa",
    "title": "Infinite-Width Limit of Transformers via Tensor Programs",
    "url": "https://arxiv.org/abs/2612.43392v1",
@@ -13754,41 +14048,6 @@
    ],
    "qf": [],
    "seen": "2026-12-27T15:40:10+00:00"
-  },
-  {
-   "id": "e21cd52b8c146f1effef",
-   "title": "LiveOPD: Advantage Freshness Governs Stability in Asynchronous On-Policy Distillation",
-   "url": "https://arxiv.org/abs/2612.42984",
-   "authors": "Hejian Sang, Yuanda Xu, Zhengze Zhou, Zhichen Zeng",
-   "source": "daily",
-   "date": "2026-12-26",
-   "kind": "论文",
-   "mods": [],
-   "topics": [
-    "后训练",
-    "治理"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T22:25:01+00:00"
-  },
-  {
-   "id": "7ba3c54cedcf58a8e7f2",
-   "title": "HOIDirector: Unified Co-Generation of Motion and Videos for Hand-Object Interaction",
-   "url": "https://arxiv.org/abs/2612.42892",
-   "authors": "David Romero, Alexander Pondaven, Viacheslav Iablochnikov, Fabio Pizzati, Ivan Laptev",
-   "source": "daily",
-   "date": "2026-12-26",
-   "kind": "论文",
-   "mods": [
-    "视频"
-   ],
-   "topics": [
-    "架构",
-    "预训练",
-    "后训练"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T22:25:01+00:00"
   },
   {
    "id": "f6988f0a86918ad190d7",
@@ -13903,27 +14162,6 @@
    "topics": [
     "算力与部署",
     "治理"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T13:04:56+00:00"
-  },
-  {
-   "id": "b2682115b6098a082e7f",
-   "title": "FileMem: Remembering Personal Files at the Right Level of Detail",
-   "url": "https://arxiv.org/abs/2612.42665",
-   "authors": "Hoang-Nhat Nguyen, Nguyen Bao Anh, Chen Change Loy",
-   "source": "daily",
-   "date": "2026-12-26",
-   "kind": "论文",
-   "mods": [
-    "语言",
-    "图像",
-    "视频"
-   ],
-   "topics": [
-    "架构",
-    "检索",
-    "评测"
    ],
    "qf": [],
    "seen": "2026-12-29T13:04:56+00:00"
@@ -14170,78 +14408,6 @@
    ],
    "qf": [],
    "seen": "2026-12-29T03:14:15+00:00"
-  },
-  {
-   "id": "60288d0ea655b37f66d4",
-   "title": "MoganOCR-TR and TurkishOCR-Bench: A Vision-Language OCR Model and a Page-Level Benchmark for Turkish Document Parsing",
-   "url": "https://arxiv.org/abs/2612.41708",
-   "authors": "Furkan Yilmaz, Habibe Aleyna Tasdemir, Muhammed Faruk Gozay",
-   "source": "daily",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "多模态",
-    "图像"
-   ],
-   "topics": [
-    "评测"
-   ],
-   "qf": [],
-   "seen": "2026-12-31T07:20:19+00:00"
-  },
-  {
-   "id": "331f743efb70cda506ec",
-   "title": "GeoExperts: Scaling Global Geocoding with Region-Aware LoRA Experts",
-   "url": "https://arxiv.org/abs/2612.41775",
-   "authors": "Modi Jin, Chenyu Ge, Boyuan Sun, Ming-Ming Cheng, Qibin Hou",
-   "source": "daily",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "语言"
-   ],
-   "topics": [
-    "后训练"
-   ],
-   "qf": [],
-   "seen": "2026-12-31T07:20:19+00:00"
-  },
-  {
-   "id": "39d24cbc6940b284eca4",
-   "title": "Position Without Positional Embeddings: A Directional Mechanism in NoPE Transformers",
-   "url": "https://arxiv.org/abs/2612.41896",
-   "authors": "Matan Avitan, Ido Nachum, Yanai Elazar, Yoav Goldberg",
-   "source": "daily",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "语言"
-   ],
-   "topics": [
-    "架构",
-    "检索"
-   ],
-   "qf": [],
-   "seen": "2026-12-30T22:28:24+00:00"
-  },
-  {
-   "id": "59d34218b71e191a7a00",
-   "title": "SLALOM: Streaming Localization And Long-term Object Mapping from Video",
-   "url": "https://arxiv.org/abs/2612.42257",
-   "authors": "Tom Fischer, Xiaojie Zhang, Lukas Rosenberger Schmid, Wolfram Burgard, Cordelia Schmid",
-   "source": "daily",
-   "date": "2026-12-25",
-   "kind": "论文",
-   "mods": [
-    "视频"
-   ],
-   "topics": [
-    "架构",
-    "后训练",
-    "检索"
-   ],
-   "qf": [],
-   "seen": "2026-12-30T17:00:31+00:00"
   },
   {
    "id": "fabb89c8247eb3061e70",
@@ -15002,132 +15168,6 @@
    ],
    "qf": [],
    "seen": "2026-12-26T15:50:34+00:00"
-  },
-  {
-   "id": "c9745482edab18972c73",
-   "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos",
-   "url": "https://arxiv.org/abs/2612.41409",
-   "authors": "Shengrong Gu, Peiyan Guan, Yequan Bie, Duo Li, Quande Liu, Xi Chen, Zili Yi",
-   "source": "daily",
-   "date": "2026-12-24",
-   "kind": "论文",
-   "mods": [
-    "视频"
-   ],
-   "topics": [
-    "架构",
-    "后训练",
-    "推理"
-   ],
-   "qf": [],
-   "seen": "2026-12-30T17:00:31+00:00"
-  },
-  {
-   "id": "7cc1ef44ad69b2b5f7eb",
-   "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
-   "url": "https://arxiv.org/abs/2612.39754",
-   "authors": "JiHyuk Byun, Jungmyung Wi, Geewook Kim",
-   "source": "daily",
-   "date": "2026-12-24",
-   "kind": "论文",
-   "mods": [],
-   "topics": [
-    "智能体",
-    "评测"
-   ],
-   "qf": [],
-   "seen": "2026-12-30T17:00:31+00:00"
-  },
-  {
-   "id": "3749320cc378b1044967",
-   "title": "DEYES: Denoise Everything You Ever Saw: Pretrained Visual Priors for Spatiotemporal Monte Carlo Denoising",
-   "url": "https://arxiv.org/abs/2612.41484",
-   "authors": "Vaibhav Vavilala, D. A. Forsyth",
-   "source": "daily",
-   "date": "2026-12-24",
-   "kind": "论文",
-   "mods": [
-    "图像",
-    "时序与表格"
-   ],
-   "topics": [
-    "预训练"
-   ],
-   "qf": [],
-   "seen": "2026-12-30T07:17:12+00:00"
-  },
-  {
-   "id": "2f27afa59cd5820895bb",
-   "title": "GRAM: Geometric Relational Action Model for Robotic Manipulation",
-   "url": "https://arxiv.org/abs/2612.40603",
-   "authors": "Yingji Zhong, Xiaoji Zheng, Xiaoyang Guo, Xiaoyu Yue, Jiawang Bai, Jiacheng Wei, Yixiao Ge, Dan Xu",
-   "source": "daily",
-   "date": "2026-12-24",
-   "kind": "论文",
-   "mods": [
-    "具身"
-   ],
-   "topics": [
-    "推理",
-    "评测",
-    "治理"
-   ],
-   "qf": [],
-   "seen": "2026-12-30T07:17:12+00:00"
-  },
-  {
-   "id": "0d609929521ab49cfd3a",
-   "title": "From Lexical Baselines to Agentic Retrieval-Augmented Generation: Structured Skill and Responsibility-Level Extraction with the SFIA Framework",
-   "url": "https://arxiv.org/abs/2609.35806",
-   "authors": "Ranuga Disansa, U. S. Samarasinghe, Lasith Gunawardena",
-   "source": "daily",
-   "date": "2026-12-24",
-   "kind": "论文",
-   "mods": [
-    "语言"
-   ],
-   "topics": [
-    "智能体",
-    "检索"
-   ],
-   "qf": [],
-   "seen": "2026-12-30T07:17:12+00:00"
-  },
-  {
-   "id": "008a1d83b790e451ca09",
-   "title": "Probe, Predict, Plan: Hardware-Aware Test-Time Scaling on Personal Devices",
-   "url": "https://arxiv.org/abs/2612.40754",
-   "authors": "Sneha Deshmukh",
-   "source": "daily",
-   "date": "2026-12-24",
-   "kind": "论文",
-   "mods": [
-    "语言"
-   ],
-   "topics": [
-    "推理",
-    "算力与部署"
-   ],
-   "qf": [],
-   "seen": "2026-12-30T07:17:12+00:00"
-  },
-  {
-   "id": "b51ded02cf48ea4f3a09",
-   "title": "UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs",
-   "url": "https://arxiv.org/abs/2612.40750",
-   "authors": "Zihao He, Songhua Liu",
-   "source": "daily",
-   "date": "2026-12-24",
-   "kind": "论文",
-   "mods": [
-    "图像",
-    "视频"
-   ],
-   "topics": [
-    "后训练"
-   ],
-   "qf": [],
-   "seen": "2026-12-29T22:25:01+00:00"
   },
   {
    "id": "dcefa1d5f0d6bdf8c20f",
