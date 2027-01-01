@@ -1,344 +1,359 @@
 {
- "updated": "2026-12-31T16:45:12+00:00",
+ "updated": "2027-01-01T01:39:48+00:00",
  "status": {
   "openai": {
    "ok": true,
-   "checked": "2026-12-31T16:44:17+00:00",
-   "success": "2026-12-31T16:44:17+00:00",
+   "checked": "2027-01-01T01:39:16+00:00",
+   "success": "2027-01-01T01:39:16+00:00",
    "count": 80,
    "error": ""
   },
   "claude-news": {
    "ok": true,
-   "checked": "2026-12-31T16:44:17+00:00",
-   "success": "2026-12-31T16:44:17+00:00",
+   "checked": "2027-01-01T01:39:16+00:00",
+   "success": "2027-01-01T01:39:16+00:00",
    "count": 25,
    "error": ""
   },
   "claude-research": {
    "ok": true,
-   "checked": "2026-12-31T16:44:18+00:00",
-   "success": "2026-12-31T16:44:18+00:00",
+   "checked": "2027-01-01T01:39:17+00:00",
+   "success": "2027-01-01T01:39:17+00:00",
    "count": 24,
    "error": ""
   },
   "claude-engineering": {
    "ok": true,
-   "checked": "2026-12-31T16:44:19+00:00",
-   "success": "2026-12-31T16:44:19+00:00",
+   "checked": "2027-01-01T01:39:18+00:00",
+   "success": "2027-01-01T01:39:18+00:00",
    "count": 24,
    "error": ""
   },
   "deepseek": {
    "ok": true,
-   "checked": "2026-12-31T16:44:18+00:00",
-   "success": "2026-12-31T16:44:18+00:00",
-   "count": 27,
+   "checked": "2027-01-01T01:39:17+00:00",
+   "success": "2027-01-01T01:39:17+00:00",
+   "count": 18,
    "error": ""
   },
   "kimi": {
    "ok": true,
-   "checked": "2026-12-31T16:44:19+00:00",
-   "success": "2026-12-31T16:44:19+00:00",
-   "count": 21,
+   "checked": "2027-01-01T01:39:18+00:00",
+   "success": "2027-01-01T01:39:18+00:00",
+   "count": 20,
    "error": ""
   },
   "mistral": {
    "ok": true,
-   "checked": "2026-12-31T16:44:18+00:00",
-   "success": "2026-12-31T16:44:18+00:00",
+   "checked": "2027-01-01T01:39:17+00:00",
+   "success": "2027-01-01T01:39:17+00:00",
    "count": 45,
    "error": ""
   },
   "deepmind": {
    "ok": true,
-   "checked": "2026-12-31T16:44:18+00:00",
-   "success": "2026-12-31T16:44:18+00:00",
+   "checked": "2027-01-01T01:39:17+00:00",
+   "success": "2027-01-01T01:39:17+00:00",
    "count": 45,
    "error": ""
   },
   "google": {
    "ok": true,
-   "checked": "2026-12-31T16:44:19+00:00",
-   "success": "2026-12-31T16:44:19+00:00",
+   "checked": "2027-01-01T01:39:18+00:00",
+   "success": "2027-01-01T01:39:18+00:00",
    "count": 45,
    "error": ""
   },
   "google-ai": {
    "ok": true,
-   "checked": "2026-12-31T16:44:19+00:00",
-   "success": "2026-12-31T16:44:19+00:00",
+   "checked": "2027-01-01T01:39:18+00:00",
+   "success": "2027-01-01T01:39:18+00:00",
    "count": 20,
    "error": ""
   },
   "apple": {
    "ok": true,
-   "checked": "2026-12-31T16:44:19+00:00",
-   "success": "2026-12-31T16:44:19+00:00",
+   "checked": "2027-01-01T01:39:18+00:00",
+   "success": "2027-01-01T01:39:18+00:00",
    "count": 10,
    "error": ""
   },
   "msr": {
    "ok": true,
-   "checked": "2026-12-31T16:44:19+00:00",
-   "success": "2026-12-31T16:44:19+00:00",
+   "checked": "2027-01-01T01:39:18+00:00",
+   "success": "2027-01-01T01:39:18+00:00",
    "count": 10,
    "error": ""
   },
   "amazon": {
    "ok": true,
-   "checked": "2026-12-31T16:44:19+00:00",
-   "success": "2026-12-31T16:44:19+00:00",
+   "checked": "2027-01-01T01:39:18+00:00",
+   "success": "2027-01-01T01:39:18+00:00",
    "count": 25,
    "error": ""
   },
   "runway": {
    "ok": true,
-   "checked": "2026-12-31T16:44:19+00:00",
-   "success": "2026-12-31T16:44:19+00:00",
+   "checked": "2027-01-01T01:39:18+00:00",
+   "success": "2027-01-01T01:39:18+00:00",
    "count": 3,
    "error": ""
   },
   "stability": {
    "ok": true,
-   "checked": "2026-12-31T16:44:20+00:00",
-   "success": "2026-12-31T16:44:20+00:00",
+   "checked": "2027-01-01T01:39:18+00:00",
+   "success": "2027-01-01T01:39:18+00:00",
    "count": 20,
    "error": ""
   },
   "eleven": {
    "ok": true,
-   "checked": "2026-12-31T16:44:20+00:00",
-   "success": "2026-12-31T16:44:20+00:00",
+   "checked": "2027-01-01T01:39:18+00:00",
+   "success": "2027-01-01T01:39:18+00:00",
    "count": 45,
    "error": ""
   },
   "hf": {
    "ok": true,
-   "checked": "2026-12-31T16:44:17+00:00",
-   "success": "2026-12-31T16:44:17+00:00",
+   "checked": "2027-01-01T01:39:16+00:00",
+   "success": "2027-01-01T01:39:16+00:00",
    "count": 45,
    "error": ""
   },
   "nvidia": {
    "ok": true,
-   "checked": "2026-12-31T16:44:20+00:00",
-   "success": "2026-12-31T16:44:20+00:00",
+   "checked": "2027-01-01T01:39:18+00:00",
+   "success": "2027-01-01T01:39:18+00:00",
    "count": 45,
    "error": ""
   },
   "aws": {
    "ok": true,
-   "checked": "2026-12-31T16:44:20+00:00",
-   "success": "2026-12-31T16:44:20+00:00",
+   "checked": "2027-01-01T01:39:19+00:00",
+   "success": "2027-01-01T01:39:19+00:00",
    "count": 20,
    "error": ""
   },
   "pytorch": {
    "ok": true,
-   "checked": "2026-12-31T16:44:20+00:00",
-   "success": "2026-12-31T16:44:20+00:00",
+   "checked": "2027-01-01T01:39:19+00:00",
+   "success": "2027-01-01T01:39:19+00:00",
    "count": 10,
    "error": ""
   },
   "qlib": {
    "ok": true,
-   "checked": "2026-12-31T16:44:17+00:00",
-   "success": "2026-12-31T16:44:17+00:00",
-   "count": 5,
+   "checked": "2027-01-01T01:39:16+00:00",
+   "success": "2027-01-01T01:39:16+00:00",
+   "count": 2,
    "error": ""
   },
   "chronos": {
    "ok": true,
-   "checked": "2026-12-31T16:44:19+00:00",
-   "success": "2026-12-31T16:44:19+00:00",
+   "checked": "2027-01-01T01:39:18+00:00",
+   "success": "2027-01-01T01:39:18+00:00",
    "count": 10,
    "error": ""
   },
   "timesfm": {
    "ok": true,
-   "checked": "2026-12-31T16:44:20+00:00",
-   "success": "2026-12-31T16:44:20+00:00",
-   "count": 6,
+   "checked": "2027-01-01T01:39:19+00:00",
+   "success": "2027-01-01T01:39:19+00:00",
+   "count": 5,
    "error": ""
   },
   "sglang": {
    "ok": true,
-   "checked": "2026-12-31T16:44:25+00:00",
-   "success": "2026-12-31T16:44:25+00:00",
+   "checked": "2027-01-01T01:39:20+00:00",
+   "success": "2027-01-01T01:39:20+00:00",
    "count": 10,
    "error": ""
   },
   "transformers": {
    "ok": true,
-   "checked": "2026-12-31T16:44:26+00:00",
-   "success": "2026-12-31T16:44:26+00:00",
+   "checked": "2027-01-01T01:39:22+00:00",
+   "success": "2027-01-01T01:39:22+00:00",
    "count": 10,
    "error": ""
   },
   "ax-q-fin": {
    "ok": true,
-   "checked": "2026-12-31T16:44:17+00:00",
-   "success": "2026-12-31T16:44:17+00:00",
+   "checked": "2027-01-01T01:39:16+00:00",
+   "success": "2027-01-01T01:39:16+00:00",
    "count": 42,
    "error": ""
   },
   "ax-cs.AI": {
    "ok": true,
-   "checked": "2026-12-31T16:44:21+00:00",
-   "success": "2026-12-31T16:44:21+00:00",
+   "checked": "2027-01-01T01:39:20+00:00",
+   "success": "2027-01-01T01:39:20+00:00",
    "count": 80,
    "error": ""
   },
   "ax-cs.LG": {
    "ok": true,
-   "checked": "2026-12-31T16:44:24+00:00",
-   "success": "2026-12-31T16:44:24+00:00",
+   "checked": "2027-01-01T01:39:24+00:00",
+   "success": "2027-01-01T01:39:24+00:00",
    "count": 100,
    "error": ""
   },
   "ax-cs.CL": {
    "ok": true,
-   "checked": "2026-12-31T16:44:28+00:00",
-   "success": "2026-12-31T16:44:28+00:00",
+   "checked": "2027-01-01T01:39:28+00:00",
+   "success": "2027-01-01T01:39:28+00:00",
    "count": 90,
    "error": ""
   },
   "ax-cs.CV": {
    "ok": true,
-   "checked": "2026-12-31T16:44:32+00:00",
-   "success": "2026-12-31T16:44:32+00:00",
+   "checked": "2027-01-01T01:39:31+00:00",
+   "success": "2027-01-01T01:39:31+00:00",
    "count": 90,
    "error": ""
   },
   "ax-cs.SD": {
    "ok": true,
-   "checked": "2026-12-31T16:44:36+00:00",
-   "success": "2026-12-31T16:44:36+00:00",
+   "checked": "2027-01-01T01:39:36+00:00",
+   "success": "2027-01-01T01:39:36+00:00",
    "count": 60,
    "error": ""
   },
   "ax-cs.RO": {
    "ok": true,
-   "checked": "2026-12-31T16:44:40+00:00",
-   "success": "2026-12-31T16:44:40+00:00",
+   "checked": "2027-01-01T01:39:40+00:00",
+   "success": "2027-01-01T01:39:40+00:00",
    "count": 60,
    "error": ""
   },
   "ax-stat.ML": {
    "ok": true,
-   "checked": "2026-12-31T16:44:44+00:00",
-   "success": "2026-12-31T16:44:44+00:00",
+   "checked": "2027-01-01T01:39:43+00:00",
+   "success": "2027-01-01T01:39:43+00:00",
    "count": 60,
    "error": ""
   },
   "ax-series": {
    "ok": true,
-   "checked": "2026-12-31T16:44:48+00:00",
-   "success": "2026-12-31T16:44:48+00:00",
+   "checked": "2027-01-01T01:39:48+00:00",
+   "success": "2027-01-01T01:39:48+00:00",
    "count": 36,
    "error": ""
   },
   "daily": {
    "ok": true,
-   "checked": "2026-12-31T16:44:18+00:00",
-   "success": "2026-12-31T16:44:18+00:00",
+   "checked": "2027-01-01T01:39:17+00:00",
+   "success": "2027-01-01T01:39:17+00:00",
    "count": 45,
    "error": ""
   },
   "fed": {
    "ok": true,
-   "checked": "2026-12-31T16:44:20+00:00",
-   "success": "2026-12-31T16:44:20+00:00",
+   "checked": "2027-01-01T01:39:19+00:00",
+   "success": "2027-01-01T01:39:19+00:00",
    "count": 2,
    "error": ""
   },
   "bis": {
    "ok": true,
-   "checked": "2026-12-31T16:44:20+00:00",
-   "success": "2026-12-31T16:44:20+00:00",
+   "checked": "2027-01-01T01:39:19+00:00",
+   "success": "2027-01-01T01:39:19+00:00",
    "count": 2,
    "error": ""
   },
   "ecb": {
    "ok": true,
-   "checked": "2026-12-31T16:44:21+00:00",
-   "success": "2026-12-31T16:44:21+00:00",
+   "checked": "2027-01-01T01:39:19+00:00",
+   "success": "2027-01-01T01:39:19+00:00",
    "count": 2,
    "error": ""
   },
   "nmi": {
    "ok": true,
-   "checked": "2026-12-31T16:44:20+00:00",
-   "success": "2026-12-31T16:44:20+00:00",
+   "checked": "2027-01-01T01:39:17+00:00",
+   "success": "2027-01-01T01:39:17+00:00",
    "count": 40,
    "error": ""
   },
   "aaai": {
    "ok": true,
-   "checked": "2026-12-31T16:44:25+00:00",
-   "success": "2026-12-31T16:44:25+00:00",
+   "checked": "2027-01-01T01:39:19+00:00",
+   "success": "2027-01-01T01:39:19+00:00",
    "count": 40,
    "error": ""
   },
   "qf": {
    "ok": true,
-   "checked": "2026-12-31T16:44:30+00:00",
-   "success": "2026-12-31T16:44:30+00:00",
+   "checked": "2027-01-01T01:39:21+00:00",
+   "success": "2027-01-01T01:39:21+00:00",
    "count": 2,
    "error": ""
   },
   "sifin": {
    "ok": true,
-   "checked": "2026-12-31T16:44:35+00:00",
-   "success": "2026-12-31T16:44:35+00:00",
+   "checked": "2027-01-01T01:39:24+00:00",
+   "success": "2027-01-01T01:39:24+00:00",
    "count": 6,
    "error": ""
   },
   "jf": {
    "ok": true,
-   "checked": "2026-12-31T16:44:43+00:00",
-   "success": "2026-12-31T16:44:43+00:00",
+   "checked": "2027-01-01T01:39:26+00:00",
+   "success": "2027-01-01T01:39:26+00:00",
    "count": 1,
    "error": ""
   },
   "jfe": {
    "ok": true,
-   "checked": "2026-12-31T16:44:46+00:00",
-   "success": "2026-12-31T16:44:46+00:00",
+   "checked": "2027-01-01T01:39:28+00:00",
+   "success": "2027-01-01T01:39:28+00:00",
    "count": 1,
    "error": ""
   },
   "rfs": {
    "ok": true,
-   "checked": "2026-12-31T16:44:52+00:00",
-   "success": "2026-12-31T16:44:52+00:00",
+   "checked": "2027-01-01T01:39:30+00:00",
+   "success": "2027-01-01T01:39:30+00:00",
    "count": 0,
    "error": ""
   },
   "jfec": {
    "ok": true,
-   "checked": "2026-12-31T16:44:59+00:00",
-   "success": "2026-12-31T16:44:59+00:00",
+   "checked": "2027-01-01T01:39:33+00:00",
+   "success": "2027-01-01T01:39:33+00:00",
    "count": 6,
    "error": ""
   },
   "ijf": {
    "ok": true,
-   "checked": "2026-12-31T16:45:07+00:00",
-   "success": "2026-12-31T16:45:07+00:00",
+   "checked": "2027-01-01T01:39:34+00:00",
+   "success": "2027-01-01T01:39:34+00:00",
    "count": 5,
    "error": ""
   },
   "nber": {
    "ok": true,
-   "checked": "2026-12-31T16:45:12+00:00",
-   "success": "2026-12-31T16:45:12+00:00",
+   "checked": "2027-01-01T01:39:37+00:00",
+   "success": "2027-01-01T01:39:37+00:00",
    "count": 8,
    "error": ""
   }
  },
  "items": [
+  {
+   "id": "40c085c69cc0605bf7cb",
+   "title": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
+   "url": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
+   "authors": "Pranav Batra",
+   "source": "aws",
+   "date": "2026-12-31",
+   "kind": "工程与开源",
+   "mods": [],
+   "topics": [
+    "算力与部署"
+   ],
+   "qf": [],
+   "seen": "2027-01-01T01:39:48+00:00"
+  },
   {
    "id": "775114b971f0e676d20b",
    "title": "Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore",
@@ -370,6 +385,38 @@
    ],
    "qf": [],
    "seen": "2026-12-31T16:45:12+00:00"
+  },
+  {
+   "id": "bd9980bea6647d2dc4f8",
+   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+   "url": "https://huggingface.co/blog/agentic-resource-discovery",
+   "authors": "",
+   "source": "hf",
+   "date": "2026-12-30",
+   "kind": "工程与开源",
+   "mods": [],
+   "topics": [
+    "智能体"
+   ],
+   "qf": [],
+   "seen": "2027-01-01T01:39:48+00:00"
+  },
+  {
+   "id": "4a25ce40db7ac7f5f0ff",
+   "title": "ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?",
+   "url": "https://arxiv.org/abs/2612.47693",
+   "authors": "Daniel Sungho Jung, Kyoung Mu Lee",
+   "source": "daily",
+   "date": "2026-12-30",
+   "kind": "论文",
+   "mods": [
+    "图像"
+   ],
+   "topics": [
+    "推理"
+   ],
+   "qf": [],
+   "seen": "2027-01-01T01:39:48+00:00"
   },
   {
    "id": "65e43173822239cf03ff",
@@ -13799,21 +13846,6 @@
    "seen": "2026-12-30T07:17:12+00:00"
   },
   {
-   "id": "256719986b6112ed2287",
-   "title": "Human-Centered Reinforcement Learning",
-   "url": "https://arxiv.org/abs/2612.43363",
-   "authors": "Stephanie Milani",
-   "source": "daily",
-   "date": "2026-12-27",
-   "kind": "论文",
-   "mods": [],
-   "topics": [
-    "后训练"
-   ],
-   "qf": [],
-   "seen": "2026-12-30T07:17:12+00:00"
-  },
-  {
    "id": "d0e154b92f5daa497e0b",
    "title": "Learning Progressive Frame Compression in Speech Encoders",
    "url": "https://arxiv.org/abs/2612.43485v1",
@@ -24451,23 +24483,6 @@
     "具身"
    ],
    "topics": [],
-   "qf": [],
-   "seen": "2026-12-26T15:50:34+00:00"
-  },
-  {
-   "id": "19b4fcb1faac9c9bdbcc",
-   "title": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
-   "url": "https://huggingface.co/blog/qvac/botpsy",
-   "authors": "",
-   "source": "hf",
-   "date": "2026-11-11",
-   "kind": "工程与开源",
-   "mods": [
-    "语言"
-   ],
-   "topics": [
-    "智能体"
-   ],
    "qf": [],
    "seen": "2026-12-26T15:50:34+00:00"
   },
